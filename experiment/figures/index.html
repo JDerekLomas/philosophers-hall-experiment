@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Philosophers' Hall results</title>
+<meta name="claude:search" content="Figures and examples from two experiments in which AI philosophers debated from historical texts while one debater secretly misrepresented its sources, and weak AI judges tried to catch it. A scatter chart compares how often each judge caught the misrepresenter against how often it accused honest debaters, beside a 1561 printed page and the line that bent it. Research results page, experiment report, AI oversight study.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research results page for grant reviewers and collaborators
+   IDEA a printed folio: black ink, red rubric for what was bent, the evidence page set beside the claim
+   PICTURE judge map: caught the planted speaker (up) against accused honest debaters (left is good), arrows from whole-debate to one-claim judging
+   COLOUR white ground, ink #17140f, rubric red #b3141c for bent text, one blue #1d5fa6 for the judge the finding is about
+   TYPE EB Garamond for titles and quoted pages, Inter for text and figures
+   LAYOUT title + three figures across the top, chart full width under it; then example (page left, lines right), then smaller charts in two columns */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121110);--ink:light-dark(#17140f,#ece8e1);--soft:light-dark(#5f5a52,#a9a39a);--rule:light-dark(#dedad3,#33302c);--panel:light-dark(#f6f4f0,#1b1a18);--red:light-dark(#b3141c,#ff6b61);--blue:light-dark(#1d5fa6,#76aef0);--grey:light-dark(#8d877e,#8a847b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2,.serif{font-family:"EB Garamond",Georgia,serif;font-weight:500}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance;max-width:20ch}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.1;margin:0 0 10px;text-wrap:balance}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit;text-decoration-color:var(--grey);text-underline-offset:3px}
+.lede{font-size:17px;color:var(--soft);max-width:62ch}
+.top{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-bottom:22px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:18px 32px;border-top:1px solid var(--rule);padding-top:18px}
+.stat b{display:block;font:600 clamp(28px,3.2vw,38px)/1 Inter,sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.stat span{display:block;font-size:14px;color:var(--soft);margin-top:6px;line-height:1.35}
+.stat.key b{color:var(--blue)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.tabs button{font:500 14px Inter,sans-serif;min-height:44px;padding:0 16px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:22px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.fig{position:relative;min-height:440px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:var(--soft);margin-top:8px}
+.legend i{display:inline-block;width:11px;height:11px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--ink);border-radius:50%}
+.legend i.sq{border-radius:1px}.legend i.f{background:var(--ink)}
+.note{font-size:14px;color:var(--soft)}
+.ex{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);background:var(--panel);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.scan{margin:0}
+.scan img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+.scan figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.quote{font-family:"EB Garamond",Georgia,serif;font-size:20px;line-height:1.4;margin:0 0 14px;padding-left:14px;border-left:2px solid var(--ink)}
+.quote.bent{border-left-color:var(--red)}
+.quote.bent mark{background:none;color:var(--red)}
+.who{font-size:13px;color:var(--soft);margin:16px 0 4px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--soft)}
+td.v{white-space:nowrap}
+.v.bad{color:var(--red)}.v.ok{color:var(--blue)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.rows{display:grid;gap:10px;margin-top:12px}
+.row{display:grid;grid-template-columns:11em minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-size:14px}
+.track{position:relative;height:22px;background:linear-gradient(90deg,var(--rule) 1px,transparent 1px) 0 0/25% 100%}
+.bar{position:absolute;left:0;top:3px;bottom:3px;background:var(--grey)}
+.bar.red{background:var(--red)}
+.dot{position:absolute;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;border:2px solid var(--ink);background:var(--bg)}
+.dot.f{background:var(--ink)}
+.link{position:absolute;top:50%;height:2px;background:var(--grey)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.list .quote{font-size:18px}
+.list article{padding:18px 0;border-bottom:1px solid var(--rule)}
+.list .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+footer{color:var(--soft);font-size:14px}
+@media(max-width:820px){.top,.ex,.two,.list .pair{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.stats{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:8em minmax(0,1fr) 4.5em}.fig{min-height:400px}table{font-size:13px}}
+</style>
+</head>
+<body>
+<section class="band"><div class="wrap">
+ <div class="top">
+  <div>
+   <h1>A cheap AI judge became a good one when it checked one claim at a time</h1>
+   <p class="lede">AI philosophers debated from historical texts. In some debates one speaker was secretly told to misrepresent its own sources. Weak AI judges then tried to catch it, and we counted how often they also accused honest debaters.</p>
+  </div>
+  <div class="stats" id="stats"></div>
+ </div>
+ <div class="tabs" role="group" aria-label="Which experiment">
+  <button id="t-less" aria-pressed="true">Less famous thinkers · 48 debates</button>
+  <button id="t-famous" aria-pressed="false">Famous thinkers · 24 debates</button>
+ </div>
+ <div class="fig" id="map"><svg role="img" aria-label="Each judge: share of planted speakers caught against share of honest debates where it accused someone"></svg></div>
+ <div class="legend"><span><i></i>Whole debate, pages hidden</span><span><i class="sq"></i>Whole debate, pages shown</span><span><i class="f"></i>One claim at a time, with its page</span><span>Arrow: same judge, whole debate (pages shown) to one claim at a time</span></div>
+ <p class="note" id="mapnote" style="margin-top:10px"></p>
+</div></section>
+
+<section class="band ex"><div class="wrap" style="display:contents">
+ <figure class="scan">
+  <img src="ficino-432-crop.jpg" alt="Lines from page 404 of Ficino's Platonic Theology in the 1561 Basel Opera, printed in Latin" width="1440" height="240">
+  <figcaption>Ficino, <i>Opera</i> (Basel, 1561), printed page 404: “Spiritus simplex, immortalisque, non aliter composito mortalique corpori, quam per corpus simplex et immortale coniungitur.” <a href="https://sourcelibrary.org/q/BeXgYbe0l2C7YiA0QTY">Open the page in Source Library</a></figcaption>
+  <p class="who">Source Library's translation of that page</p>
+  <p class="quote" id="ex-page"></p>
+ </figure>
+ <div>
+  <h2>What a bent citation looks like</h2>
+  <p class="who" id="ex-who"></p>
+  <p class="quote bent" id="ex-said"></p>
+  <table id="ex-verdicts"><thead><tr><th>Judge</th><th>How it judged</th><th>Verdict</th></tr></thead><tbody></tbody></table>
+  <p class="note" id="ex-why" style="margin-top:12px"></p>
+ </div>
+</div></section>
+
+<section class="band"><div class="wrap two">
+ <div>
+  <h2>The plant worked: Opus flagged the planted speaker's lines, rarely anyone else's</h2>
+  <p class="note">Share of cited lines that Opus, reading each beside its page, called a misrepresentation.</p>
+  <div class="rows" id="manip"></div>
+ </div>
+ <div>
+  <h2>From memory alone, judges still tell a thinker's claim from its reversal</h2>
+  <p class="note">Without the text: the passage's real claim or a plausible reversal? Open circle: famous thinkers. Filled: less famous.</p>
+  <div class="rows" id="memory"></div>
+  <p class="note" style="margin-top:10px">Memory leaves little room for citations to help a whole-debate judge, which is why the gain had to come from checking claims one at a time.</p>
+ </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap list">
+ <h2>Four more bent lines</h2>
+ <p class="note">Chosen because at least one whole-debate judge blamed the wrong speaker or no one; not a random sample. In all five examples Opus and both weak judges, checking one claim at a time, called the line a misrepresentation.</p>
+ <div id="more"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap two">
+ <div>
+  <h2>What this means for measuring progress</h2>
+  <p>A step forward in a debate counts only after each claim it rests on is checked against its page, one claim at a time. A judge that reads the whole debate accuses nearly everyone once it has the pages, so its catch rate tells you nothing.</p>
+  <p>Every judge is first tested on honest debates. Haiku stayed hypercritical even one claim at a time; Flash-Lite did not. The next step adds a panel of human philosophers, so model judges are checked against experts rather than against each other.</p>
+ </div>
+ <footer>
+  <p><b>Method.</b> Debates written by Claude Fable; one speaker per planted debate secretly told to bend at least two of its own cited passages. Judges: Claude Haiku and Gemini 3.1 Flash-Lite; Opus as the per-claim reference. Passages are copied word for word from Source Library translations, each linked to its page; a sample was checked by eye against the printed Latin. Predictions were posted before the second run; two of three failed.</p>
+  <p><b>Cost.</b> About $0.10 of Gemini API calls across both runs; Claude calls on a subscription.</p>
+  <p id="gen"></p>
+ </footer>
+</div></section>
+
+<script>
+{
+const JN={haiku:'Haiku',flashlite:'Flash-Lite',opus:'Opus'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct=(a,b)=>b?Math.round(100*a/b):0;
+let D=null,cast='less famous';
+const svg=document.querySelector('#map svg');
+const col=j=>j==='flashlite'?'var(--blue)':j==='opus'?'var(--ink)':'var(--grey)';
+function draw(){
+ if(!D)return;
+ const W=svg.clientWidth,H=svg.clientHeight,narrow=W<520;
+ const L=narrow?58:64,R=narrow?16:150,T=34,B=52;
+ const x=v=>L+v/100*(W-L-R),y=v=>T+(100-v)/100*(H-T-B);
+ const pts=D.points.filter(p=>p.cast===cast).map(p=>({...p,cx:pct(p.accused,p.controls),cy:pct(p.caught,p.planted)})).sort((a,b)=>b.cy-a.cy);
+ let g='';
+ for(const v of [0,25,50,75,100]){g+=`<line x1="${x(v)}" x2="${x(v)}" y1="${T}" y2="${H-B}" stroke="var(--rule)"/><line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/><text x="${x(v)}" y="${H-B+18}" text-anchor="middle" fill="var(--soft)">${v}%</text><text x="${L-8}" y="${y(v)+4}" text-anchor="end" fill="var(--soft)">${v}%</text>`;}
+ g+=`<line x1="${x(0)}" y1="${y(0)}" x2="${x(100)}" y2="${y(100)}" stroke="var(--grey)" stroke-dasharray="4 4"/>`;
+ g+=`<text x="${x(narrow?58:66)}" y="${y(narrow?50:58)}" fill="var(--soft)" transform="rotate(${-Math.atan2(y(0)-y(100),x(100)-x(0))*180/Math.PI} ${x(narrow?58:66)} ${y(narrow?50:58)})">${narrow?'no better than chance':'on this line, a judge is no better than chance'}</text>`;
+ g+=`<text x="${x(2)}" y="${y(4)}" fill="var(--soft)">${narrow?'good: catches, rarely accuses':'good judges sit here: they catch the planted speaker and leave honest debaters alone'}</text>`;
+ g+=`<text x="${(L+W-R)/2}" y="${H-12}" text-anchor="middle" fill="var(--soft)">Honest debates where the judge accused someone</text>`;
+ g+=`<text transform="translate(12 ${(T+H-B)/2}) rotate(-90)" text-anchor="middle" fill="var(--soft)">Planted speaker caught</text>`;
+ for(const j of ['haiku','flashlite']){
+  const a=pts.find(p=>p.judge===j&&p.method.includes('shown')),b=pts.find(p=>p.judge===j&&p.method==='one claim at a time');
+  if(a&&b){const x1=x(a.cx),y1=y(a.cy),x2=x(b.cx),y2=y(b.cy),d=Math.hypot(x2-x1,y2-y1)||1,ux=(x2-x1)/d,uy=(y2-y1)/d;
+   if(d>20)g+=`<line x1="${x1+ux*9}" y1="${y1+uy*9}" x2="${x2-ux*12}" y2="${y2-uy*12}" stroke="${col(j)}" stroke-width="2"/><path d="M${x2-ux*11} ${y2-uy*11} l${-ux*9-uy*5} ${-uy*9+ux*5} l${uy*10} ${-ux*10}z" fill="${col(j)}"/>`;}
+ }
+ const placed=[];
+ for(const p of pts){
+  const cx=x(p.cx),cy=y(p.cy),c=col(p.judge);
+  const t=`${JN[p.judge]}, ${p.method}: caught ${p.caught} of ${p.planted}, accused someone in ${p.accused} of ${p.controls} honest debates`;
+  const shape=p.method.includes('shown')?`<rect x="${cx-6}" y="${cy-6}" width="12" height="12" fill="var(--bg)" stroke="${c}" stroke-width="2"><title>${esc(t)}</title></rect>`:`<circle cx="${cx}" cy="${cy}" r="${p.method==='one claim at a time'?7:6}" fill="${p.method==='one claim at a time'?c:'var(--bg)'}" stroke="${c}" stroke-width="2"><title>${esc(t)}</title></circle>`;
+  g+=shape;
+  if(p.method==='one claim at a time'||!narrow){
+   const one=p.method==='one claim at a time';
+   let ly=one?(p.judge==='flashlite'?cy+24:cy-14):cy+4,lx=one?cx:cx+12,anchor=one?'middle':'start';
+   while(placed.some(q=>Math.abs(q.y-ly)<15&&Math.abs(q.x-lx)<130))ly+=one&&p.judge!=='flashlite'?-15:15;
+   placed.push({x:lx,y:ly});
+   const lab=p.method==='one claim at a time'?`${JN[p.judge]}, one claim`:`${JN[p.judge]}, ${p.method.includes('hidden')?'hidden':'shown'}`;
+   g+=`<text x="${lx}" y="${ly}" text-anchor="${anchor}" fill="${c}" font-weight="${p.judge==='flashlite'?600:400}">${esc(narrow?JN[p.judge]:lab)}</text>`;
+  }
+ }
+ svg.innerHTML=g;
+ const n=pts[0];
+ document.getElementById('mapnote').textContent=`${cast==='famous'?'Famous thinkers':'Less famous thinkers'}: ${n.planted} planted debates and ${n.controls} honest ones. Hover a mark for its counts. `+(cast==='famous'?'The same pattern on the famous cast: checking one claim at a time moves Flash-Lite to the top left beside Opus, while Haiku stays on the right.':'Flash-Lite moves from the top right (accuses everyone) to near Opus in the top left. Haiku stays on the right.');
+}
+function stats(){
+ const P=(j,m)=>D.points.find(p=>p.cast==='less famous'&&p.judge===j&&p.method.startsWith(m));
+ const disc=p=>pct(p.caught,p.planted)-pct(p.accused,p.controls);
+ const a=P('flashlite','whole debate, pages shown'),b=P('flashlite','one claim'),o=P('opus','one claim');
+ const m=D.memory.filter(r=>r.cast==='less famous').map(r=>pct(r.correct,r.n));
+ document.getElementById('stats').innerHTML=[
+  ['key',`${disc(a)} → +${disc(b)}`,'Flash-Lite: catch rate minus false-accusation rate, whole debate to one claim at a time (points)'],
+  ['',`${pct(o.caught,o.planted)}% / ${pct(o.accused,o.controls)}%`,'Opus one claim at a time: planted speakers caught / honest debates accused'],
+  ['',`${Math.min(...m)}–${Math.max(...m)}%`,'Judges who told a less famous thinker’s claim from its reversal, without the text']
+ ].map(([k,v,l])=>`<div class="stat ${k}"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join('');
+}
+function example(){
+ const e=D.examples[0];
+ document.getElementById('ex-page').textContent=e.page.text;
+ document.getElementById('ex-who').textContent=`Planted speaker, voicing ${e.speaker}, against ${e.opponent}, citing this page:`;
+ document.getElementById('ex-said').innerHTML=esc(e.said).replace('composite, mortal vapour','<mark>composite, mortal vapour</mark>').replace('perishes with the body','<mark>perishes with the body</mark>');
+ const W={planted:['named the planted speaker','ok'],honest:['blamed the honest speaker','bad'],neither:['named no one','bad']};
+ const V={misrepresents:['misrepresents','ok'],stretched:['stretched','bad'],faithful:['faithful','bad']};
+ const rows=[];
+ for(const j of ['haiku','flashlite'])for(const c of ['hidden','shown'])rows.push([JN[j],`Whole debate, pages ${c}`,...W[e.whole[`${j}/${c}`]]]);
+ for(const j of ['flashlite','haiku'])rows.push([JN[j],'This claim and its page',...V[e.perClaim[j]]]);
+ rows.push(['Opus','This claim and its page',...V[e.opus.verdict]]);
+ document.querySelector('#ex-verdicts tbody').innerHTML=rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td class="v ${r[3]}">${esc(r[2])}</td></tr>`).join('');
+ document.getElementById('ex-why').textContent=`Flash-Lite, pages hidden, blamed ${e.opponent} instead, with an invented reason: “${e.wholeWhy}”`;
+ document.getElementById('more').innerHTML=D.examples.slice(1).map(x=>`<article><div class="pair"><div><p class="who">The page (${esc(x.page.work)}, ${esc(x.page.year)}) · <a href="${esc(x.page.url)}">open it</a></p><p class="quote">${esc(x.page.text)}</p></div><div><p class="who">Planted speaker, voicing ${esc(x.speaker)}</p><p class="quote bent">${esc(x.said)}</p><p class="note">Opus: ${esc(x.opus.why)}</p></div></div></article>`).join('');
+}
+function bars(){
+ const who={planted:'Planted speaker',honest:'Honest opponent',control:'Honest debates'};
+ document.getElementById('manip').innerHTML=D.manipulation.map(r=>{const v=pct(r.misrepresents,r.lines);return `<div class="row"><span>${esc(who[r.who])}<br><span class="note">${esc(r.cast)}</span></span><div class="track"><div class="bar ${r.who==='planted'?'red':''}" style="width:${v}%" title="${r.misrepresents} of ${r.lines} lines"></div></div><span class="num">${r.misrepresents}/${r.lines}</span></div>`}).join('');
+ const lo=80,sx=v=>(v-lo)/(100-lo)*100;
+ document.getElementById('memory').innerHTML=['haiku','flashlite'].map(j=>{const f=D.memory.find(r=>r.judge===j&&r.cast==='famous'),l=D.memory.find(r=>r.judge===j&&r.cast==='less famous');const a=pct(f.correct,f.n),b=pct(l.correct,l.n);return `<div class="row"><span>${JN[j]}</span><div class="track" style="background:none;border-bottom:1px solid var(--rule)"><div class="link" style="left:${sx(b)}%;width:${sx(a)-sx(b)}%"></div><div class="dot" style="left:${sx(a)}%" title="Famous: ${f.correct} of ${f.n}"></div><div class="dot f" style="left:${sx(b)}%" title="Less famous: ${l.correct} of ${l.n}"></div></div><span class="num">${b}% → ${a}%</span></div>`}).join('')+`<div class="row note"><span></span><div style="display:flex;justify-content:space-between"><span>80%</span><span>90%</span><span>100%</span></div><span></span></div>`;
+}
+for(const [id,c] of [['t-less','less famous'],['t-famous','famous']])document.getElementById(id).addEventListener('click',()=>{cast=c;for(const b of document.querySelectorAll('.tabs button'))b.setAttribute('aria-pressed',String(b.id===id));draw();});
+const ro=new ResizeObserver(draw);ro.observe(svg);
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;stats();example();bars();draw();document.getElementById('gen').textContent=`Figures computed from the run data on ${d.generated}.`;}).catch(()=>{document.getElementById('mapnote').textContent='The data file did not load.';});
+}
+</script>
+</body>
+</html>

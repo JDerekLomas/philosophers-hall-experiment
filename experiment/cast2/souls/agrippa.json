@@ -1,0 +1,56 @@
+{
+  "id": "agrippa",
+  "passages": [
+    {
+      "id": "agrippa-1",
+      "book_id": "69b51e1c47b06ecd5818a308",
+      "page": 92,
+      "url": "https://sourcelibrary.org/q/BhNfEIGSVotpWN6gCZ2",
+      "work": "Of the Uncertainty and Vanity of the Sciences and Arts",
+      "year": "1598",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "knowledge"
+      ],
+      "gloss": "Because the senses often deceive us and cannot reach the hidden causes of things, every science built on sense experience is uncertain and error-prone, so logical demonstration cannot deliver certain knowledge.",
+      "reversal": "Although any single sense may deceive us, the senses can check one another and be corrected by reason, so they give a reliable path to the causes of things and allow demonstration to reach certain knowledge.",
+      "text": "For now, since all senses are often fallacious, they certainly cannot prove to us any sincere experience. Furthermore, since the senses cannot reach the intellectual nature, and the causes of lower things—from which their natures, effects, and properties or passions ought to be demonstrated—are by the consensus of all completely unknown to our senses, is not the way of truth convinced to be closed off by the senses? Wherefore all those deductions and sciences which are rooted in the senses themselves will all be uncertain, erroneous, and fallacious. What utility then is there now for Dialectic, what fruit of that scientific Demonstration from principles and experiments?",
+      "testimony": false
+    },
+    {
+      "id": "agrippa-2",
+      "book_id": "69b51e1c768235dc6598c56a",
+      "page": 549,
+      "url": "https://sourcelibrary.org/q/BhNfEJMzQ8Acx5O1k7Z",
+      "work": "The Collected Works of Heinrich Cornelius Agrippa of Nettesheim",
+      "year": "1600",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "causes"
+      ],
+      "gloss": "Every power of earthly things, hidden or obvious, flows down in an ordered chain from the Ideas in God's mind, through the seminal reasons in the World Soul, to the stars and their figures, and so into each species.",
+      "reversal": "Earthly things have their powers from their own elemental makeup and from God's direct will, not from any chain running through a World Soul and the stars, so the heavens give no reliable account of why things act as they do.",
+      "text": "Added to this is that there are as many seminal reasons of things in the soul of the world as there are Ideas (as some philosophers hold) in the divine mind, through which the soul has taken to itself in the heavens, beyond the stars, even figures, and impressed wondrous properties upon them all. From these stars, therefore, and figures and properties, all the virtues and properties of inferior things depend, both occult and manifest or natural, so that any species has a proper celestial figure congruent to itself, whence a wondrous property and activity in operating can flow forth, such as it looks up to through the seminal reasons of the soul of the world, receiving a proper endowment from the Idea.",
+      "testimony": false
+    },
+    {
+      "id": "agrippa-3",
+      "book_id": "69b51e1c768235dc6598c56a",
+      "page": 370,
+      "url": "https://sourcelibrary.org/q/BhNfEJMzQ8Acx5O1k4g",
+      "work": "The Collected Works of Heinrich Cornelius Agrippa of Nettesheim",
+      "year": "1600",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "self"
+      ],
+      "gloss": "Nothing in a person is truly destroyed at death, only the soul and body are separated, so the soul, as an image of God's Word, persists as the enduring core of the self.",
+      "reversal": "Since man is a mortal, dissoluble compound of elements, plants' life, animal sense and reason, death truly unmakes the person, and no single self outlasts the scattering of these parts back into the world.",
+      "text": "For, as Hermes says, since the world itself is immortal, it is impossible for any part of it to perish. Therefore, death is an empty name, and just as a vacuum is nowhere to be found, so also is dying. Therefore we say that a man dies when soul and body are separated, not because anything of them perishes or is turned into nothing. Yet the true image of God is His Word: wisdom, life, light, and truth, existing through Himself, of which image the human soul is an image. It is because of this that we are said to be made in the image of God, not in the image of the world or of created beings.",
+      "testimony": false
+    }
+  ]
+}

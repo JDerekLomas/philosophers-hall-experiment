@@ -1,0 +1,56 @@
+{
+  "id": "bruno",
+  "passages": [
+    {
+      "id": "bruno-1",
+      "book_id": "695272feab34727b1f048676",
+      "page": 320,
+      "url": "https://sourcelibrary.org/q/BejgTOg3pxq9OAd9StM",
+      "work": "Le Opere Italiane di Giordano Bruno",
+      "year": "1888",
+      "edition_language": "Italian",
+      "text_source": "translation",
+      "topics": [
+        "being"
+      ],
+      "gloss": "There is something rather than nothing because an infinitely powerful, ungrudging divine source cannot stay barren but must pour itself out fully, producing an infinite universe of countless worlds as its unshrunken image.",
+      "reversal": "The divine source is sufficient in its own hidden unity and has no need to unfold into anything, so the existence of a world is a free, unnecessary gift that could just as well have been withheld.",
+      "text": "Why would you want that center of divinity—which can amplify itself infinitely into an infinite sphere (if one might speak thus)—to remain sterile like an envious being, rather than making itself communicable, a father, fertile, adorned, and beautiful? Why would it want to communicate itself in a diminished way and (better said) not communicate itself at all, rather than according to the reason of its glorious power and being? Why should the infinite capacity be frustrated, the possibility of infinite worlds that could exist be defrauded, and the excellence of the divine image be prejudiced—which ought to shine forth more in an uncontracted mirror, and according to its way of being, infinite and immense?",
+      "testimony": false
+    },
+    {
+      "id": "bruno-2",
+      "book_id": "6952dbc477f38f6761bc75f1",
+      "page": 277,
+      "url": "https://sourcelibrary.org/q/BekMdzNRbmvH4WzKeW5",
+      "work": "Collected Works of Giordano Bruno the Nolan",
+      "year": "1830",
+      "edition_language": "Italian",
+      "text_source": "translation",
+      "topics": [
+        "causes"
+      ],
+      "gloss": "The regular working of nature comes from a single universal intellect, the chief power of the world-soul that forms everything from within, so natural events follow from an abiding cause rather than from bare chance.",
+      "reversal": "No inner world-soul or universal intellect guarantees nature's course, so the sun's rising tomorrow rests only on custom and probable expectation, not on any knowable abiding cause.",
+      "text": "Dic. Now, since we have resolved the difference between these things, I first desire that you present your view regarding the causes, and then regarding the principles. As for the causes, I would first like to know about the primary efficient cause, and the formal cause, which you say is joined to the efficient; in addition to the final cause, which is understood as the motive force of the latter. Teo. Your proposed order of inquiry pleases me greatly. Now, regarding the effective cause, I say that the universal efficient cause is the universal intellect, which is the primary and principal faculty of the soul of the world, which itself is the world's universal form.",
+      "testimony": false
+    },
+    {
+      "id": "bruno-3",
+      "book_id": "694b3a03ffae839f0ec62004",
+      "page": 215,
+      "url": "https://sourcelibrary.org/q/BeXgGICK3ElArcabjAV",
+      "work": "The Latin Works of Giordano Bruno",
+      "year": "1879",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "universals"
+      ],
+      "gloss": "A single universal form, like an infinite light, is really shared by all things in differing degrees, so that particular forms and colors are real participations in one source rather than mere names.",
+      "reversal": "There is no universal form shared by things; only individual bodies exist, and words like 'redness' or 'form' are just labels the mind attaches to resembling particulars.",
+      "text": "This form is said to descend by certain degrees, giving being to all things; and matter is said to ascend to this form through those same degrees. From the difference, otherness, and diversity in how this matter and this form participate in these degrees, the difference, otherness, and diversity of all beings proceeds. This universal form of being is an infinite light; it relates to the forms of all things just as the essential nature of light relates to the various forms of shared light, luminaries, and colors. Through this light—which is shared in different ways among diverse beings—matter is extended according to various figures.",
+      "testimony": false
+    }
+  ]
+}

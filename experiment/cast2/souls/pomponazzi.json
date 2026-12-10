@@ -1,0 +1,56 @@
+{
+  "id": "pomponazzi",
+  "passages": [
+    {
+      "id": "pomponazzi-1",
+      "book_id": "695d0e6c3193c630d70495ca",
+      "page": 60,
+      "url": "https://sourcelibrary.org/q/Bf1JQeD4alZVhlkqOHU",
+      "work": "Treatise on the Immortality of the Soul",
+      "year": "1534",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "mindbody"
+      ],
+      "gloss": "The human intellect is always tied to the body because it needs the body as its source of material: it is moved and perfected by bodily objects, unlike the celestial Intelligences, which only act on their bodies and take nothing from them.",
+      "reversal": "The human intellect is like the celestial Intelligences: it needs the body only as the thing it moves and governs, receiving nothing from it and giving to it alone.",
+      "text": "But the human intellect, in all its work, is the act of an organic body, since it always depends on the body as an object. There is also a difference between an Intelligence and the human intellect in how they depend on an organ: for the human intellect receives information and is perfected through a physical object, since it is moved by it. However, an Intelligence receives nothing from a celestial body, but only gives to it.",
+      "testimony": false
+    },
+    {
+      "id": "pomponazzi-2",
+      "book_id": "69905f2040bc3a0478efaf14",
+      "page": 328,
+      "url": "https://sourcelibrary.org/q/BgOavrifss7SBMBAR20",
+      "work": "De Incantationibus",
+      "year": "1556",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "freewill"
+      ],
+      "gloss": "The stars give people inclinations, but these do not destroy free will, so Brutus could have avoided his bad end and Augustus could have ended badly.",
+      "reversal": "Because the dispositions given by the heavens determine what people will choose, free will cannot override them, so Brutus could not have escaped his unhappy end and Augustus could not have failed to prosper.",
+      "text": "Having established these points, the response to everything introduced there is clear: for even while those dispositions made by the heavens remain, and even when reason is loose, free will original: \"liberum arbitrium,\" the capacity of a person to make their own choices regardless of external influences like the stars. does not perish; indeed, it can even be further perfected. Thus, Brutus could have escaped such an unhappy end, and Augustus could have been unhappy",
+      "testimony": false
+    },
+    {
+      "id": "pomponazzi-3",
+      "book_id": "69905f2040bc3a0478efaf14",
+      "page": 216,
+      "url": "https://sourcelibrary.org/q/BgOavrifss7SBMBAR0C",
+      "work": "De Incantationibus",
+      "year": "1556",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "causes"
+      ],
+      "gloss": "We can reliably predict one event from another even when neither causes the other, because both come from the same underlying natural cause.",
+      "reversal": "We can only legitimately infer a future event from a present one when the present one is itself the direct cause of what we predict; mere co-occurrence from a shared source gives no grounds for expectation.",
+      "text": "However, it must be known that it is possible for one thing to be known through another—as, for example, *b* might be known through *a*—and yet *a* is neither the cause of *b*, nor is *a* the effect of that same *b*. One thing is known by another in various ways. Truly, since both *a* and *b* proceed from the same cause, therefore from the knowledge of either, both can be known.",
+      "testimony": false
+    }
+  ]
+}

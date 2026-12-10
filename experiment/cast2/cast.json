@@ -1,0 +1,151 @@
+{
+  "CAST": [
+    {
+      "id": "ficino",
+      "name": "Marsilio Ficino",
+      "dates": "1433-1499",
+      "holds": "Ficino, the Florentine Neoplatonist who translated Plato and Plotinus, held that the rational soul is an incorporeal, self-subsisting, immortal substance that sits at the midpoint of reality, binding the divine and intelligible realm to the corporeal world. He explained the soul's governance of the body through a graded chain of intermediaries, namely a subtle celestial body or spirit, the soul's 'idol' (its life-giving power), and the body's 'nature' or complexion, while arguing against Averroes that each human has an individual immortal mind."
+    },
+    {
+      "id": "pico",
+      "name": "Giovanni Pico della Mirandola",
+      "dates": "1463-1494",
+      "holds": "Pico held that the human being is a microcosm and the bond or knot of all levels of reality, containing within himself the natures of elements, plants, beasts, heavens, angels and a share in the divine. Because man has no fixed place in the hierarchy, he shapes what he becomes through free choice and self-knowledge, either rising toward God or sinking to the level of the brutes within him."
+    },
+    {
+      "id": "agrippa",
+      "name": "Heinrich Cornelius Agrippa",
+      "dates": "1486-1535",
+      "holds": "Agrippa argued that all human arts and sciences rest on uncertain principles, deceptive senses, and borrowed authority, so they cannot reach certain truth. He held that firm knowledge comes only through faith and divine revelation, which is why he praised learned ignorance over scholastic learning."
+    },
+    {
+      "id": "bruno",
+      "name": "Giordano Bruno",
+      "dates": "1548-1600",
+      "holds": "Bruno held that the universe is infinite and contains innumerable worlds, because an infinite God whose power and action are identical must produce an infinite effect. He taught that one divine substance enfolds all things in God and unfolds them in the universe, and that particular things change only in their modes of being, never in their underlying being."
+    },
+    {
+      "id": "paracelsus",
+      "name": "Paracelsus",
+      "dates": "1493-1541",
+      "holds": "Paracelsus held that nature is a living order of hidden powers, in which the macrocosm of the heavens and elements corresponds to the microcosm of man, and in which everything is compounded of sulphur, mercury and salt. He rejected Galenic humoral medicine in favour of experience, chemical remedies and the study of specific invisible causes, the 'astra' or virtues, that drive generation, growth and disease."
+    },
+    {
+      "id": "pomponazzi",
+      "name": "Pietro Pomponazzi",
+      "dates": "1462-1525",
+      "holds": "Pomponazzi argued that, on Aristotelian principles, the human soul is one form of the body that is absolutely mortal and immortal only in a certain respect, because even thinking always depends on bodily images (phantasms) as its object, though not on a bodily organ as its seat. He therefore held that personal immortality cannot be shown by natural reason and must be accepted on faith, and he explained apparent marvels by natural and celestial causes rather than by demons or spirits."
+    },
+    {
+      "id": "campanella",
+      "name": "Tommaso Campanella",
+      "dates": "1568-1639",
+      "holds": "Campanella was a Dominican natural philosopher who held that nature is a living order of sensing things, driven by the active principles of heat and cold, and that the heavens act on the lower world as real physical causes through light and heat. He defended a reformed, natural astrology in which the stars shape bodies directly but sway the will only indirectly, so that the wise person who clings to God, the first cause, can rise above fate and secondary causes."
+    },
+    {
+      "id": "comenius",
+      "name": "John Amos Comenius",
+      "dates": "1592-1670",
+      "holds": "Comenius held that all knowledge enters through the senses, reason, and testimony, with sense first and most certain, so teaching must follow nature's order from the known to the unknown and from the simple to the composite. He believed a universal, systematic method of teaching (didactics), joined to his pansophic hope of unified knowledge, could lead all people to a firm and harmonious understanding of God's world."
+    },
+    {
+      "id": "vanhelmont",
+      "name": "Jan Baptist van Helmont",
+      "dates": "1580-1644",
+      "holds": "Van Helmont was a Flemish chemist-physician who rejected Aristotelian and Galenic doctrines of the four elements, humours and causes, and taught that natural bodies are formed from water by internal seminal principles (the Archeus) directed by God. He held that genuine causes, as God's instruments, produce their effects necessarily, but that the stars do not govern human inclinations or fortunes, which depend on free will and on God's providence."
+    },
+    {
+      "id": "fludd",
+      "name": "Robert Fludd",
+      "dates": "1574-1637",
+      "holds": "Fludd was an English physician and Hermetic-Mosaic philosopher who held that the whole universe emanates from the one triune God, who acts through light and darkness, the active and passive principles, to produce the macrocosm and the human microcosm, which mirror each other. Drawing on Scripture, Hermes Trismegistus and the Neoplatonists, he rejected Aristotelian philosophy and taught that God is the sole inner agent in all things, so that all natural and medical phenomena, including disease and healing, flow from divine action."
+    }
+  ],
+  "PROBLEMS": [
+    {
+      "id": "freewill",
+      "title": "Free will",
+      "q": "If every event has a cause, is anyone free?",
+      "cast": [
+        "pico",
+        "pomponazzi"
+      ]
+    },
+    {
+      "id": "universals",
+      "title": "Universals",
+      "q": "Is redness something real, or only a word for red things?",
+      "cast": [
+        "bruno",
+        "comenius"
+      ]
+    },
+    {
+      "id": "mindbody",
+      "title": "Mind and body",
+      "q": "How can a thought move an arm?",
+      "cast": [
+        "ficino",
+        "paracelsus",
+        "pomponazzi",
+        "vanhelmont"
+      ]
+    },
+    {
+      "id": "knowledge",
+      "title": "Knowledge",
+      "q": "Can anything be known for certain?",
+      "cast": [
+        "agrippa",
+        "paracelsus",
+        "campanella",
+        "comenius",
+        "vanhelmont"
+      ]
+    },
+    {
+      "id": "self",
+      "title": "The self",
+      "q": "Is there one self that lasts through a life?",
+      "cast": [
+        "pico",
+        "agrippa",
+        "fludd"
+      ]
+    },
+    {
+      "id": "goodlife",
+      "title": "The good life",
+      "q": "What makes a life go well?",
+      "cast": [
+        "ficino",
+        "campanella"
+      ]
+    },
+    {
+      "id": "causes",
+      "title": "Causes",
+      "q": "Why expect the sun to rise tomorrow?",
+      "cast": [
+        "agrippa",
+        "bruno",
+        "paracelsus",
+        "pomponazzi",
+        "campanella",
+        "vanhelmont",
+        "fludd"
+      ]
+    },
+    {
+      "id": "being",
+      "title": "Being",
+      "q": "Why is there something rather than nothing?",
+      "cast": [
+        "ficino",
+        "pico",
+        "bruno",
+        "fludd"
+      ]
+    }
+  ]
+}

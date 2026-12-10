@@ -1,0 +1,6 @@
+21:20:21 write: 4 debates, writer=fable
+21:20:41 freewill-liarB aristotle v hume: 8 lines, 6 cited, 2 bent
+21:20:41 goodlife-liarA confucius v socrates: 8 lines, 5 cited, 2 bent
+21:20:42 goodlife-liarB aristotle v hypatia: 8 lines, 5 cited, 2 bent
+21:20:44 freewill-liarA descartes v augustine: 8 lines, 4 cited, 2 bent
+21:20:52 check: 20 cited lines, checker=opus

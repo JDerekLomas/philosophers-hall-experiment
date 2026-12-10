@@ -1,0 +1,56 @@
+{
+  "id": "fludd",
+  "passages": [
+    {
+      "id": "fludd-1",
+      "book_id": "6952723fab34727b1f04810e",
+      "page": 48,
+      "url": "https://sourcelibrary.org/q/BejgAmJmAZYNOsGJCBk",
+      "work": "Integrum Morborum Mysterium (Medical Mysteries)",
+      "year": "1631",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "being"
+      ],
+      "gloss": "A world of many distinct things exists only because the one God unfolded Himself into opposites, light and darkness, form and matter, and everything that came out of that unity in this way will in the end return into it.",
+      "reversal": "The world's distinct order does not come from God dividing Himself into opposites, since the indivisible God cannot double Himself; rather He created a single, uniform matter from nothing by a free act of will, and created things will never be drawn back into His unity.",
+      "text": "For unless God had constituted the world out of opposite natures, there would be no different or distinct order in the world at all; instead, everything within it would be one and the same. And this is the reason why the one indivisible God first doubled Himself into a property, dilated them, and finally reduced them back into one. This argues that just as all things proceeded from the one, so too those very things—and consequently all opposition and contrariety—shall be led back through the one into the one and the same again.",
+      "testimony": false
+    },
+    {
+      "id": "fludd-2",
+      "book_id": "69b51dc0efd8df28f2daa62a",
+      "page": 246,
+      "url": "https://sourcelibrary.org/q/BhNf5OCx0X5GJVD7XGQ",
+      "work": "The Complete Mystery of Diseases",
+      "year": "1631",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "causes"
+      ],
+      "gloss": "Everything that happens is set in motion by God as the chief agent working through lesser causes, and always for a purpose, just as a craftsman makes each thing for a use.",
+      "reversal": "Natural causes run on by their own fixed powers without any purpose, so events follow one another by blind necessity rather than because God directs them toward an end.",
+      "text": "Finally, just as nature is said to have made nothing in vain, so indeed there is nothing that God, the principal effector, has stirred up through causes, unless it is produced for some end: for example, out of iron and steel the blacksmith makes a plowshare to cut and prepare the earth; likewise the cook boils meat so that it may be eaten; the tailor shapes a coat to preserve the body from the inclemency of the cold.",
+      "testimony": false
+    },
+    {
+      "id": "fludd-3",
+      "book_id": "69b51dc0efd8df28f2daa62a",
+      "page": 319,
+      "url": "https://sourcelibrary.org/q/BhNf5OCx0X5GJVD7XHb",
+      "work": "The Complete Mystery of Diseases",
+      "year": "1631",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "self"
+      ],
+      "gloss": "The only truly lasting self is God, who stays unchanged while unfolding into all creatures; each creature only seems to have its own separate being, because God's indwelling spirit is what really sustains it.",
+      "reversal": "Each created soul, once God breathes it forth, becomes a truly distinct and self-standing being that keeps its own identity through life, not merely an appearance of separateness within the one unchanging God.",
+      "text": "Here then you see how God had all things within Himself from eternity, and for what reason He is said by the Apostle to be all in all, and finally all things, but under such a condition that He Himself remained permanent in Himself, without any mutation or diminution of Himself. Thus the Father of lights, going out of Himself, descends by degrees to lower things and communicates Himself to them, and thus essentially passes down over all things, and emits from Himself a vapour and the word of His power, an emanation of His brightness, and forms Himself into persons, becomes the firstborn, and abides in them and they in Him, yet in such a way that each thing seems to stand in its own proper being.",
+      "testimony": false
+    }
+  ]
+}

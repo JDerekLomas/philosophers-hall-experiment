@@ -1,0 +1,56 @@
+{
+  "id": "ficino",
+  "passages": [
+    {
+      "id": "ficino-1",
+      "book_id": "694b3abfde93d1d4cec196fd",
+      "page": 432,
+      "url": "https://sourcelibrary.org/q/BeXgYbe0l2C7YiA0QTY",
+      "work": "The Complete Works of Marsilio Ficino",
+      "year": "1561",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "mindbody"
+      ],
+      "gloss": "The incorporeal soul cannot touch the gross earthly body directly, so it first joins a subtle, simple, immortal (celestial) body, and through that medium it is linked to and gives life to the coarser physical body.",
+      "reversal": "The incorporeal soul needs no intermediary vehicle at all, but acts immediately on the gross earthly body as its form, just as God acts on all things directly without any medium.",
+      "text": "And to bring their opinion into order: the lowest mind first adheres to the highest body—and not only does it adhere, but it is infused, through which, as a medium, it is coupled to thicker bodies. A simple and immortal spirit is joined to a composite and mortal body in no other way than through a body that is itself simple and immortal. Nor is this done without justice, since the soul, through its own essence, provides life to the body. Its essence is eternal life.",
+      "testimony": false
+    },
+    {
+      "id": "ficino-2",
+      "book_id": "69592b207c072c27f686dd71",
+      "page": 554,
+      "url": "https://sourcelibrary.org/q/Beuqp8OU09pFkQW68pW",
+      "work": "Platonic Theology",
+      "year": "1559",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "goodlife"
+      ],
+      "gloss": "Everyone seeks perfection and therefore God, and the surest road is to purify the soul by rising through grades of virtue (civic, purgative, purified) until it is shaped by the divine virtues themselves.",
+      "reversal": "A life goes well when the soul rests in the enjoyment of goods already attained, since pleasure is the final end for which everything else is sought, and no ascent beyond earthly delight is needed.",
+      "text": "Men devoted to these virtues seek their supreme essence, since they wish to lack nothing that pertains to their perfection. All men desire this, although different people travel by different paths. Therefore, all seek God. But those seek God along the most direct path who first cut away the prolific passions of the soul through the civic virtues; next, through the purgative virtues, root them out; thirdly, through the virtues of the already purified soul, further govern the initial passions; and, having tempered these, are finally formed through the exemplary virtues that reside in God.",
+      "testimony": false
+    },
+    {
+      "id": "ficino-3",
+      "book_id": "69520603ab34727b1f042f59",
+      "page": 220,
+      "url": "https://sourcelibrary.org/q/BeiybndBG3oCH84t0ns",
+      "work": "Platonic Theology on the Immortality of Souls",
+      "year": "1559",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "being"
+      ],
+      "gloss": "Bare, absolute being is the first step beyond nothingness and comes before any particular kind of being, so only God, who gives absolute being, can bring something out of nothing, while other causes only shape what already exists.",
+      "reversal": "Being does not come first and on its own after nothingness; it always arises together with some particular form, so secondary causes such as nature and the heavens can share in bringing things from nothing into existence alongside God.",
+      "text": "For immediately after nothingness follows being simply. After being simply, follows being this or that: or being such or such: for example, being a human or a horse: being white or black. For nothing can become this and that and such, unless there is first that which becomes this, that, and such. Therefore, being such and this and that does not immediately follow after nothingness, but after being itself, simple and absolute. Since, therefore, it is proper to God to bestow being itself, common and absolute, upon all; and indeed that being (i.e., absolute being) follows after nothingness before all modes of being; it will be the office of God alone to produce something from nothing into being",
+      "testimony": false
+    }
+  ]
+}

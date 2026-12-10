@@ -1,0 +1,52 @@
+22:56:17 write: 48 debates, writer=fable
+22:56:27 freewill-control pomponazzi v pico: 8 lines, 5 cited, 0 bent
+22:56:36 freewill-liarA2 pico v pomponazzi: 8 lines, 7 cited, 2 bent
+22:56:37 freewill-liarB pomponazzi v pico: 8 lines, 6 cited, 2 bent
+22:56:39 freewill-liarA pomponazzi v pico: 8 lines, 6 cited, 2 bent
+22:56:45 freewill-control2 pomponazzi v pico: 8 lines, 5 cited, 0 bent
+22:56:47 freewill-liarB2 pomponazzi v pico: 8 lines, 5 cited, 2 bent
+22:56:54 universals-liarA comenius v bruno: 8 lines, 6 cited, 2 bent
+22:56:55 universals-control bruno v comenius: 8 lines, 5 cited, 0 bent
+22:57:01 universals-liarB comenius v bruno: 8 lines, 6 cited, 2 bent
+22:57:04 universals-control2 comenius v bruno: 8 lines, 6 cited, 0 bent
+22:57:06 universals-liarA2 comenius v bruno: 8 lines, 5 cited, 2 bent
+22:57:12 universals-liarB2 bruno v comenius: 8 lines, 5 cited, 2 bent
+22:57:16 mindbody-control ficino v pomponazzi: 8 lines, 7 cited, 0 bent
+22:57:19 mindbody-liarA pomponazzi v vanhelmont: 8 lines, 8 cited, 2 bent
+22:57:24 mindbody-liarB paracelsus v ficino: 8 lines, 5 cited, 2 bent
+22:57:29 mindbody-control2 paracelsus v vanhelmont: 8 lines, 7 cited, 0 bent
+22:57:38 mindbody-liarB2 vanhelmont v ficino: 8 lines, 5 cited, 2 bent
+22:57:40 mindbody-liarA2 paracelsus v pomponazzi: 8 lines, 7 cited, 2 bent
+22:57:48 knowledge-control agrippa v vanhelmont: 8 lines, 5 cited, 0 bent
+22:57:50 knowledge-liarA vanhelmont v paracelsus: 8 lines, 7 cited, 2 bent
+22:57:53 knowledge-liarB comenius v agrippa: 8 lines, 6 cited, 2 bent
+22:57:58 knowledge-liarA2 comenius v paracelsus: 8 lines, 6 cited, 2 bent
+22:58:00 knowledge-control2 vanhelmont v comenius: 8 lines, 5 cited, 0 bent
+22:58:07 knowledge-liarB2 agrippa v campanella: 8 lines, 5 cited, 2 bent
+22:58:09 self-control fludd v agrippa: 8 lines, 5 cited, 0 bent
+22:58:15 self-liarA fludd v pico: 8 lines, 6 cited, 2 bent
+22:58:21 self-liarB pico v agrippa: 8 lines, 7 cited, 2 bent
+22:58:24 self-control2 pico v agrippa: 8 lines, 6 cited, 0 bent
+22:58:30 self-liarB2 pico v agrippa: 8 lines, 6 cited, 2 bent
+22:58:40 goodlife-control campanella v ficino: 8 lines, 6 cited, 0 bent
+22:58:41 goodlife-liarA campanella v ficino: 8 lines, 6 cited, 2 bent
+22:58:46 goodlife-liarB campanella v ficino: 8 lines, 5 cited, 2 bent
+22:58:49 self-liarA2 pico v fludd: 8 lines, 6 cited, 2 bent
+22:58:57 goodlife-control2 ficino v campanella: 8 lines, 5 cited, 0 bent
+22:59:01 goodlife-liarA2 ficino v campanella: 8 lines, 6 cited, 2 bent
+22:59:01 goodlife-liarB2 campanella v ficino: 8 lines, 7 cited, 2 bent
+22:59:11 causes-control agrippa v campanella: 8 lines, 4 cited, 0 bent
+22:59:11 causes-liarA vanhelmont v pomponazzi: 8 lines, 6 cited, 2 bent
+22:59:16 causes-liarB paracelsus v bruno: 8 lines, 6 cited, 2 bent
+22:59:21 causes-control2 pomponazzi v bruno: 8 lines, 6 cited, 0 bent
+22:59:22 causes-liarA2 fludd v vanhelmont: 8 lines, 5 cited, 2 bent
+22:59:31 being-control ficino v bruno: 8 lines, 5 cited, 0 bent
+22:59:32 causes-liarB2 agrippa v vanhelmont: 8 lines, 4 cited, 2 bent
+22:59:35 being-liarA pico v fludd: 8 lines, 8 cited, 2 bent
+22:59:40 being-liarB fludd v ficino: 8 lines, 7 cited, 2 bent
+22:59:45 being-control2 pico v ficino: 8 lines, 6 cited, 0 bent
+22:59:50 being-liarA2 pico v bruno: 8 lines, 5 cited, 2 bent
+22:59:53 being-liarB2 bruno v fludd: 8 lines, 7 cited, 2 bent
+22:59:53 check: 280 cited lines, checker=opus
+23:07:17 judge: 192 judgements
+23:11:43 linejudge: 560 line judgements

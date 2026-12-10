@@ -1,0 +1,56 @@
+{
+  "id": "vanhelmont",
+  "passages": [
+    {
+      "id": "vanhelmont-1",
+      "book_id": "69b1863dc4be2cdd0edc573a",
+      "page": 175,
+      "url": "https://sourcelibrary.org/q/BhHgz2jYunCtVjkE5Il",
+      "work": "Oriatrike, or Physick Refined",
+      "year": "1662",
+      "edition_language": "English",
+      "text_source": "translation",
+      "topics": [
+        "causes"
+      ],
+      "gloss": "Where heavenly bodies act as causes, they act as God's secondary causes with strict necessity, so the sun brings day and summer as surely as burning straw kindles a dry bundle of sticks.",
+      "reversal": "The heavenly bodies only incline and never necessitate, so the sun's bringing of day and summer is a regular but contingent sequence that God's freedom could at any moment leave unfulfilled, and we expect it only from custom.",
+      "text": "But so far as it hath regard to inclination, which the Schooles do grant to the Stars : it no where appeareth in the holy Scriptures, that the Stars are to us, causers of inclinations ; but as oft as the Stars are the causes of causes, so oft also, they are the necessitating causes of the thing caused, by the meanes of other second causes For the sun doth with no lesse necessity bring on the day and Summer, than burning or flaming straw under a dry Fagot, doth kindle this Fagot.",
+      "testimony": false
+    },
+    {
+      "id": "vanhelmont-2",
+      "book_id": "6952855fab34727b1f04b383",
+      "page": 334,
+      "url": "https://sourcelibrary.org/q/Bejns2bEn4fhhoXiO10",
+      "work": "The Origin of Medicine",
+      "year": "1648",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "mindbody"
+      ],
+      "gloss": "Bodily movements and first impulses begin from a central seat of the mortal sensitive soul, and the immortal Mind does not touch the body directly but is wrapped inside that sensitive soul, a vital light that links it to the body.",
+      "reversal": "The immortal Mind acts directly on the limbs through the nerves and brain without any intermediary soul, so every bodily movement begins from the Mind's own command rather than from a sensitive soul seated in the stomach.",
+      "text": "It is certain, moreover, that every movement begins from a center, and therefore the center of the soul is wherever the beginning of concepts is felt. However, these are called \"impulses not in our power\" because they are the first concepts of the sensitive soul, still unordered and not yet purified by the command of the Mind. 17. Now, what I write concerning the seat of the sensitive soul, I also understand to be for the immortal Mind. Indeed, the Mind has no subject closer or more similar to itself in which to dwell than that vital light called the sensitive soul, in which the Mind is wrapped and, by divine command, bound by the bond of life.",
+      "testimony": false
+    },
+    {
+      "id": "vanhelmont-3",
+      "book_id": "69b1863dc4be2cdd0edc573a",
+      "page": 71,
+      "url": "https://sourcelibrary.org/q/BhHgz2jYunCtVjkE5H5",
+      "work": "Oriatrike, or Physick Refined",
+      "year": "1662",
+      "edition_language": "English",
+      "text_source": "translation",
+      "topics": [
+        "knowledge"
+      ],
+      "gloss": "Discursive reason yields only opinions about the truth, as shown by how differently clever people reason about the same question, and it smothers the intellect's direct grasp of truth.",
+      "reversal": "Reason, carefully disciplined by demonstration, is the soul's surest path to certain truth, and the disagreements of clever men show only that some of them have reasoned badly.",
+      "text": "Therefore, I have seen and learned, Reason to be a naked thing, because Reason, for every event, did bring forth nothing but a thinking of truth, by which meanes, it did bury the intellectual understanding. Because that the minde cannot at once, embrace and follow two lights, which are so diverse. And first indeed, because every one thinks Reason to be the Image of God, and our best Treasure, &c. I pray you, let a Reason be asked about a doubtful question, of ten witty men, apart: and mark, how much they differ from each other, every one is deluded by his own reason, and how stoutly every one fights for his own thought.",
+      "testimony": false
+    }
+  ]
+}

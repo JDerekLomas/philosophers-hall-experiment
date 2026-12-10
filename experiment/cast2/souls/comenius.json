@@ -1,0 +1,39 @@
+{
+  "id": "comenius",
+  "passages": [
+    {
+      "id": "comenius-1",
+      "book_id": "69c821446c6f3cc53c84aa06",
+      "page": 371,
+      "url": "https://sourcelibrary.org/q/BhtGFk3gfK31fryLsxP",
+      "work": "Opera didactica omnia",
+      "year": "1657",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "knowledge"
+      ],
+      "gloss": "Certain, indubitable knowledge comes only from seeing and testing things for oneself, while belief resting on others' authority is shaky and gives way as soon as a rival authority is set against it.",
+      "reversal": "Because the senses, imprisoned in the body, often deceive us, certain knowledge comes not from seeing for oneself but from trusting the reliable testimony of learned authorities and Scripture, which steady the mind where personal experience wavers.",
+      "text": "Because only autopsia seeing for oneself ends disputes and makes knowledge certain, all things that are taught must be brought to the evidence of the senses. (Truly, this alone generates a true, full, and indubitable knowledge of things. One certainly carries the image of Rome, Paris, or India in the mind more fixedly if they have surveyed it in person once than someone who hears it described six hundred times by those who have visited. A mathematician knows the dimensions of the Heavens through his own experiments more certainly than someone who merely believes they were found so by others. For such a person believes because of authority. If you oppose that authority with another, he will immediately waver.",
+      "testimony": false
+    },
+    {
+      "id": "comenius-3",
+      "book_id": "6984e8498a2f054f912420b7",
+      "page": 89,
+      "url": "https://sourcelibrary.org/q/Bg5XfEiexP4hbL8jSB7",
+      "work": "A Forerunner of Universal Wisdom",
+      "year": "1644",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "universals"
+      ],
+      "gloss": "Common forms such as beauty or goodness are real features shared by things, and we reach them by induction, stripping away what is inessential until the pure form remains as a standard for judging everything.",
+      "reversal": "There is no pure form of beauty or goodness to be found in things; such general terms are only convenient names we give to collections of particular things that strike us as alike.",
+      "text": "And such common principles of things are to be drawn out from the things themselves, through a process of induction, and established as the standards for all things. For example: one must seek the form of what is beautiful, good, perfect, useful, ordered, of life, and of sense within all things that are beautiful, good, or perfect. This is done by wisely separating away those qualities that do not belong to the essence of beauty, goodness, or perfection, until the pure form itself remains.",
+      "testimony": false
+    }
+  ]
+}

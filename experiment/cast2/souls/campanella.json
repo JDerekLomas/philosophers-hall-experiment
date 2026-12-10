@@ -1,0 +1,56 @@
+{
+  "id": "campanella",
+  "passages": [
+    {
+      "id": "campanella-1",
+      "book_id": "6991ed238bec46532eb4a262",
+      "page": 20,
+      "url": "https://sourcelibrary.org/q/BgRB8EvP73OaxzoIbqu",
+      "work": "Seven Books on Astrology",
+      "year": "1630",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "causes"
+      ],
+      "gloss": "Effects follow their causes so closely that causes recurring in regular cycles produce effects recurring in the same cycles, with lasting effects coming from great, rare causes and passing effects from quick, frequent ones.",
+      "reversal": "Even when the heavenly causes return in exact cycles, the effects below need not return with them, because the matter that receives celestial influence is free to respond differently each time.",
+      "text": "2 If the causes were to vary in a circular manner, the effects would also vary in a circular manner. 3 Things that last for a long time are produced by causes, or a combination of causes, that is great and rare. Those that last for a short time are from causes that are variable, or from a swift and frequent combination.",
+      "testimony": false
+    },
+    {
+      "id": "campanella-2",
+      "book_id": "6990652d726f64800c109dae",
+      "page": 203,
+      "url": "https://sourcelibrary.org/q/BgOdMsggYURbGuztwcN",
+      "work": "On the Sense of Things and on Magic",
+      "year": "1620",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "knowledge"
+      ],
+      "gloss": "Things grasped directly by the senses are known with certainty and need no argument, because sensation is itself the proof, while reasoning only works on what remains uncertain.",
+      "reversal": "The senses are easily deceived and give only uncertain appearances, so certain knowledge comes only from reason's demonstrations, which must correct and confirm what the senses report.",
+      "text": "No one now asks with arguments whether there is a New World, after it was discovered by Columbus. No one asks whether the sun is bright, whether a man moves, or whether fire is hot, for these are evident to the senses. But they ask why pepper and wine are hot, because that is unknown to the touch. Therefore, Aristotle is deceived in saying that sense does not provide the \"cause\" of questions, as reason does, and he makes sense seem more uncertain or foolish than it is. To provide the cause, I say, is to declare where that which is uncertain originates. But sense is certain and seeks no proof, for it is the proof itself.",
+      "testimony": false
+    },
+    {
+      "id": "campanella-3",
+      "book_id": "69905d1a2fd6a0399389ee80",
+      "page": 281,
+      "url": "https://sourcelibrary.org/q/BgOa7MeKckz1cprrtSj",
+      "work": "The City of the Sun (Civitas Solis)",
+      "year": "1623",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "goodlife"
+      ],
+      "gloss": "Only virtue and vice are good or bad in themselves; everything else, including wealth, honor, health, and even life, becomes good or bad depending on whether we use it virtuously or viciously.",
+      "reversal": "Health, wealth, honor, and long life are real goods in their own right, so a life lacking them goes badly however virtuously their absence is borne.",
+      "text": "We cannot use virtue badly, nor can we use vice well, since these are good or bad in their very use. Therefore, honor can be evil for those who use it poorly, and children can be an evil, and riches can be gathered to the ruin of their master. Even life, health, and beauty are bad if we use them viciously. On the other hand, poverty, infamy, death, and infirmity can become good things if they are handled and embraced virtuously.",
+      "testimony": false
+    }
+  ]
+}

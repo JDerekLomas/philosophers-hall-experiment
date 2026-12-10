@@ -1,0 +1,56 @@
+{
+  "id": "paracelsus",
+  "passages": [
+    {
+      "id": "paracelsus-1",
+      "book_id": "6a100969f717292950969869",
+      "page": 1874,
+      "url": "https://sourcelibrary.org/q/BjolVL86rBdbnjLmytW",
+      "work": "Books and Writings, Parts 7–10",
+      "year": "1589",
+      "edition_language": "German",
+      "text_source": "translation",
+      "topics": [
+        "causes"
+      ],
+      "gloss": "Heavenly causes act on bodies only through an intermediary 'astrum' already present in each creature, so natural effects follow regularly from a divinely ordained concord between the upper and the inner stars.",
+      "reversal": "The heavenly stars act directly on men, animals and elements without any inner astrum as intermediary, so their effects need no matching cause in the receiving body.",
+      "text": "As an example: if Mars is to operate in a human, then it cannot do it unless it has a middle that is a martial starry influence, and then subsequently through that same, Mars works. Thus, if the upper starry influence is to work in a parrot, then there must lie in the parrot an astrum as a middle, through which the highest starry influence acts. Now it follows, then, that there is a starry influence in man, and a starry influence in birds and all animals, and all that they do, they do out of the upper influence, received through their constellation, ordained into such an equal concordance.",
+      "testimony": false
+    },
+    {
+      "id": "paracelsus-2",
+      "book_id": "69c80dd96c6f3cc53c846e1f",
+      "page": 1545,
+      "url": "https://sourcelibrary.org/q/Bht8RAUi718qRQK8yIz",
+      "work": "Opera. Bücher und Schrifften",
+      "year": "1616",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "knowledge"
+      ],
+      "gloss": "Because humans cannot be certain even of their own death or the next hour of their health, and were created without foreknowledge, they can be even less certain in the arts and in heavenly matters, which turn out as God wills.",
+      "reversal": "Because God has placed his light in nature and in man, a person who studies diligently can know with certainty what lies hidden in things, so that even the heavenly arts can yield sure and reliable judgments.",
+      "text": "Now this is a probation that matters do not proceed just as man wills, but must turn out as He wills in whose hand man stands. How then can a person say, \"I am certain,\" when so much fails him? That is true: he is uncertain; he does not know his death, nor does he know a single hour of his life and health. Thus, if he does not know this, he knows far less in the arts and in heavenly things. For he was created without foreknowledge.",
+      "testimony": false
+    },
+    {
+      "id": "paracelsus-3",
+      "book_id": "69b51db6efd8df28f2da96e3",
+      "page": 40,
+      "url": "https://sourcelibrary.org/q/BhNf4PlocIB9Fxq1y8m",
+      "work": "The Collected Books and Writings of the Noble and Highly Learned Philosopher and Physician Paracelsus",
+      "year": "1616",
+      "edition_language": "German",
+      "text_source": "translation",
+      "topics": [
+        "mindbody"
+      ],
+      "gloss": "Besides the material body, a person has an invisible, non-material spirit that can fall ill by itself, and whatever the spirit suffers shows up in the body even though the spirit is not located in it.",
+      "reversal": "The spirit is only a subtle part of the body's own matter, so it cannot suffer anything independently, and every illness that seems spiritual really begins in the body and only afterwards troubles the spirit.",
+      "text": "The other subjectum subject is no matter, it is the spiritus spirit of the body; the same is in the body intangible, invisible: the same may suffer from itself all diseases, and bear and have them, like the body. And therefore it is called Ens Spirituale , for the reason that the body has nothing in it. Therefore note that the aforementioned three entities serve the body: but the following two, Spirituale and Deale divine , serve the spirit. And so that you may not forget, remember: when the spirit suffers, the body suffers, when it manifests itself in the body, and yet is not in the body: understand that interpretation.",
+      "testimony": false
+    }
+  ]
+}

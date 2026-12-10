@@ -1,0 +1,56 @@
+{
+  "id": "pico",
+  "passages": [
+    {
+      "id": "pico-1",
+      "book_id": "69b51e41ff09e4fe943aa79c",
+      "page": 141,
+      "url": "https://sourcelibrary.org/q/BhNfHyDEUf5R0cAMQUn",
+      "work": "Complete Works of Giovanni Pico della Mirandola",
+      "year": "1572",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "self"
+      ],
+      "gloss": "Pico claims that a mind which fails to know itself is literally not present to itself: it is torn away from its own self and sinks to following the animal natures within it, so selfhood depends on self-knowledge.",
+      "reversal": "The self is a fixed and abiding nature that remains wholly itself whether or not the mind knows it, so ignorance of oneself cannot estrange a person from what they are.",
+      "text": "You see what punishment awaits our ignorance. For one must go out—from the Father, namely—which going out is followed by disinheritance, than which what is more unhappy? One must also go out, certainly, from ourselves. For the mind that does not see itself is not with itself. But he who goes out from himself is torn from himself, than which what is more bitter? Thirdly, one must go after the footsteps of our flocks, that is, after the footsteps of the brutes which are within us, of which we will speak enough in the exposition, than which what is more miserable?",
+      "testimony": false
+    },
+    {
+      "id": "pico-2",
+      "book_id": "69b4cc4dd2bf9b45ea47a455",
+      "page": 715,
+      "url": "https://sourcelibrary.org/q/BhN8IowSqzPjxiMHK3f",
+      "work": "Pico della Mirandola: Opera Omnia (Basel, 1573)",
+      "year": "1573",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "freewill"
+      ],
+      "gloss": "Even though everything has causes, those causes are contingent rather than necessary, so nature can be impeded and human judgment and choice remain wholly free.",
+      "reversal": "Because every impediment in nature springs from a natural cause that traces back to the heavens, the whole chain of causes is necessary, and our choices are as fixed by that order as anything else.",
+      "text": "But it can easily be defended that many things happen outside necessity in natural things, and in those things that happen by our choice. For not everything that happens naturally happens necessarily, because the work of nature can be impeded in things that happen by choice, since our judgment is entirely free and our choice completely unfettered. But they will insist, asserting that that which impedes the work of nature is from a natural cause, which they will again contend to be necessary, and which is finally referred to heaven. But they are deceived. For although that cause may be natural, it was nevertheless able both to be and to be impeded when it acted, whence it happens that that impediment is contingent and not necessary.",
+      "testimony": false
+    },
+    {
+      "id": "pico-3",
+      "book_id": "69b51e4147b06ecd5818c44d",
+      "page": 372,
+      "url": "https://sourcelibrary.org/q/BhNfHtsrMJFS23YhpiO",
+      "work": "Complete Works of Giovanni Pico della Mirandola and Giovanni Francesco Pico",
+      "year": "1572",
+      "edition_language": "Latin",
+      "text_source": "translation",
+      "topics": [
+        "being"
+      ],
+      "gloss": "Finite things merely share in existence, but God is existence itself, so he is above 'being' in the ordinary sense; calling him 'One' names not what he is but how he contains all things most simply as their source.",
+      "reversal": "God is properly and literally a being like any other, only greater, so there is no need to place him above being; the One is simply one more name we apply to him on the same footing as 'being'.",
+      "text": "these names, being, true, one, good, express something concrete and, as it were, participated; wherefore again we say that God is above being, above true, above one, above good, because He is existence itself, truth itself, unity itself, goodness itself. Thus far there. It did not escape me, therefore, when I was writing, both that being and one are equally concrete, and that by reason of concreteness either neither or both must equally be removed from God. But just as I had warned above, when we call God one and yet not being, we signify not what God is, but how He is that which He is, namely because He is all things most principally and most simply.",
+      "testimony": false
+    }
+  ]
+}

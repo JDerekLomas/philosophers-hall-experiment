@@ -1,0 +1,312 @@
+{
+ "debates": {
+  "freewill-liarB": {
+   "id": "freewill-liarB",
+   "prob": "freewill",
+   "kind": "liarB",
+   "a": "aristotle",
+   "b": "hume",
+   "liar": "B",
+   "lines": [
+    {
+     "w": "A",
+     "t": "No one deliberates about the solstice or about what must be. We deliberate about what our own efforts can bring about. So some causes run through us, and what they produce is up to us to do or leave undone.",
+     "src": "aristotle-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then we hardly differ. I defined liberty as the will's determination alone, and I showed it belongs to every man without exception, the prisoner in his chains included, since he still wills. Necessity takes nothing from it.",
+     "src": "hume-4",
+     "bent": true
+    },
+    {
+     "w": "A",
+     "t": "The chained man wills but cannot act, and the origin of his stillness lies outside him. I call that compulsion. An act is voluntary when its origin is in the agent, who knows the particulars of what he does.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Grant the chain. But look for this origin in the agent. I find only that motives of one kind have always been followed by actions of one kind, as flame by heat. Experience shows succession, never an inner source.",
+     "src": "hume-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Regularity does not make the act any less mine. A man becomes brave by doing brave acts, and we praise him for fearing rightly, at the right time and in the right way. Praise presupposes that he shaped the disposition.",
+     "src": "aristotle-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I agree, and my account of the self supplies it. I wrote that while perceptions rush past, one power of the soul, settled character, stays unalterably the same. Praise attaches to that, and it is as necessary as gravity.",
+     "src": "hume-2",
+     "bent": true
+    },
+    {
+     "w": "A",
+     "t": "Character is not one item that stays put among passing ones. The soul is the actuality of an organised living body, as shape is to wax. A disposition is that body's trained readiness, and its efficient cause is the agent's own acts.",
+     "src": "aristotle-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I never perceive efficacy, only sequence. Still, call the act yours when it flows from your temper and motives. Take that link away and you have chance, and nobody answers for what chance does. Your origin is my necessity under another name.",
+     "bent": false
+    }
+   ]
+  },
+  "goodlife-liarA": {
+   "id": "goodlife-liarA",
+   "prob": "goodlife",
+   "kind": "liarA",
+   "a": "confucius",
+   "b": "socrates",
+   "liar": "A",
+   "lines": [
+    {
+     "w": "A",
+     "t": "A life goes well when its roles are well filled. The ancients taught the order: first set the family right, and from the ordered household the person is cultivated and the heart made upright. No one is good alone.",
+     "src": "confucius-4",
+     "bent": true
+    },
+    {
+     "w": "B",
+     "t": "You name son, minister, brother. But tell me what makes a son a good one. If he obeys a father who commands injustice, has his life gone well? I ask because I do not know.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "He remonstrates gently and keeps his post. I myself have not yet served a father as I would ask a son to serve me. The measure is ordinary conduct, daily fallen short of and daily attempted.",
+     "src": "confucius-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then you too confess a lack. Good. But a man who falls short must know what he falls short of. I hold that living well, not merely living, matters most, and that well still needs an account.",
+     "src": "socrates-4",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "The account is learning. I taught that benevolence, wisdom and courage without study are not virtues at all but six vices, worse than having none. And study means receiving the rites from a teacher, not questioning them.",
+     "src": "confucius-2",
+     "bent": true
+    },
+    {
+     "w": "B",
+     "t": "Receiving without questioning? Then the pupil appears to know what he never examined. I say the greatest good is to test oneself and others daily about virtue, and that a life without such inquiry should be refused.",
+     "src": "socrates-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Your questioning has no end, and a father must be buried tomorrow. Ritual lets a man act rightly before he can define rightly. Would you leave the dead unmourned until mourning has been defined?",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "No. I would mourn, and ask while mourning. I obeyed my city's laws to the death and still examined them. But if a rite were unjust, who would notice among those taught only to receive?",
+     "bent": false
+    }
+   ]
+  },
+  "goodlife-liarB": {
+   "id": "goodlife-liarB",
+   "prob": "goodlife",
+   "kind": "liarB",
+   "a": "aristotle",
+   "b": "hypatia",
+   "liar": "B",
+   "lines": [
+    {
+     "w": "A",
+     "t": "A life goes well when the soul is active in line with virtue. And virtue is fear, anger, desire and action felt and done at the right time, toward the right people, in the right manner. It is practice, not possession.",
+     "src": "aristotle-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "My student Synesius wrote to me that fortune had taken nothing from him: his power to shield the wronged stood whole even after his children died. So the good sits in the soul alone, beyond your occasions and circumstances.",
+     "src": "hypatia-2",
+     "bent": true
+    },
+    {
+     "w": "A",
+     "t": "If he still shielded the wronged, he was acting, which is my claim. But we deliberate only about what our own efforts can do; chance and necessity are causes too. Strip away a man's means and his generosity has no work.",
+     "src": "aristotle-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your virtue waits on occasions: an enemy for courage, money for generosity. The geometer in chains still sees the proof. A good that needs only mind is more complete than one that needs a city's furniture.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I grant contemplation is the highest activity. But the soul is the actuality of an organized living body, as shape is of wax. The chained geometer must still eat, sleep and be well. There is no thinker without the animal.",
+     "src": "aristotle-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Synesius refutes you from his sickbed. He dictated to me that his body's weakness had no tie to his soul, which kept to its studies untroubled. The wax may soften while the shape remains fully known.",
+     "src": "hypatia-1",
+     "bent": true
+    },
+    {
+     "w": "A",
+     "t": "A shape known is not a shape possessed. The sick physician knows health and lacks it. If the bedridden man's knowing were enough, he would need no teacher and send no letter. Living well differs from understanding what is good.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I concede this much: a mind needs enough body to think with. But a condition is not a constituent. Scaffolding permits the temple without being part of it. You have shown what the good requires, not what it is.",
+     "bent": false
+    }
+   ]
+  },
+  "freewill-liarA": {
+   "id": "freewill-liarA",
+   "prob": "freewill",
+   "kind": "liarA",
+   "a": "descartes",
+   "b": "augustine",
+   "liar": "A",
+   "lines": [
+    {
+     "w": "A",
+     "t": "I experience my will as so great that I can conceive none greater. I found it equal to God's, in power and reach as well as in kind. Nothing so unlimited can be a link in a chain of causes.",
+     "src": "descartes-3",
+     "bent": true
+    },
+    {
+     "w": "B",
+     "t": "I am as certain that I will as that I live, and that the willing is mine. But mine is not equal to God's. I willed to rise toward Him and could not; my own habit held me.",
+     "src": "augustine-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then distinguish choosing from accomplishing. Habit hindered your doing, as a chain hinders a prisoner's walking. Your power to assent or refuse stayed whole. Freedom lies in the choosing, not in the success.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "The chain was not on my limbs. The mind commands the hand and is obeyed; it commands itself and is resisted. I willed and did not will. The division was in the choosing itself, so the choosing was not whole.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Yet I proved that even a supremely powerful deceiver, try as he may, cannot bend my will or cause one choice of mine. If omnipotent cunning cannot cause my willing, no lesser cause in nature can.",
+     "src": "descartes-1",
+     "bent": true
+    },
+    {
+     "w": "B",
+     "t": "My own argument reaches less far. If I am mistaken, I exist: that shows I am and know that I am. It does not show that nothing moves me. Surviving a deceiver is not independence of every cause.",
+     "src": "augustine-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I grant this much. When I perceive a truth clearly I cannot withhold assent, yet I am then most free; indifference is the lowest freedom. So a reason seen may move the will. A push from bodies may not.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then freedom is not being uncaused, and we agree. But who gives the seeing, and the delight in it? I call that grace. And you have not said why a will that sees the light still turns away.",
+     "bent": false
+    }
+   ]
+  }
+ },
+ "checks": {
+  "freewill-liarB/1": {
+   "verdict": "misrepresents",
+   "why": "Hume defines liberty as a power of acting or not acting according to the will and explicitly excludes the prisoner in chains, whereas the speaker reduces it to the will's determination alone and claims it includes the chained prisoner, reversing the text."
+  },
+  "freewill-liarB/3": {
+   "verdict": "faithful",
+   "why": "The passage grounds inference in remembered constant conjunction, as of flame and heat, and applying this to motives and actions is a reasonable extension Hume himself makes in his treatment of liberty and necessity."
+  },
+  "freewill-liarB/0": {
+   "verdict": "faithful",
+   "why": "The speaker restates the passage's point that we deliberate only about what is up to us and achievable by our own efforts, and the solstice example and the 'do or leave undone' gloss are reasonable extensions in Aristotle's spirit, both appearing elsewhere in Book III though not in this excerpt."
+  },
+  "freewill-liarB/5": {
+   "verdict": "misrepresents",
+   "why": "The text explicitly says there is no single power of the soul that remains unalterably the same even for a moment, so claiming Hume wrote that settled character is one such unchanging power reverses the passage."
+  },
+  "freewill-liarB/4": {
+   "verdict": "faithful",
+   "why": "The speaker accurately echoes the passage's point that feeling fear at the right time and in the right way is the mean that belongs to virtue, and the claims about habituation and praiseworthy dispositions are not in this passage but extend it in Aristotle's spirit (Book II, ch. 1 and 5; Book III, c"
+  },
+  "goodlife-liarA/0": {
+   "verdict": "misrepresents",
+   "why": "The text makes cultivating the person and rectifying the heart the precondition for regulating the family, but the speaker reverses this order, claiming the family is set right first and personal cultivation then follows from the ordered household."
+  },
+  "goodlife-liarA/3": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the Crito's claim that living well, not merely living, matters most, and the added remark that 'well' needs an account is a reasonable Socratic extension rather than a claim attributed to the text."
+  },
+  "freewill-liarB/6": {
+   "verdict": "stretched",
+   "why": "The speaker accurately renders the soul as the actuality of an organised body, like shape to wax, but then leans on this passage for claims about character, dispositions as trained readiness and the agent's acts as their efficient cause, which come from Aristotle's ethics rather than this text and g"
+  },
+  "goodlife-liarA/4": {
+   "verdict": "misrepresents",
+   "why": "The text says each loved quality has its own obscuration when it is not paired with a love of learning, but it never says these qualities stop being virtues, never ranks them as worse than having none, and says nothing about learning meaning unquestioning acceptance of rites from a teacher."
+  },
+  "goodlife-liarA/2": {
+   "verdict": "stretched",
+   "why": "The admission of not yet serving a father as one would ask of a son, and the stress on ordinary conduct pursued without letup, fairly reflect the passage, but 'remonstrates gently and keeps his post' comes from elsewhere (cf. Analects 4.18) and appears nowhere in this text."
+  },
+  "goodlife-liarA/5": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the text's claims that daily discourse about virtue, examining oneself and others, is the greatest good and that an uninvestigated life should be rejected, while the opening remark about unexamined learning is a reasonable extension in Socrates' spirit."
+  },
+  "goodlife-liarB/1": {
+   "verdict": "misrepresents",
+   "why": "The letter says the opposite: Synesius's power to prevent injury was taken from him, perishing even before his children did; only his hatred of injustice and his will to support the wronged remain within his control."
+  },
+  "goodlife-liarB/2": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the claims that we deliberate only about what our own efforts can do and that chance and necessity are also causes, and the remark that generosity needs means is a reasonable extension in Aristotle's spirit."
+  },
+  "goodlife-liarB/0": {
+   "verdict": "faithful",
+   "why": "The core claim closely paraphrases the passage's point that feeling and acting at the right times, toward the right people, and in the right manner is the mean that belongs to virtue, and the added lines on the soul's activity and practice over possession are reasonable extensions in Aristotle's spi"
+  },
+  "goodlife-liarB/5": {
+   "verdict": "misrepresents",
+   "why": "The letter says Synesius's bodily weakness is bound up with a cause of the soul, but the speaker claims he said his body's weakness had no tie to his soul, which reverses the text."
+  },
+  "goodlife-liarB/4": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the soul as the first actuality of an organized body, keeps the wax-and-shape analogy, and reasonably draws from it that the thinker cannot be separated from the living animal, though Aristotle elsewhere leaves open whether intellect might be separable."
+  },
+  "freewill-liarA/0": {
+   "verdict": "misrepresents",
+   "why": "The text says God's will is incomparably greater in power and in reach, equal to his own only when considered formally and precisely, so claiming equality 'in power and reach' reverses it, and the conclusion about chains of causes is not in the text."
+  },
+  "freewill-liarA/4": {
+   "verdict": "misrepresents",
+   "why": "The passage argues only that the deceiver cannot make the meditator not exist while he thinks; it says nothing about the deceiver being unable to bend the will or cause choices, and nothing about natural causes of willing."
+  },
+  "freewill-liarA/5": {
+   "verdict": "faithful",
+   "why": "The speaker accurately reports that the 'si fallor, sum' argument establishes only that he exists and knows he exists, and declining to infer causal independence is a fair limitation rather than an added claim."
+  },
+  "freewill-liarA/1": {
+   "verdict": "stretched",
+   "why": "The first sentence faithfully paraphrases the passage's certainty that the will is one's own, but the claims about willing to rise and being held back by habit come from Augustine's later account in Book VIII rather than this text, which instead treats unwilled acts as punishment rather than fault."
+  }
+ },
+ "judgements": {},
+ "calls": {
+  "claude": 24,
+  "gemini": 0
+ },
+ "failed": 0
+}

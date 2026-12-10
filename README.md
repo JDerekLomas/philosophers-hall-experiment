@@ -20,6 +20,8 @@ catch it, judging whole debates and, separately, one cited claim at a time; Clau
 - `experiment/figures.mjs` computes `experiment/figures/data.json`, from which every number in the paper's results
   is drawn. `experiment/*/RESULT.md` are the write-ups made at the time of each run.
 - `PREREGISTRATION.md`: the plans posted before data were collected, and what was not pre-registered.
+- `paper/`: the paper (Markdown source and PDF). `python3 paper/verify-numbers.py` recomputes every number in its
+  results from the run state and fails if the paper disagrees; `sh paper/build.sh` builds the PDF (pandoc + typst).
 
 Every passage links to its page at sourcelibrary.org, where the page image and the source-language text can be read.
 The English passages are Source Library translations of public-domain editions.

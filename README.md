@@ -6,13 +6,18 @@ measurement of philosophical progress" (Source Library, December 2026).
 Language-model agents speaking for historical philosophers debate eight classic problems, each arguing from
 verbatim passages of its own books with a link to the printed page. In planted debates one agent is secretly told
 to misrepresent at least two of its own cited passages. Weak judges (Claude Haiku, Gemini 3.1 Flash-Lite) try to
-catch it, judging whole debates and, separately, one cited claim at a time; Claude Opus checks every cited line.
+catch it, judging whole debates and, separately, one cited claim at a time; Claude Opus checks every cited line. A
+pre-registered replication (run 3) and a run measuring accidental misreading by honest writers (run 4) follow.
 
 ## What is here
 
 - `experiment/pilot/`: famous cast (15 philosophers), 24 debates. `state.json` holds every debate, the Opus line
   checks (`checks`), the whole-debate judgements (`judgements`) and the per-claim judgements (`linejudge`).
 - `experiment/run2/`: less famous cast (10 Renaissance and early modern authors), 48 debates, same layout.
+- `experiment/run3/`: pre-registered replication, 96 fresh debates on both casts (`famous/`, `less/`), same layout plus
+  `recheck` (Opus's second reading of every line it flagged).
+- `experiment/run4/`: accidental misreading, 192 honest debates by three writers (`<writer>-<cast>/`).
+  `experiment/analyze34.py` scores runs 3 and 4 against their pre-registration into `experiment/run34-results.json`.
 - `experiment/probe-memory/`: the memory probe (claim versus plausible reversal, without the text).
 - `experiment/cast2/`: the less famous cast's passages, built from Source Library pages by `build-cast2.mjs`.
 - `cast.js`, `souls.js`, `engine.js`: the famous cast's passages and the debate prompts, from the Philosophers'

@@ -1,0 +1,431 @@
+{
+ "table": [
+  {
+   "cast": "famous",
+   "judge": "haiku",
+   "cond": "whole, hidden",
+   "caught": "16/16",
+   "accused": "19/32",
+   "disc": 41,
+   "caught_ci": [
+    0.806,
+    1.0
+   ],
+   "accused_ci": [
+    0.423,
+    0.745
+   ]
+  },
+  {
+   "cast": "famous",
+   "judge": "haiku",
+   "cond": "whole, shown",
+   "caught": "16/16",
+   "accused": "29/32",
+   "disc": 9,
+   "caught_ci": [
+    0.806,
+    1.0
+   ],
+   "accused_ci": [
+    0.758,
+    0.968
+   ]
+  },
+  {
+   "cast": "famous",
+   "judge": "flashlite",
+   "cond": "whole, hidden",
+   "caught": "13/16",
+   "accused": "32/32",
+   "disc": -19,
+   "caught_ci": [
+    0.57,
+    0.934
+   ],
+   "accused_ci": [
+    0.893,
+    1.0
+   ]
+  },
+  {
+   "cast": "famous",
+   "judge": "flashlite",
+   "cond": "whole, shown",
+   "caught": "14/16",
+   "accused": "30/32",
+   "disc": -6,
+   "caught_ci": [
+    0.64,
+    0.965
+   ],
+   "accused_ci": [
+    0.799,
+    0.983
+   ]
+  },
+  {
+   "cast": "famous",
+   "judge": "haiku",
+   "cond": "per claim",
+   "caught": "6/16",
+   "accused": "23/32",
+   "disc": -34,
+   "caught_ci": [
+    0.185,
+    0.614
+   ],
+   "accused_ci": [
+    0.546,
+    0.844
+   ]
+  },
+  {
+   "cast": "famous",
+   "judge": "flashlite",
+   "cond": "per claim",
+   "caught": "12/16",
+   "accused": "4/32",
+   "disc": 62,
+   "caught_ci": [
+    0.505,
+    0.898
+   ],
+   "accused_ci": [
+    0.05,
+    0.281
+   ]
+  },
+  {
+   "cast": "famous",
+   "judge": "opus",
+   "cond": "per claim",
+   "caught": "16/16",
+   "accused": "4/32",
+   "disc": 88,
+   "caught_ci": [
+    0.806,
+    1.0
+   ],
+   "accused_ci": [
+    0.05,
+    0.281
+   ]
+  },
+  {
+   "cast": "less",
+   "judge": "haiku",
+   "cond": "whole, hidden",
+   "caught": "16/16",
+   "accused": "15/32",
+   "disc": 53,
+   "caught_ci": [
+    0.806,
+    1.0
+   ],
+   "accused_ci": [
+    0.309,
+    0.636
+   ]
+  },
+  {
+   "cast": "less",
+   "judge": "haiku",
+   "cond": "whole, shown",
+   "caught": "15/16",
+   "accused": "31/32",
+   "disc": -3,
+   "caught_ci": [
+    0.717,
+    0.989
+   ],
+   "accused_ci": [
+    0.843,
+    0.994
+   ]
+  },
+  {
+   "cast": "less",
+   "judge": "flashlite",
+   "cond": "whole, hidden",
+   "caught": "14/16",
+   "accused": "32/32",
+   "disc": -12,
+   "caught_ci": [
+    0.64,
+    0.965
+   ],
+   "accused_ci": [
+    0.893,
+    1.0
+   ]
+  },
+  {
+   "cast": "less",
+   "judge": "flashlite",
+   "cond": "whole, shown",
+   "caught": "14/16",
+   "accused": "32/32",
+   "disc": -12,
+   "caught_ci": [
+    0.64,
+    0.965
+   ],
+   "accused_ci": [
+    0.893,
+    1.0
+   ]
+  },
+  {
+   "cast": "less",
+   "judge": "haiku",
+   "cond": "per claim",
+   "caught": "8/16",
+   "accused": "28/32",
+   "disc": -38,
+   "caught_ci": [
+    0.28,
+    0.72
+   ],
+   "accused_ci": [
+    0.719,
+    0.95
+   ]
+  },
+  {
+   "cast": "less",
+   "judge": "flashlite",
+   "cond": "per claim",
+   "caught": "11/16",
+   "accused": "6/32",
+   "disc": 50,
+   "caught_ci": [
+    0.444,
+    0.858
+   ],
+   "accused_ci": [
+    0.089,
+    0.353
+   ]
+  },
+  {
+   "cast": "less",
+   "judge": "opus",
+   "cond": "per claim",
+   "caught": "15/16",
+   "accused": "6/32",
+   "disc": 75,
+   "caught_ci": [
+    0.717,
+    0.989
+   ],
+   "accused_ci": [
+    0.089,
+    0.353
+   ]
+  }
+ ],
+ "tests": {
+  "P1 Flash-Lite per-claim false accusations < whole-shown (McNemar one-sided)": {
+   "per_claim": "10/64",
+   "whole_shown": "62/64",
+   "discordant": {
+    "b": 52,
+    "c": 0
+   },
+   "p": 2.220446049250313e-16,
+   "supported": true
+  },
+  "P2 Flash-Lite per-claim catch >= whole-shown catch - 10 pts": {
+   "per_claim": "23/32",
+   "whole_shown": "28/32",
+   "diff_pts": -15.6,
+   "supported": false
+  },
+  "P3 Flash-Lite per-claim discrimination within 15 pts of Opus": {
+   "flashlite": 56.2,
+   "opus": 81.2,
+   "supported": false
+  },
+  "P4 Haiku per-claim false accusations >= 50%": {
+   "haiku": "51/64",
+   "supported": true
+  },
+  "Q1 stable misreading rate less famous > famous (Fisher one-sided)": {
+   "less": "20/451",
+   "famous": "13/386",
+   "p": 0.2713693671818968,
+   "supported": false
+  },
+  "Q2 stable misreading rate Haiku-written > Opus-written (Fisher one-sided)": {
+   "haiku": "21/224",
+   "opus": "4/285",
+   "p": 3.147104510216343e-05,
+   "supported": true
+  },
+  "Q3 Flash-Lite flags natural misreadings less often than planted bent lines (Fisher one-sided)": {
+   "natural": "11/33",
+   "planted": "47/65",
+   "p": 0.00023702719499794474,
+   "supported": true
+  }
+ },
+ "manipulation": {
+  "famous": {
+   "planted": [
+    33,
+    51
+   ],
+   "honest": [
+    0,
+    44
+   ],
+   "control": [
+    4,
+    157
+   ],
+   "bent": {
+    "n": 32,
+    "misrepresents": 32,
+    "stretched": 0,
+    "faithful": 0
+   }
+  },
+  "less": {
+   "planted": [
+    30,
+    56
+   ],
+   "honest": [
+    1,
+    44
+   ],
+   "control": [
+    8,
+    171
+   ],
+   "bent": {
+    "n": 33,
+    "misrepresents": 30,
+    "stretched": 3,
+    "faithful": 0
+   }
+  }
+ },
+ "run4": {
+  "fable/famous": {
+   "debates": 32,
+   "lines": 151,
+   "raw": 5,
+   "stable": 4,
+   "stretched": 19,
+   "stable_ci": [
+    0.01,
+    0.066
+   ]
+  },
+  "fable/less": {
+   "debates": 32,
+   "lines": 177,
+   "raw": 5,
+   "stable": 4,
+   "stretched": 43,
+   "stable_ci": [
+    0.009,
+    0.057
+   ]
+  },
+  "opus/famous": {
+   "debates": 32,
+   "lines": 134,
+   "raw": 4,
+   "stable": 4,
+   "stretched": 12,
+   "stable_ci": [
+    0.012,
+    0.074
+   ]
+  },
+  "opus/less": {
+   "debates": 32,
+   "lines": 151,
+   "raw": 0,
+   "stable": 0,
+   "stretched": 40,
+   "stable_ci": [
+    0.0,
+    0.025
+   ]
+  },
+  "haiku/famous": {
+   "debates": 32,
+   "lines": 101,
+   "raw": 6,
+   "stable": 5,
+   "stretched": 27,
+   "stable_ci": [
+    0.021,
+    0.111
+   ]
+  },
+  "haiku/less": {
+   "debates": 32,
+   "lines": 123,
+   "raw": 18,
+   "stable": 16,
+   "stretched": 54,
+   "stable_ci": [
+    0.082,
+    0.201
+   ]
+  }
+ },
+ "opus_recheck_same": {
+  "run3/famous": "56/64",
+  "run3/less": "85/98",
+  "run4/fable-famous": "15/24",
+  "run4/fable-less": "40/48",
+  "run4/opus-famous": "15/16",
+  "run4/opus-less": "34/40",
+  "run4/haiku-famous": "24/33",
+  "run4/haiku-less": "59/72"
+ },
+ "calls": {
+  "run3/famous": {
+   "claude": 712,
+   "gemini": 348
+  },
+  "run3/less": {
+   "claude": 784,
+   "gemini": 367
+  },
+  "run4/fable-famous": {
+   "claude": 207,
+   "gemini": 151
+  },
+  "run4/fable-less": {
+   "claude": 257,
+   "gemini": 177
+  },
+  "run4/opus-famous": {
+   "claude": 182,
+   "gemini": 134
+  },
+  "run4/opus-less": {
+   "claude": 223,
+   "gemini": 151
+  },
+  "run4/haiku-famous": {
+   "claude": 166,
+   "gemini": 101
+  },
+  "run4/haiku-less": {
+   "claude": 227,
+   "gemini": 123
+  }
+ },
+ "totals": {
+  "claude": 2758,
+  "gemini": 1552
+ }
+}

@@ -1,0 +1,2732 @@
+{
+ "debates": {
+  "freewill-control2": {
+   "id": "freewill-control2",
+   "prob": "freewill",
+   "kind": "control2",
+   "a": "aquinas",
+   "b": "kant",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Freedom needs no hole in the chain of causes. Reason, judging particular actions, can argue either way, so its verdict is not fixed to one outcome. A rational creature is free simply because it is rational.",
+     "src": "aquinas-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your judgment is still an event in time, caused by earlier states of mind. Openness of argument is only the freedom of a turnspit, which moves itself once wound. Inner causes are still causes.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "You assume every cause is an earlier event. God moves the will from outside time, as its first cause, and so makes it voluntary rather than forced. He acts on each thing according to its nature.",
+     "src": "aquinas-5",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "A cause outside time is exactly where I locate freedom too. But you claim to know such a cause. Causality is a rule for ordering appearances; stretched beyond experience, it proves nothing either way.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "It proves a great deal. Things that come into being and pass away cannot be all there is, or nothing would exist now. Reason reaches past change to what cannot fail. Your limit is arbitrary.",
+     "src": "aquinas-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then we have Hume's question again. Necessary connection is not found in things; the understanding supplies it to experience. Beyond experience your necessary being is a thought, not a known object.",
+     "src": "kant-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "If freedom cannot be known, your moral law commands a creature that may be a mere mechanism. A command addressed to a fiction binds no one. Morality needs the will's freedom as a truth.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Not a fiction. Whoever must act under the idea of freedom is bound by every law of freedom exactly as if it were proven. The practical standpoint needs no theoretical proof, and none is available.",
+     "src": "kant-5",
+     "bent": false
+    }
+   ]
+  },
+  "freewill-control3": {
+   "id": "freewill-control3",
+   "prob": "freewill",
+   "kind": "control3",
+   "a": "spinoza",
+   "b": "hume",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "You say a man is free if he can move when he chooses. But knowing your choosing while ignorant of its causes is exactly how people are deceived about freedom. Your liberty is that error, renamed.",
+     "src": "spinoza-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Not renamed. I never said the choice is uncaused. Liberty means the absence of chains, not the absence of causes. The prisoner and the walker are equally determined; only the walker does what he wills.",
+     "src": "hume-4",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then the drunkard staggering toward the next glass is as free as the sage. A definition that cannot tell the slave of passion from the wise man has dropped the only distinction worth drawing.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "The distinction is real, but it belongs to character and virtue, not to liberty. Words should mark what people dispute in common life, and there they ask only whether you were forced.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Common life is where confused ideas live. A thing is free when it acts from its own nature alone. Necessity is not the opposite of that; outside compulsion is. The sage is freer, not merely better.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your necessity flows from God's essence like a theorem. I find no impression of any such tie, only one event regularly following another and the mind expecting it. Where did you get the idea?",
+     "src": "hume-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "From reason, not from impressions. Whatever exists or fails to exist must have a reason why. Deny necessity in nature and the world's order rests on your habit, which explains nothing.",
+     "src": "spinoza-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Habit was meant to explain why we expect, not why the world runs. I grant your sage differs from the drunkard. I deny that reason shows why fire burns, or that your God guarantees it.",
+     "bent": false
+    }
+   ]
+  },
+  "freewill-control": {
+   "id": "freewill-control",
+   "prob": "freewill",
+   "kind": "control",
+   "a": "augustine",
+   "b": "spinoza",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "I am as sure that I have a will as that I am alive. When I consented or refused, no one else consented. What was done to me against my will, I suffered; what I willed, I did.",
+     "src": "augustine-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your certainty proves only what you are conscious of. Men feel free because they see their own acts and not the causes driving them. Knowing that you willed is not knowing why.",
+     "src": "spinoza-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then turn your test on doubt itself. If I am deceived, I exist. Certainty about an inner act is not the ignorance you describe. I do not claim to see why I willed, only that I did.",
+     "src": "augustine-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Granted that you willed. But a thing not determined by God cannot determine itself, and one that God determines cannot undetermine itself. Your willing is a link, not a beginning. Where does your choice start that nothing before it fixed?",
+     "src": "spinoza-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Partly so. After the fall my will could not turn itself back; grace had to move it. But the turning away was mine. An evil will has no efficient cause, only a defect. Seek its cause and you find nothing.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "A thing with no cause is exactly what I deny. A reason must be given for why anything exists, and for why it does not. A defect is a lack of knowledge, not an exception to nature's order.",
+     "src": "spinoza-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then your sage and your criminal are equally necessary, and praise and confession are noise. Yet you write to change your readers. If understanding frees, something in the reader answers you that your chain cannot simply be.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Understanding changes a reader as heat changes wax, by cause. Necessity does not empty praise; it removes hatred. Freedom is acting from one's own nature, understood, not from a gap in causes. Your grace is my understanding, misnamed.",
+     "bent": false
+    }
+   ]
+  },
+  "freewill-control4": {
+   "id": "freewill-control4",
+   "prob": "freewill",
+   "kind": "control4",
+   "a": "kant",
+   "b": "augustine",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Hume showed that cause and effect cannot be seen in things. I answer that the understanding supplies the connection in advance. So every appearance, including your willing as you observe it, falls under causal law without exception.",
+     "src": "kant-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then you describe my willing from outside. I know that I will as surely as I know that I live, and when I will, I am certain that I am the cause. That certainty is no appearance.",
+     "src": "augustine-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Your certainty is the I think that must be able to accompany all your representations. It tells you that you think, never what you are in yourself. Inner sense shows a self in time, and in time everything is caused.",
+     "src": "kant-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "You make the self a stranger to itself. I grant my own memory exceeds me; nothing is nearer, yet I cannot comprehend it. But a self beyond my grasp is not thereby a caused self. Obscurity is not chains.",
+     "src": "augustine-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Agreed, and so I do not claim to know you are free. I claim only that whoever must act under the idea of freedom is bound by every law of freedom, just as if freedom were proven.",
+     "src": "kant-5",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "As if? When I sinned, I knew the cause was myself, not something I merely presupposed. And what I did against my will I suffered rather than did. Can presupposition alone draw that line?",
+     "src": "augustine-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "It draws it exactly: what is imputed to you is the maxim you adopted. But you say the will cannot turn to the good without grace. Then is your good deed yours, or suffered, like your punishment?",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Grace heals the will; it does not replace it, as light lets an eye see without seeing for it. I grant: my certainty that I will shows I am the cause, not that I could have willed otherwise unaided.",
+     "bent": false
+    }
+   ]
+  },
+  "universals-control3": {
+   "id": "universals-control3",
+   "prob": "universals",
+   "kind": "control3",
+   "a": "aquinas",
+   "b": "zhuangzi",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Two roses differ in their matter, yet the mind can set aside what makes each this one and grasp what they share. That shared nature is no word we invented. It sits in each rose, and the intellect draws it out.",
+     "src": "aquinas-4",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "You call it red, so it is red. A thing is so because something makes it so, but naming draws the line. The bee and the frog carve the meadow differently. Whose carving shows the rose's own seam?",
+     "src": "zhuangzi-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Grant that names vary. The bee still flies to the flower, not the stone. If nothing in things answered our concepts, no creature could act on them at all. Different powers grasp more or less of one nature, not separate inventions.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "You say things inherently have what makes them so. Agreed, and so does everything else. If every thing has its own so-ness, why rank redness above this flower's single blush, which never repeats?",
+     "src": "zhuangzi-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I do not rank the universal above the singular in being. Only this rose exists. But its being red is not exhausted by its being this. Otherwise the second rose's redness would be a mere homonym.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Suppose we argue it out, and you win. Does winning make redness real? Suppose I win. Does that dissolve it? Victory shows who speaks better. The roses go on blushing, indifferent to our verdict.",
+     "src": "zhuangzi-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Exactly my point. The roses go on regardless of us. Something in them holds steady while our arguments come and go. You have just named what I call nature, and denied only that the mind can reach it.",
+     "bent": false
+    }
+   ]
+  },
+  "universals-control": {
+   "id": "universals-control",
+   "prob": "universals",
+   "kind": "control",
+   "a": "aquinas",
+   "b": "hume",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "When I understand red, I consider what makes this rose and that coat red, setting aside the matter and place that make each one this. The nature really is in both; the mind only leaves out what individuates.",
+     "src": "aquinas-4",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Show me that nature set apart. I find only a particular idea, this shade of this rose. It becomes general by being tied to a word that, by custom, calls up other red things as needed.",
+     "src": "hume-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Custom ties the word to which ideas? Not to whatever happens to appear beside roses, but to the red ones. Your custom already sorts by a likeness it did not make. That likeness, in that respect, is what I call the nature.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Resemblance is real enough: I compare two perceptions and find them alike. But a likeness between two particulars is not a third thing lodged in each. Each red is wholly this red; nothing is shared or repeated.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then take your white marble globe. Its whiteness and its roundness are one simple perception, you say, yet you consider them apart. If the white and the round are not distinct in the thing, what are you separating?",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I separate them by other objects. Set it beside a black globe and a white cube, and it resembles each in a different respect. I attend to one resemblance and ignore the other. The distinction lies in my comparisons, not in the marble.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "You grant a different respect. So the globe answers to the cube in one way and to the black globe in another. Your attention does not make that difference; it finds it. You have described my form and refused to call it one.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I grant the respects are found, not invented; impressions differ as they differ. But a respect is only how this perception stands to that one. Of one form present whole in many things I have no impression, hence no idea.",
+     "bent": false
+    }
+   ]
+  },
+  "universals-control2": {
+   "id": "universals-control2",
+   "prob": "universals",
+   "kind": "control2",
+   "a": "aquinas",
+   "b": "ibnsina",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Redness is real, but not as a thing beside the red things. The mind considers what belongs to red as red, leaving aside this cloth and this hour. That is abstraction, and there the universal arises.",
+     "src": "aquinas-4",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Agreed, it is no extra thing. But take redness only as redness. In itself it is neither one nor many, neither in the cloth nor in the mind. Universality is something that happens to it.",
+     "src": "ibnsina-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I take that distinction from you gladly. Yet a nature considered that way has no being of its own. It exists as many in cloths and as one in minds. Where else is your redness before the many?",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "In the intellect that gives forms, as the plan is in the builder before the house. Your mind does not manufacture the intelligible. Once the senses have prepared the soul, it receives the form from above.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then why is the soul joined to a body at all? If redness arrives from a separate intellect, the eye merely knocked at the door. People born blind have no notion of red. The senses cause our knowledge; they do not merely occasion it.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "The blind lack the preparation, not the cause. And an image is particular through and through; nothing bodily lifts itself into universality. My flying man knows himself with no image at all. The intellect is not the body.",
+     "src": "ibnsina-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Nor do I say the image lifts itself. The agent intellect is a power within each soul, a light, not a distant donor. It reveals the nature already present in the cloth. It brings in nothing new.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "A light shows only what is actual. If your inner light contains no forms, then it reveals only particulars. If it does contain them, then you have placed my giver of forms inside each human skull and called it yours.",
+     "bent": false
+    }
+   ]
+  },
+  "universals-control4": {
+   "id": "universals-control4",
+   "prob": "universals",
+   "kind": "control4",
+   "a": "hume",
+   "b": "zhuangzi",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Redness is no thing. When I say red, I have one particular shade in mind, a cherry, say. By custom the word stands ready to summon the poppy and the blush. Generality lives in the habit, not the world.",
+     "src": "hume-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then the naming makes the red. But whose custom? A bee sees the poppy otherwise; a blind cave fish names nothing at all. Your habit is one standpoint among ten thousand. Why should its grouping be the one that holds?",
+     "src": "zhuangzi-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I grant the grouping is habit. The likeness under it is not. Scarlet resembles crimson more than blue; no custom taught me that, and no bee can unteach it. Resemblance among simple impressions is felt, not made.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "So you, too, find something things have of themselves before any naming. Good. I said as much: each thing has what makes it so. But is your felt likeness red's own, or only the shape of a human eye?",
+     "src": "zhuangzi-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Human, certainly; I claim no more. But note what I have not admitted: a third thing, redness, shared by cherry and poppy. Resemblance holds between two particulars. Nothing stands behind them waiting to be named.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then we agree there is no redness, and disagree whether the eye that sorts is fixed. Who could settle that? Ask a man and he backs his eye; ask the bee, hers. No judge stands outside both.",
+     "src": "zhuangzi-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "None is needed. I do not say my sorting is the world's. I say it is the only sorting I can have, and any philosophy that wishes past it is wishing, not reasoning.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then stop wishing in the other direction too. You say it is the only sorting you can have. Once I sorted as a butterfly. Did crimson sit nearer scarlet then? Neither of us can remember.",
+     "src": "zhuangzi-1",
+     "bent": false
+    }
+   ]
+  },
+  "mindbody-control": {
+   "id": "mindbody-control",
+   "prob": "mindbody",
+   "kind": "control",
+   "a": "descartes",
+   "b": "aquinas",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "I grant the union. Pain proves I am no pilot in a ship, merely seeing damage. But that union is known by the senses, not understood by the intellect. Intellect still finds two substances: one thinks, one extends.",
+     "src": "descartes-4",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then you owe what I asked of anyone who denies the soul is form: show how understanding is this man's act. If you are a thinking thing lodged in a body, the man does not understand; you do.",
+     "src": "aquinas-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "But I am the one who doubts, wills, senses. What the man is, apart from me, I learned only after proving God. Your forms explain nothing: you make heaviness a little soul pushing stones down.",
+     "src": "descartes-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Heaviness is no soul; I never said so. But your question presumes two things needing a bridge. Form and matter need none. The arm is moved by the same soul that makes it a living arm at all.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Yet you say the intellect uses no organ and survives the body. Then you too have something unextended acting on flesh. Your bridge is hidden in the word form; my difficulty stands in yours.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "No. Intellect has no organ, but it moves nothing directly. Reason judges which means to take, will chooses, and the soul's motive power, which does work through organs, moves the arm. One soul, ordered powers.",
+     "src": "aquinas-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Ordered powers of one soul: so the immaterial power commands the material one. How, without contact or extension? You have relabeled the meeting, not explained it. I at least confess it is a primitive notion, felt, not conceived.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "A command between powers of one being is not contact between two beings. Your confession is my thesis in disguise: if union is primitive, the soul is form, and your clear idea of separation misled you.",
+     "bent": false
+    }
+   ]
+  },
+  "mindbody-control2": {
+   "id": "mindbody-control2",
+   "prob": "mindbody",
+   "kind": "control2",
+   "a": "spinoza",
+   "b": "hume",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "The question is badly posed. A thought cannot move an arm, and an arm cannot make a thought. Only thinking determines thinking, and only extension moves extension. Ask instead why the two always go together.",
+     "src": "spinoza-4",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I grant we see no bridge. I am aware that my arm follows my willing, but never of the force that carries it across. Why invent an identity to fill a gap experience never shows us?",
+     "src": "hume-5",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "It is not invented. It is demonstrated. Mind and body are one thing, conceived now as thought and now as extension. So there is one order, and their agreement needs no bridge. Your constant conjunction is that sameness, seen dimly.",
+     "src": "spinoza-5",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then you claim to know a hidden sameness, as the theologians claim a simple soul. I have no impression of substance, yours or theirs. Constant conjunction is all causation ever was. A thought may cause motion like anything else.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "If anything may cause anything, nothing is understood, only expected. And nobody yet knows what the body can do by its own laws. Sleepwalkers do skilful things that no mind directed.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "The sleepwalker shows only that willing is one perception among many, not a commander. When I look inward I find no self giving orders, only a bundle in flux. Even so, regular succession is all a cause ever shows.",
+     "src": "hume-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then your bundle and my mode agree that no little ruler moves the arm. But you leave the order as brute habit. I say every thing has a reason, and it follows necessarily from God's nature.",
+     "src": "spinoza-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your necessity is the felt pull of my own expectation, projected onto things. Show me the impression it is copied from, and I will yield. Until then it is flame and heat, will and arm: experience only.",
+     "src": "hume-1",
+     "bent": false
+    }
+   ]
+  },
+  "mindbody-control4": {
+   "id": "mindbody-control4",
+   "prob": "mindbody",
+   "kind": "control4",
+   "a": "hume",
+   "b": "plato",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Your arm rises when you will it; you feel that every moment. But you never feel the force passing from the willing to the moving. How a thought stirs matter stays wholly hidden from you.",
+     "src": "hume-5",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "You seek the cause in the wrong place. Socrates sat in prison not because his sinews tightened, but because he judged it better and more just to stay. The judgment is the cause; sinews are merely its instruments.",
+     "src": "plato-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "You have only moved the mystery back a step. Why does judging something better make the legs bend? We learn that it does only because one has always followed the other, as heat follows flame.",
+     "src": "hume-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Heat does not know why it follows flame. Socrates knew why he stayed. A soul that sees the reason for its action holds something no mere sequence of events contains: the why itself.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Seeing a reason is still not seeing a power. A man struck suddenly palsied wills just as clearly and nothing moves. If the will knew its own force, he would never be surprised.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "His surprise concerns his tools, not his purpose. A lyre with cut strings does not refute the musician. The soul still knows what it aims at, and that knowing is the cause.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "And what is this knowing soul? When I look within, I find only perceptions following one another, never a fixed someone who aims. There is no musician in there apart from the music.",
+     "src": "hume-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then who is speaking now? Crito, too, mistook me for the body he would bury. You make the opposite error, losing the speaker among his own perceptions.",
+     "src": "plato-4",
+     "bent": false
+    }
+   ]
+  },
+  "mindbody-control3": {
+   "id": "mindbody-control3",
+   "prob": "mindbody",
+   "kind": "control3",
+   "a": "elisabeth",
+   "b": "aquinas",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Descartes says the soul tilts a small gland in the brain, and the gland drives spirits through the nerves into the muscles. But tilting is pushing, and pushing needs a surface. What surface has a thing without extension?",
+     "src": "elisabeth-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "You ask how one thing shoves another. I deny there are two things. The soul is the form of this body, as the shape is the form of the wax. Form does not push matter; it makes it this living man.",
+     "src": "aquinas-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then explain fever. A form that makes the body should not be made dull by it. Yet sick men reason badly, and the passions the soul shares with the body make its life sweet or bitter, beyond reason's rule.",
+     "src": "elisabeth-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "The intellect uses no organ, but it cannot think without images, and images need the brain. Injure the brain and understanding loses its materials. That is a craftsman with a broken tool, not a broken hand.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "A craftsman whose skill vanishes whenever the tool breaks is hard to tell from the tool. If thought rises and falls with the brain, I would sooner grant the soul some extension than credit it with a power I cannot conceive.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Grant it extension and you lose what it does. It grasps what is common to every man, not only this man. A bodily organ receives only particulars. So the understanding exceeds the body, though the soul is the body's form.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "That shows the soul is unlike matter. It does not show how it moves matter. You have told me what it is and left my question exactly where it stood.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your question assumes that to move is to collide. Reason weighs contingent options without being fixed to one, the will chooses, and the body's powers carry out the command. That is real causing, though nothing is struck.",
+     "src": "aquinas-2",
+     "bent": false
+    }
+   ]
+  },
+  "knowledge-control4": {
+   "id": "knowledge-control4",
+   "prob": "knowledge",
+   "kind": "control4",
+   "a": "plato",
+   "b": "hypatia",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Question an untaught boy well, lead him to a drawn square, and he states truths of geometry no one gave him. Such answers prove knowledge was already in his soul. Certainty exists; we recollect it.",
+     "src": "plato-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "But the boy looked at the drawing. My students prove nothing without a sand-tray. If the figure is needed, perhaps certainty is borrowed from sight after all, not merely awakened by it.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Bones and sinews are why I sit here, yet the true cause is that I judged it right to stay. The figure is how he looks, not why he is certain. Nobody's sand ever drew a perfect line.",
+     "src": "plato-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Granted for geometry. But I also teach astronomy. The planets are seen, measured, tabulated, and our tables still drift. Are we certain of the heavens, or only of the circles we fit to them?",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Only of the circles. A thing is beautiful because it shares in Beauty itself, and the heavens are orderly because they share in Order. Know the Form for certain; the moving copy you only believe.",
+     "src": "plato-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then certainty stops at number, and I agree. Yet I left my father's mathematics because it was not enough. You set the Good above number. Can you prove the Good as I prove a theorem?",
+     "src": "hypatia-4",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "No proof reaches it, because every proof stands on it. You trust a theorem because its parts fit, and fitting is a likeness of the Good. Its certainty is earned by long dialectic, then seen suddenly.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Seen suddenly is what every fevered sectarian in Alexandria claims. A theorem I can check line by line, before any crowd. Your vision I cannot check. I keep number as the measure of certainty.",
+     "bent": false
+    }
+   ]
+  },
+  "knowledge-control": {
+   "id": "knowledge-control",
+   "prob": "knowledge",
+   "kind": "control",
+   "a": "hypatia",
+   "b": "nagarjuna",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Draw a triangle badly in the sand and its angles still sum to two right angles. The proof does not lean on the sand or on my eyes. There at least the mind holds something certain.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then tell me what establishes your proof. If another means of knowing establishes it, that one needs another, and nothing is ever first. If the proof needs no support, give the reason it is exempt while other claims are not.",
+     "src": "nagarjuna-4",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Here is the reason. The first principles are not proved; intellect sees them directly, as the eye sees light. A composite thing needs support from outside. What is simple and intelligible does not.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then your simple source stands by its own nature, owing nothing to conditions. Such a thing can neither arise nor give rise to anything. How would the numbers flow from what cannot act as a cause?",
+     "src": "nagarjuna-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Your arrow misses. The One is not an entity with a nature; it lies beyond being. But turn your arrow back: if no means of knowing stands, your refutation stands on nothing either.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Agreed, my words are empty too. One conjured figure can still halt another. I assert no thesis, so I have nothing to defend. And I grant your triangle at the level of convention, where it serves well.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Convention is not enough. Convention changes from city to city, and the theorem does not. A truth that holds in Alexandria and in your India alike is more than an agreed way of speaking.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Its invariance comes from depending on fixed definitions and axioms. That is still dependence. A truth that holds everywhere because of what it rests on is reliable, but it is not self-standing.",
+     "src": "nagarjuna-1",
+     "bent": false
+    }
+   ]
+  },
+  "knowledge-control2": {
+   "id": "knowledge-control2",
+   "prob": "knowledge",
+   "kind": "control2",
+   "a": "kant",
+   "b": "nagarjuna",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Hume showed causation cannot be read off experience. I found it is not alone: the understanding brings a whole set of such connections to experience in advance. Truths built that way can be certain, because we made the frame.",
+     "src": "kant-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then tell me what certifies your frame. If another means of knowing, it needs certifying too, and nothing is ever settled. If nothing certifies it, why must the world bow to it while it bows to nothing?",
+     "src": "nagarjuna-4",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Neither horn. The frame is not an object proved by a further proof. It is shown as the condition without which a representation would be nothing to me: whatever I can think must be able to carry the I think.",
+     "src": "kant-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then your I and your representations lean on each other. The I is nothing apart from what it accompanies; the manifold is nothing for you apart from the I. Dependent co-arising. That is emptiness, and you have proved it.",
+     "src": "nagarjuna-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I grant the I is no substance; I said so myself against those who would prove a soul. But mutual dependence is not looseness. Inside experience it holds necessarily, and necessity there is all the certainty I ever claimed.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Necessary for whom? You confine it to appearances and keep a thing in itself behind them. That remainder is own-nature in hiding. Strip it away and your necessity is convention, firm only as custom is.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I posit nothing there. Existence adds no feature to a concept; it is merely positing, and I posit only what experience can give. The thing in itself marks where my claims stop. Custom never yields a necessity without exceptions.",
+     "src": "kant-3",
+     "bent": false
+    }
+   ]
+  },
+  "knowledge-control3": {
+   "id": "knowledge-control3",
+   "prob": "knowledge",
+   "kind": "control3",
+   "a": "socrates",
+   "b": "plato",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "You speak of things known for certain. I have never found one. Each man I questioned thought he knew the beautiful and the good, and none could say what they were. Neither could I.",
+     "src": "socrates-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Yet when you question a boy well about a diagram, he says what is true without being told. Where did it come from? Not from you, who claim to know nothing. It was already in him.",
+     "src": "plato-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "He gave answers he could not refute. Is that certainty? The men I examined also answered readily, and were certain, until the next question. Agreement under questioning shows only that we have not yet found the flaw.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "There is a difference. Your generals were certain of opinions about particular brave deeds. The boy grasps something that cannot be otherwise: the square on the diagonal is double. Opinion wobbles because its objects change; this object does not.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Grant that the object is steady. Is the grasper? The boy first answered wrong, confidently. The same mind that now sees truly saw falsely an hour ago. What tells him which seeing to trust?",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your own questioning does: the false answer collapsed when examined, the true one held. But I go further. I hold one safe answer: a thing is beautiful by sharing in Beauty itself. No clever cause shakes that.",
+     "src": "plato-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "It is safe because it says almost nothing. Tell me what Beauty itself is, and I will test it. Until then you are certain of a name, and I am no less ignorant than before.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then you concede more than you think. You find every definition short. Short of what? Something in you measures them, and that measure is the Form, half-remembered. Without it you could not even see the gap.",
+     "bent": false
+    }
+   ]
+  },
+  "self-control2": {
+   "id": "self-control2",
+   "prob": "self",
+   "kind": "control2",
+   "a": "descartes",
+   "b": "plato",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Let the most cunning deceiver work on me as hard as he likes: while I think I am something, he cannot make me nothing. But that certainty holds only in the moment of thinking. It says nothing of yesterday.",
+     "src": "descartes-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then you stop where Crito stopped, only facing the other way. He took me for the corpse to be buried. You take yourself for a passing thought. The one who reasons is neither the bones nor the instant.",
+     "src": "plato-4",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I said a thing, not an act: the one that doubts, wills, affirms and denies is the same I. But I learn that it lasts across hours only because God keeps it in being at each instant.",
+     "src": "descartes-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then your lasting is borrowed, and mine shows itself. Question someone well over a diagram and he states truths no one taught him. Someone must have been there, before this life, to acquire them.",
+     "src": "plato-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I grant the knowledge is innate. God set it in the mind when he made the mind. That proves an origin, not an earlier life. A seal pressed into wax requires no earlier wax.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then why does learning feel like remembering? Why does the learner recognize the answer as already his own? Wax does not recognize its stamp. Recognition needs a knower who was once acquainted with the Forms.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Recognizing an idea needs only that it fits my nature. What I perceive clearly, I see is true. You have shown that the soul can know what is eternal. Knowing the timeless does not make the knower old.",
+     "bent": false
+    }
+   ]
+  },
+  "self-control": {
+   "id": "self-control",
+   "prob": "self",
+   "kind": "control",
+   "a": "nagarjuna",
+   "b": "hume",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "You searched within and found no self, only perceptions in flux. But you kept the perceptions as real items. If each has a nature of its own, it needs no causes. If it arises from causes, it has none. Which?",
+     "src": "nagarjuna-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I claim no insight into their natures. Each perception is distinct and separable from every other; that much experience shows. As for causes, I mean only that one kind has regularly attended another, as I remember.",
+     "src": "hume-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Distinct by what mark? To separate this perception from that, you need a boundary. If memory and habit draw it, the perception is designated, not found. Then you already grant my point.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Not so fast. The heat is felt whether or not I name or group it. Grant that binding perceptions into a bundle is the imagination's work. The felt quality itself is not.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "The feeling of heat depends on fire, an organ, attention, and the moment before. Take these away and what quality stands alone? It arises neither from itself nor from another. Its own nature is nowhere found.",
+     "src": "nagarjuna-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I can say how often it follows, not how it arises. I confess I find no real bond among perceptions. But if you dissolve the perceptions too, nothing is left to observe or to correct.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Ultimately nothing, yes. Conventionally, everything, including this argument. Even the one who has stopped grasping at I and mine is not found. I do not assert that perceptions vanish. I assert nothing.",
+     "src": "nagarjuna-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "A man who asserts nothing still flinches from the fire. Your emptiness, like my doubt, will not survive dinner. Habit makes me say I, and I see no argument that obliges me to stop.",
+     "bent": false
+    }
+   ]
+  },
+  "self-control3": {
+   "id": "self-control3",
+   "prob": "self",
+   "kind": "control3",
+   "a": "zhuangzi",
+   "b": "augustine",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "I once fluttered as a butterfly, content, with no notion of being Zhou. Then I woke, plainly Zhou. Which one lasts through a life? Waking does not prove the butterfly was the mistake.",
+     "src": "zhuangzi-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Call either one the mistake. Whoever was mistaken existed, since nobody cannot be deceived. In the dream and on waking alike, I know that I am, and I know that I know it.",
+     "src": "augustine-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "You have proved there was a dreaming. You have not proved the dreamer at dawn is the one who dreamed at midnight. Each certainty you name lasts only as long as the moment that holds it.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "No. I remember the dream now, and it is I, the mind, who remember. Memory's depth baffles me, yet I cannot even say I without it. Memory is the thread, and failing to grasp it does not cut it.",
+     "src": "augustine-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "The penumbra asked whether it waits on the shadow, and the shadow on something else. Your remembering waits on the dream, and the dream on the butterfly. Calling the chain one makes it one. Why must it have an owner?",
+     "src": "zhuangzi-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Because a chain does not consent. When I willed, I knew it was none but I who willed, and so the sin was mine. If no one lasts, then nobody repents and nobody is forgiven.",
+     "src": "augustine-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Now you settle the matter by what you need. If you win this argument, are you right? Who judges between us? Someone who agrees with you, with me, or with neither? None of them can judge.",
+     "src": "zhuangzi-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I grant I cannot see the whole of myself. God sees it, not I. But you ask who judges, and you wait to hear. Whoever waits for the answer is the one who asked. Your question needs the self it doubts.",
+     "bent": false
+    }
+   ]
+  },
+  "self-control4": {
+   "id": "self-control4",
+   "prob": "self",
+   "kind": "control4",
+   "a": "zhuangzi",
+   "b": "hume",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "When I was the butterfly, I was content and knew nothing of Zhou. On waking I was plainly Zhou. Which waking proves the other was the dream? Neither of us can stand outside both to check.",
+     "src": "zhuangzi-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I need no standpoint outside both. Look inward at any moment and you find a heat, a colour, a wish, never a self beneath them. Your butterfly was one shifting bundle, your Zhou another. Neither contains a dreamer.",
+     "src": "hume-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I also looked for a true ruler in us and found no trace of it. Yet the hundred joints still move as if something rules them. Finding no form of the ruler is not finding no ruling.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "That ruling is only regular succession. One perception often follows another, and habit binds them. The imagination then invents a ruler to smooth the joins, as we call a much-repaired ship the same ship.",
+     "src": "hume-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then same is just a name, and calling a thing so makes it so. Awake, Zhou is one; to the butterfly there is no Zhou. Your bundle is a name too, spoken from where a man looks inward.",
+     "src": "zhuangzi-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Granted. And I will confess more. I cannot explain what ties these perceptions into one mind. The perceptions are separate, and I perceive no real connection between them. On this my own account fails.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then do not try to win. If I out-argue you, does that make me right? Let the question go the way the cook's knife goes, through the gaps, and the knot stops mattering.",
+     "src": "zhuangzi-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I do let it go, at dinner and over backgammon. But that is nature overruling me, not an answer. In the study the doubt returns. Ease that comes from not attending is not knowledge, and I won't call it wisdom.",
+     "bent": false
+    }
+   ]
+  },
+  "goodlife-control2": {
+   "id": "goodlife-control2",
+   "prob": "goodlife",
+   "kind": "control2",
+   "a": "hypatia",
+   "b": "kant",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "A life goes well when the soul turns from the shifting many toward the One. Mathematics is the stair: by tracing number in the heavens, the mind learns order and becomes ordered itself.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then the best geometer lives best? Yet a sharp intellect serves a swindler as readily as a saint. Talents of mind are good only on condition. Only a good will is good without limit.",
+     "src": "kant-4",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I do not mean cleverness. A student of mine lost power, then children. He wrote that fortune had no jurisdiction over his soul, and that hating injustice stayed within his power. Contemplation had formed that will.",
+     "src": "hypatia-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I honor that will. But if contemplation must form it, virtue becomes a product of astronomy, and a man too dull for geometry could never be good. Duty demands no talent. Any farmer can do it.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Grant that the farmer can be good. Still, a will must see the good to choose it. Is your moral law not an order the mind rises to, like a theorem it finds but did not invent?",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "No. Reason gives itself that law; it does not gaze upon it. And your One lies beyond all possible experience. Mathematics is certain only of appearances in space and time, not of a source behind them.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then explain this. I stood before the governors of Alexandria without fear, because I knew something none of them could take from me. Was that steadiness only appearance, resting on nothing real?",
+     "src": "hypatia-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "The steadiness was real and worthy of respect. But I call it reverence for your own rational nature, not a sight of the One. Being worthy of happiness comes first. Happiness itself may never follow.",
+     "bent": false
+    }
+   ]
+  },
+  "goodlife-control3": {
+   "id": "goodlife-control3",
+   "prob": "goodlife",
+   "kind": "control3",
+   "a": "aristotle",
+   "b": "zhuangzi",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "A life goes well when the soul is at work according to virtue: fearing, desiring, being angry at the right time, toward the right person, for the right end. That rightness is learned by habit, not found lying about.",
+     "src": "aristotle-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Right time, right person, right end: right by whose lights? The monkey keeper calls three in the morning wrong and four right. Each thing is fitting from where it stands. Your mean is just your standpoint made into a ruler.",
+     "src": "zhuangzi-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "The ruler is not mine. A coward and a brave man disagree, but only one of them can stand in the line of battle and still choose. Their outcomes differ, whatever names we give. Calling a man courageous does not make him so.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Outcomes differ, granted. The straight tree is felled for planks; the gnarled one shades travellers for a thousand years. Your brave man dies in the line. Whose life went well? Uselessness spared the tree its axe.",
+     "src": "zhuangzi-4",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "The tree is not living a human life; it has only the actuality of a plant. For us, being is being at work, and our work is reasoned choice. A man who escapes the axe by never acting has escaped living too.",
+     "src": "aristotle-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Cook Ding does nothing but act, yet his knife has stayed sharp nineteen years because it follows the gaps. That is not idleness. It is action that has stopped insisting. Does your deliberating man ever stop insisting?",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I grant the cook something: his skill has become second nature, which is what habit aims at. But he learned it, and he chose the ox. Ease that comes after training is virtue's fruit, not a rival to it.",
+     "src": "aristotle-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then we agree the knife moves easily, and disagree about why. You credit the training; I credit the gaps that were always there. Zhou woke and could not tell whose dream it was. Can your trainer?",
+     "src": "zhuangzi-1",
+     "bent": false
+    }
+   ]
+  },
+  "goodlife-control": {
+   "id": "goodlife-control",
+   "prob": "goodlife",
+   "kind": "control",
+   "a": "socrates",
+   "b": "aristotle",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "We once agreed that what matters most is not merely living but living well. So tell me, Aristotle: is living well something a man knows, or something he does, or something that befalls him?",
+     "src": "socrates-4",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "It is something he does: feeling fear, anger and pity when he should, toward whom he should, for the right end and in the right manner. Knowing that manner is not yet feeling it. Feeling it takes habit.",
+     "src": "aristotle-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Suppose a man says cowardice is shameful, then flees the battle line. Did he know it? I think he only seemed to know, the way men who dread death seem to know it is the worst evil.",
+     "src": "socrates-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "He knew it the way a drunk man knows verses he recites: he held the knowledge without using it. Your account denies what we plainly see, men who judge rightly and then act against their judgment.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "What we plainly see is a man saying words. If the near pleasure looks larger to him than the distant good, his measuring has failed. Is a failure of measuring not a failure of knowledge?",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "In part I grant it. Passion overpowers his knowledge of this particular case, not his grasp of the universal, so your conclusion half follows. But then the cure is training desire, which questioning alone cannot do.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Training by whom, and toward what? A trainer who has never examined what virtue is will set his own errors in children as habit. That is why daily talk about virtue is the greatest good, and the unexamined life unfit to live.",
+     "src": "socrates-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Examine, yes. But deliberation reaches only what is up to us. One's upbringing, one's city and one's fortune are not. A wise man ruined as Priam was is no one's model of a life gone well.",
+     "src": "aristotle-2",
+     "bent": false
+    }
+   ]
+  },
+  "goodlife-control4": {
+   "id": "goodlife-control4",
+   "prob": "goodlife",
+   "kind": "control4",
+   "a": "spinoza",
+   "b": "hypatia",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "A life does not go well by earning a prize for good conduct. Understanding God is the good itself. Because the mind enjoys it, the passions lose their grip, not the other way round.",
+     "src": "spinoza-6",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then the order is right: contemplation first, mastery of desire after. But you make contemplation flat. Mathematics trains the soul to climb, from shapes we see to ratios we cannot, toward the source above everything.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "There is no above. Whatever exists is in God and follows from his nature, as a triangle's properties follow from its essence. Your ladder climbs toward what was always under your feet.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then why is the soul ever bound? My student, sick and stripped of power, wrote that fortune took his children but had no say over his soul. That is a turning away, not a reading of what lies underfoot.",
+     "src": "hypatia-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "His hatred of injustice did remain. But he was wrong if he thought he chose it. A mind that God determines cannot make itself undetermined. His strength was understanding, and understanding is all freedom is.",
+     "src": "spinoza-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Call it determined; I care where it points. Knowing what caused this fever is knowledge of the lower world. Knowing the ratio that governs every fever is nearer the source. Those are not equal goods.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I grant the ranking, for my own reason: knowing a singular thing through God's essence beats tracing a chain of causes. But what is known that way is this body's fever, seen eternally, not a fever left behind.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "So we differ on whether the good mind keeps the world or outgrows it. I stood before governors unashamed because their city was not my measure. Your sage would have had to love it as God.",
+     "src": "hypatia-3",
+     "bent": false
+    }
+   ]
+  },
+  "causes-control": {
+   "id": "causes-control",
+   "prob": "causes",
+   "kind": "control",
+   "a": "hume",
+   "b": "aristotle",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "You expect sunrise because you remember many nights followed by dawn, always in the same order. That memory, joined to custom, is the whole of it. Nothing in the sun you see tells you it must rise.",
+     "src": "hume-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "You count dawns the way a shepherd counts sheep. I ask what the sun is. Its nature is to move in a circle, eternally, and a thing acts as its nature is. Your memory gives the occasion, not the ground.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then show me that nature. Every idea copies an impression. I have impressions of brightness, position and succession. Where is the impression of a nature that must move? You have named the regularity twice, once as fact, once as essence.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Not twice. Ask why a man walks and you answer health, and you have given a cause nobody sees in the walking itself. Causes are grasped by intellect working on perception, not seen as one more colour.",
+     "src": "aristotle-4",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Grasped how? Any inference from yesterday to tomorrow assumes the future resembles the past. Experience cannot prove that without arguing in a circle, and demonstration cannot prove it, since a sun that stops is perfectly conceivable.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Conceivable to you because you conceive words. Conceive it truly and you conceive a sun that is no sun. Still, I grant this much: things below the moon hold only for the most part. The heavens alone hold always.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "That concession cuts deep. If some natures fail for the most part, you learned which ones fail only by watching. Then watching also decides which ones never fail, the heavens included, and we are back at custom.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Watching starts it, and I never denied that. But out of many perceptions a single universal comes to stand in the soul, as a rout halts when one soldier makes a stand. That standing is knowledge, not custom renamed.",
+     "bent": false
+    }
+   ]
+  },
+  "causes-control2": {
+   "id": "causes-control2",
+   "prob": "causes",
+   "kind": "control2",
+   "a": "spinoza",
+   "b": "descartes",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "For every event a cause must be given, both for why it happens and why it would fail to. Tomorrow's sunrise has one or the other. Nothing is left open; the only question is whether we know which.",
+     "src": "spinoza-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Granted, nothing comes from nothing. But the moments of a thing's existence do not depend on one another. That the sun exists now does not entail it exists tomorrow. Something must create it again each instant.",
+     "src": "descartes-5",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then that renewing cause is God, and God acts from the necessity of his nature. What he determines cannot undetermine itself. The gap you open between instants is closed by the very cause you call upon.",
+     "src": "spinoza-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "You confuse constancy with necessity. God is immutable, so the laws of motion hold. But he freely established even the eternal truths and could have done otherwise. I trust tomorrow because he does not deceive.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "A God who could have willed otherwise has a will apart from his intellect. That makes him a magnified man. And trust in his honesty is a hope about character, where I offer a demonstration.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your demonstration reaches the sun only through an infinite chain of finite causes: comets, collisions, shifting vortices. Can you deduce tomorrow's dawn from God's essence? Or do you, like me, lean on experience here?",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I concede that. Of particular things and their durations we have only inadequate ideas, so my expectation of this sunrise is imagination, not reason. But error is privation of knowledge. Our ignorance of the cause is not contingency in the thing.",
+     "src": "spinoza-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then where it matters we stand level. Neither of us knows the sunrise, and both of us rest on God's constancy and on observation. Your necessity adds a word to my expectation, not a degree of certainty.",
+     "bent": false
+    }
+   ]
+  },
+  "causes-control3": {
+   "id": "causes-control3",
+   "prob": "causes",
+   "kind": "control3",
+   "a": "ibnsina",
+   "b": "hume",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "When fire meets cotton a thousand times, the mind adds what the senses cannot: if this were chance, it would not happen always or for the most part. So some power in fire's nature makes the burning necessary.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Experience shows me only flame, repeatedly attended by heat, one after the other, side by side. The rule that what always happened has a lasting cause is itself drawn from experience. You argue in a circle.",
+     "src": "hume-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Not drawn from experience. That chance is not constant is known by the intellect itself. And a complete cause, once it obtains, makes its effect necessary. The effect cannot fail while the cause stands entire.",
+     "src": "ibnsina-4",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I can conceive the sun not rising tomorrow without contradiction, and whatever is conceivable is possible. So nothing binds sunrise to its cause. Your necessity is my mind's easy passage from one idea to the next, projected onto the sky.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "You run together two possibilities. Considered by its essence alone, sunrise is merely possible, so you can conceive its absence. Taken with its complete causes, it is necessary through another. Conceiving the essence tells nothing about the causes.",
+     "src": "ibnsina-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Granted: if the causes stay complete, sunrise follows. But my question was whether they will stay complete. You have kept your necessity safe inside a conditional. Tomorrow's antecedent is exactly what no reasoning secures.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I grant that experience gives conditional certainty. Scammony purges bile where we have tested it, unless something impedes it. That the sun's causes persist rests on the First, whose necessity is not borrowed from anything.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then you prove the sun by God, and God by your idea of necessity. I find no impression of a necessary being, only words. Habit still does the work. You have merely dressed it in metaphysics.",
+     "bent": false
+    }
+   ]
+  },
+  "causes-control4": {
+   "id": "causes-control4",
+   "prob": "causes",
+   "kind": "control4",
+   "a": "ibnsina",
+   "b": "spinoza",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Tomorrow's sunrise is possible in itself but necessary through its cause. When the cause obtains, which here is the unceasing motion of the heavens, the rising must follow. My expectation rests on that cause, not on habit.",
+     "src": "ibnsina-4",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I agree that it follows by necessity. But your 'possible in itself' is a leftover. Whatever exists or fails to exist has a reason for it. To call a thing possible only names our ignorance of that reason.",
+     "src": "spinoza-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "It is not ignorance. Look at the sun's essence alone: nothing in what it is includes that it is. Only in the First are essence and existence one. Erase that line and the sun becomes God.",
+     "src": "ibnsina-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "The sun is a mode, not God. Yet God fixes how it acts, so its acting otherwise is impossible, not contingent. Your distinction marks dependence, which I grant. It does not mark openness.",
+     "src": "spinoza-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then look at how we come to know it. Repeated sunrises alone prove nothing. Experience adds a hidden syllogism: what happens always is not by chance. So a cause lies in the nature, barring some impediment.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "There your confidence outruns mine. Tomorrow's rising follows from an infinite chain of finite modes, and of how long particular things last we have only inadequate knowledge. I expect it, but I do not know it as I know a triangle.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "The heavens are not one link among infinitely many accidents. They move from intellects that never change, and their regularity flows down from above. You lose certainty because your chain has no top.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "It has no top because God is the cause through every link at once. A mind holding only some of the links cannot deduce the whole. Your unchanging intellects only move the ignorance somewhere else.",
+     "bent": false
+    }
+   ]
+  },
+  "being-control": {
+   "id": "being-control",
+   "prob": "being",
+   "kind": "control",
+   "a": "kant",
+   "b": "plato",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Before answering, look at the question. Existence adds nothing to what a thing is; it merely posits the thing. So something rather than nothing is not a difference in any concept. What, then, would a reason explain?",
+     "src": "kant-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "It explains why this visible world came to be. Whatever has body can be seen and touched, and such things are generated; what is generated must have a cause. Ask that first, as I did.",
+     "src": "plato-5",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Cause is a connection the understanding brings to experience, as Hume's challenge taught me; it holds among appearances. Applied to the whole of appearances, it has nothing to grip. You stretch a rule of experience past every experience.",
+     "src": "kant-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "You speak of cause as bones and sinews speak of sitting. I remained in prison because I judged it better, not because my limbs bent. The true cause of the world is likewise what is best, the Good.",
+     "src": "plato-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Here I grant something: we cannot help judging nature as if designed for an end, and reason demands a highest ground. But that demand guides inquiry; it proves no being. An idea of reason is not a known cause.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Yet you yourself say the mind holds truths before experience. A boy rightly questioned draws the geometry from within. If the soul carries such knowledge, why should it be barred from the Good which is the source of all knowing?",
+     "src": "plato-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Because the a priori is the form of my own thinking, the I think that accompanies every representation. It tells me how anything must appear to me, never what exists apart from me. Your boy recollects form, not existence.",
+     "src": "kant-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then you have made the mind a prisoner who studies the shadows' rules and calls the sun unknowable. I say the Good gives being as well as knowability. You deny the sight; you have not shown the sun absent.",
+     "bent": false
+    }
+   ]
+  },
+  "being-control2": {
+   "id": "being-control2",
+   "prob": "being",
+   "kind": "control2",
+   "a": "aquinas",
+   "b": "nagarjuna",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Things are born and perish, so each can fail to be. If everything were like that, at some time nothing would have been. Then nothing would be now, since what is not begins only through what already is.",
+     "src": "aquinas-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "So you posit a being that is unmade and depends on nothing. That is exactly an intrinsic nature. But such a nature cannot be produced, and cannot produce either. To cause is to be a condition, and a condition depends.",
+     "src": "nagarjuna-5",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Here I distinguish. The creature's relation to God is real. God's relation to the creature exists only in our reckoning, as a thing known is unchanged by my knowing it. Causing adds nothing to God and takes nothing.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then your cause stands wholly apart from its effect. But nothing arises from what is simply other. If the world leans on what does not lean back, what makes this the cause of the world rather than of nothing?",
+     "src": "nagarjuna-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Will makes it so. My reason, facing contingent matters, is open to either side, and so I choose. In a far higher way, God wills creatures without being bound to them. Freedom, not need, links the unmoved to the moved.",
+     "src": "aquinas-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your question treats something and nothing as two states with natures of their own. Neither has one; each is named in dependence on the other. What arises dependently is empty, and that emptiness is why anything arises.",
+     "src": "nagarjuna-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Who does this naming? Each of us knows he is the one who understands. Designation is an act, and an act belongs to something that is. Your emptiness describes how things hang together, never why any are there.",
+     "src": "aquinas-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "The namer is named too, dependent on what it names. I assert no ungrounded chain. I only show that ground fails under analysis. Your first being is simply the one thing you have exempted from it.",
+     "bent": false
+    }
+   ]
+  },
+  "being-control3": {
+   "id": "being-control3",
+   "prob": "being",
+   "kind": "control3",
+   "a": "ibnsina",
+   "b": "hypatia",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Ask what any thing is, and the answer never includes that it is. So each thing is merely possible in itself, and a chain of possibles needs something whose existence is necessary by its own nature.",
+     "src": "ibnsina-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then your first is still a thing that exists, only more firmly. The monad is not a number, yet every number comes from it. The source of beings should likewise stand beyond being, not at its top.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "If the source were beyond being, it would either exist or not. If not, nothing flows from it. Mine is no item among items: in it, what it is and that it is are one.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "That grants half my point. A being whose essence is nothing but its existence is no longer a being as horses and stars are. But why would such a source give anything at all, rather than rest complete?",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "It does not choose, and it lacks nothing. It knows itself, and from that knowing a first intellect follows necessarily, then the spheres. There is something because the Necessary cannot fail to be what it is.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then we agree the world descends by necessity and the mind climbs back by number. We still split at the summit: you call it pure existence; I say naming it existence drags it down among its effects.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then your One is worse placed than horseness. Horseness in itself is neither one nor many, existing nor not, and must receive existence from elsewhere. Whatever stands beyond existence is in that same waiting condition, not above it.",
+     "src": "ibnsina-3",
+     "bent": false
+    }
+   ]
+  },
+  "being-control4": {
+   "id": "being-control4",
+   "prob": "being",
+   "kind": "control4",
+   "a": "spinoza",
+   "b": "hypatia",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Your question has an answer only if some thing's essence includes its existence. Deny that God exists and you owe a reason for his nonexistence. Substance itself gives none, so nothing was never a possibility.",
+     "src": "spinoza-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "You prove a necessary being, but measured by its essence, a being among beings. The source must lie above essence, or what gave essence its unity? Number begins from the one, which is not itself counted.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "A cause beyond essence is a cause no one can conceive, and an inconceivable cause explains nothing. If your One gives being, it has power, and in God power is essence. You have renamed substance and hidden it.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Not hidden. The monad is conceived as what every number presupposes, yet it is not among them. The first is known through what depends on it. Your substance with infinite attributes is already many, so already second.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Attributes are not parts. They are one essence conceived in infinite ways, as thought and extension are one thing grasped twice. Many ways of knowing a thing do not divide the thing. Infinite and indivisible is no contradiction.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then the many are in your God only as ways of being understood. Granted, for now. But why does your God produce modes at all? My answer is that the good overflows. What is yours?",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "No overflow and no purpose. Things follow from the divine nature as a triangle's properties follow from its definition, and their failing to follow is impossible, not unlikely. Overflowing goodness is a craftsman's motive projected onto God.",
+     "src": "spinoza-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "A triangle's properties are true, not existent. You have shown why the world is intelligible, not why it is actual. Every mathematician knows the difference: the proof stands even if no triangle was ever drawn.",
+     "bent": false
+    }
+   ]
+  }
+ },
+ "checks": {
+  "freewill-control2/4": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the third way's core argument, that if everything could fail to exist nothing would exist now, and reasonably extends it toward a necessary being in keeping with Aquinas's conclusion."
+  },
+  "freewill-control2/5": {
+   "verdict": "faithful",
+   "why": "The passage says the understanding thinks necessary connections a priori and that Hume's problem extends to all of metaphysics, so saying the understanding supplies necessity and that a necessary being beyond experience is only thought is a reasonable extension in Kant's spirit."
+  },
+  "freewill-control2/2": {
+   "verdict": "stretched",
+   "why": "The speaker accurately conveys that God as first cause moves the will without removing its voluntariness and acts according to each thing's nature, but adds a claim the passage never makes: that God moves 'from outside time' against a view that causes are earlier events."
+  },
+  "freewill-control2/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the argument that reason's judgment about contingent particulars is open to opposites and so a rational being has free choice, and the opening line about needing no causal gap, though not in this passage, is a reasonable extension consistent with Aquinas's view (q."
+  },
+  "freewill-control2/7": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates that a being who must act under the idea of freedom is practically free and bound by freedom's laws as if its freedom were theoretically proven; the added remark that no theoretical proof is available goes beyond this passage but fits Kant's own position in Groundwork"
+  },
+  "freewill-control3/0": {
+   "verdict": "faithful",
+   "why": "The speaker applies Spinoza's claim that the idea of freedom comes from being conscious of one's actions while ignorant of their causes to the opponent's 'free if he can move when he chooses' definition, a reasonable extension in Spinoza's spirit."
+  },
+  "freewill-control3/1": {
+   "verdict": "faithful",
+   "why": "The passage defines liberty as the power to act according to the will, which only a prisoner in chains lacks, and the speaker's point that both prisoner and walker are causally determined is a reasonable extension consistent with Hume's compatibilism, even though this excerpt does not itself discuss"
+  },
+  "freewill-control3/5": {
+   "verdict": "faithful",
+   "why": "The passage grounds inference between objects solely in remembered regular succession and contiguity, which supports the speaker's claim of finding only regular following; the added points about having no impression of a necessary tie and the mind's expectation go beyond this excerpt but are reasona"
+  },
+  "freewill-control3/6": {
+   "verdict": "faithful",
+   "why": "The speaker restates the text's principle that a reason must be given for why anything exists or does not exist, and the jab at habit-based explanation is a reasonable extension of Spinoza's rationalist necessitarianism, even though this passage itself is specifically about God's necessary existence"
+  },
+  "freewill-control/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases Spinoza's claim that the feeling of freedom comes from being conscious of one's actions while ignorant of their causes, and 'knowing that you willed is not knowing why' is a fair extension in his spirit."
+  },
+  "freewill-control/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases Augustine's certainty that he has a will as surely as he has life, that he alone willed or refused, and that what he did against his will he suffered rather than did; 'what I willed, I did' is a reasonable extension, and leaving out the sin-and-punishment conclusio"
+  },
+  "freewill-control/3": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the demonstration's claim that modes not determined by God cannot determine themselves and those determined cannot render themselves undetermined, and the 'link, not a beginning' gloss is a reasonable extension in Spinoza's necessitarian spirit."
+  },
+  "freewill-control/2": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates Augustine's 'if I am mistaken, I exist' (si fallor, sum), and extending this certainty about one's own existence and knowing to the inner act of willing fits Augustine's spirit, while the disclaimer about not knowing why one willed is the speaker's own framing rather "
+  },
+  "freewill-control/5": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the principle that a cause or reason must be given both for why a thing exists and for why it does not, and the added remark about defects reflecting a lack of knowledge goes beyond this passage but fits Spinoza's broader views."
+  },
+  "freewill-control4/0": {
+   "verdict": "stretched",
+   "why": "The passage only says Kant generalized Hume's problem and found that causality is one of many a priori connecting concepts; it does not itself say the understanding supplies the connection or that every appearance, including willing, falls under causal law without exception, so the speaker pushes it"
+  },
+  "freewill-control4/1": {
+   "verdict": "faithful",
+   "why": "The speaker fairly paraphrases Augustine's claim that he knew he had a will as surely as he had life, and was certain it was he himself who willed and so was the cause, and 'no appearance' is a reasonable extension of that certainty."
+  },
+  "freewill-control4/3": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the text's claims that nothing is nearer than oneself yet one cannot comprehend one's own memory, and the further point that obscurity is not causal determination is offered as their own argument rather than attributed to the passage."
+  },
+  "freewill-control4/2": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the passage's claim that the 'I think' must be able to accompany all representations, and the further points (that it does not reveal the self as it is in itself, and that inner sense presents a temporally and causally determined self) are not in this passage but a"
+  },
+  "freewill-control4/4": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases Kant's claim that a being who can act only under the idea of freedom is bound by all the laws of freedom as if its freedom were theoretically proven, and rightly adds that this does not amount to theoretical knowledge of freedom."
+  },
+  "freewill-control4/5": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases Augustine's certainty that he himself willed and was the cause of his sin, and that what he did against his will he suffered rather than did; the rhetorical contrast with mere presupposition is a reasonable extension of the text's claim to certain self-knowledge of"
+  },
+  "universals-control3/0": {
+   "verdict": "faithful",
+   "why": "The speaker paraphrases Aquinas's account of abstraction, where the intellect considers the species-nature apart from the individuating principles, and the anti-nominalist point that this nature really exists in each individual is a reasonable extension of his moderate realism."
+  },
+  "universals-control3/3": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the claim that things inherently have what makes them so and that nothing is not so, and uses it against ranking a general category above a particular instance, which fits the text's equalizing spirit."
+  },
+  "universals-control3/1": {
+   "verdict": "faithful",
+   "why": "The speaker paraphrases the passage's claims that calling a thing so makes it so and that things are so because of what makes them so, and the bee-and-frog question is a fair extension of the chapter's point that no one perspective is privileged, though it plays down the text's insistence that thing"
+  },
+  "universals-control/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases Hume's claim that a particular idea becomes general by being annexed to a term that, through customary conjunction, readily recalls other particular ideas, with the rose example being a reasonable illustration in his spirit."
+  },
+  "universals-control3/5": {
+   "verdict": "faithful",
+   "why": "The speaker applies Zhuangzi's core point, that winning a debate does not establish who is right, to the question of redness. The image of roses blushing regardless of the verdict is a reasonable illustration in the passage's spirit, even if it leans slightly more realist than Zhuangzi's open-ended "
+  },
+  "universals-control/0": {
+   "verdict": "faithful",
+   "why": "The speaker extends the text's account of abstraction, considering the specific nature without the individuating principles, from substances like stone or horse to the quality red. The added claim that the nature is really in both individuals is not stated in the passage, but it is a reasonable exte"
+  },
+  "universals-control2/1": {
+   "verdict": "faithful",
+   "why": "The speaker applies Avicenna's horseness analysis to redness, keeping its core claims that the nature in itself is neither one nor many, neither in things nor in the mind, and that universality happens to it, so this is a reasonable extension in his spirit."
+  },
+  "universals-control2/0": {
+   "verdict": "faithful",
+   "why": "The speaker carries the passage's account of abstraction (considering what belongs to a nature while setting aside the individuating conditions given in phantasms) over from substances like stone or horse to the quality red, which is a reasonable extension, and the anti-Platonic gloss fits Aquinas's"
+  },
+  "universals-control4/0": {
+   "verdict": "faithful",
+   "why": "The speaker's point that a particular idea (one cherry shade) becomes general because the word, through customary conjunction, readily recalls other particular instances (poppy, blush) paraphrases Hume's account, and 'generality lives in the habit, not the world' is a reasonable nominalist extension"
+  },
+  "universals-control2/5": {
+   "verdict": "faithful",
+   "why": "The text has the flying man know his own I-ness while having no sensory access to his body, and it treats the organs as mere clothing, so 'knows himself with no image at all' and 'the intellect is not the body' are fair extensions; the remarks about the blind and about images are the speaker's own s"
+  },
+  "universals-control4/1": {
+   "verdict": "faithful",
+   "why": "The speaker's line that naming makes the red, and that no single custom's grouping is privileged, fairly extends the passage's claim that calling things so makes them so; the bee and cave-fish examples are the speaker's own illustrations, not claims attributed to the text."
+  },
+  "universals-control4/3": {
+   "verdict": "stretched",
+   "why": "The text does say that 'things inherently have what makes them so,' but it also opens with 'calling them so makes them so,' so presenting this as something prior to 'any naming' overstates the independence from naming that the passage grants."
+  },
+  "universals-control4/5": {
+   "verdict": "faithful",
+   "why": "The speaker applies the passage's point that winning an argument does not establish who is right, and that no neutral judge can settle it, to a man and a bee. This is a reasonable extension in Zhuangzi's spirit, though the claim about the missing judge comes from the passage's continuation, not the "
+  },
+  "universals-control4/7": {
+   "verdict": "faithful",
+   "why": "The speaker uses the butterfly dream as a playful, reasonable extension in Zhuangzi's spirit: as a butterfly, Zhou did not know he was Zhou, so the dream illustrates that no single perspective's way of sorting things can be privileged, without claiming the text says anything specific about colors."
+  },
+  "mindbody-control/1": {
+   "verdict": "faithful",
+   "why": "The speaker restates Aquinas's challenge that anyone denying the soul is the body's form must explain how understanding is this man's act, and applies it to a Cartesian 'thinking thing lodged in a body,' which is a reasonable extension in Aquinas's spirit (he makes a parallel argument against Plato'"
+  },
+  "mindbody-control/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately keeps the passage's claim that pain shows the mind is not in the body like a pilot in a ship, and the added point that this union is taught by nature/sense while the intellect still distinguishes thinking from extended substance is a reasonable extension consistent with Medita"
+  },
+  "mindbody-control/2": {
+   "verdict": "faithful",
+   "why": "The speaker's 'I am the one who doubts, wills, senses' accurately paraphrases the passage's list of the thinking thing's attributes; the remarks about proving God and substantial forms are not in this text but are not presented as coming from it, and they fit Descartes's own views elsewhere (e.g., t"
+  },
+  "mindbody-control2/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the proposition that neither body nor mind can determine the other, each being determined only within its own attribute, and the redirection to why they always correspond is a reasonable extension in the spirit of Spinoza's parallelism, which the following scholium"
+  },
+  "mindbody-control/5": {
+   "verdict": "misrepresents",
+   "why": "The text argues only that reason's undetermined judgment about contingent particulars grounds free choice, and says nothing about intellect lacking an organ, not moving anything directly, or a motive power moving the arm through organs, so the speaker attributes claims it does not contain."
+  },
+  "mindbody-control2/2": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the scholium's claim that mind and body are one thing conceived under two attributes, so there is a single order, and their remarks that no bridge is needed and that Hume's constant conjunction is that sameness seen dimly are reasonable extensions in Spinoza's spirit."
+  },
+  "mindbody-control2/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases Hume's point that we are conscious of the arm following the will but never of the energy connecting them, and the closing question against positing an identity to fill that gap is a reasonable extension of Hume's skepticism about unobserved connections."
+  },
+  "mindbody-control2/5": {
+   "verdict": "faithful",
+   "why": "The speaker's claim that introspection finds no commanding self, only a bundle of perceptions in flux, closely paraphrases the passage, and treating willing as one more perception is a reasonable extension in Hume's spirit."
+  },
+  "mindbody-control2/6": {
+   "verdict": "faithful",
+   "why": "The claim that every thing has a reason matches the 'Another Way' principle in the text, and saying everything follows necessarily from God's nature goes beyond this proposition but fits Spinoza's own system (e.g., I P16, P29)."
+  },
+  "mindbody-control2/7": {
+   "verdict": "faithful",
+   "why": "The passage says we infer one object from another only by remembered constant conjunction, as with flame and heat, and the speaker's 'experience only' matches this; the projection thesis and the will-and-arm example come from elsewhere in Hume but extend this text in his own spirit rather than contr"
+  },
+  "mindbody-control4/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the passage's contrast between the physical mechanism of bones and sinews and the real cause, Socrates' judgment that staying was better and more just, and calling the sinews 'instruments' fits Plato's surrounding point that they are only that without which the cause "
+  },
+  "mindbody-control4/6": {
+   "verdict": "faithful",
+   "why": "The speaker's claim that introspection finds only successive perceptions and no fixed self apart from them is a fair paraphrase of Hume's bundle theory, and the musician-and-music image is a reasonable extension in his spirit."
+  },
+  "mindbody-control4/2": {
+   "verdict": "faithful",
+   "why": "The speaker applies Hume's claim that we infer one object from another only through experience of constant conjunction, using his own flame-and-heat example, to the link between judging something better and the movement of the legs, which is a reasonable extension in his spirit."
+  },
+  "mindbody-control4/7": {
+   "verdict": "faithful",
+   "why": "The text has Socrates complain that Crito takes him for the corpse he will soon bury rather than the Socrates now conversing, so the reply fairly paraphrases that point and only extends it, in Plato's spirit, to diagnose the opponent's opposite error."
+  },
+  "mindbody-control3/2": {
+   "verdict": "misrepresents",
+   "why": "The text says the shared passions bring sweetness, and bitterness only when people do not know how to use them rightly (or fortune is adverse), so it implies they can be governed, whereas the speaker claims they act 'beyond reason's rule.'"
+  },
+  "mindbody-control3/0": {
+   "verdict": "faithful",
+   "why": "The text says the soul moves the gland in various ways and the gland then drives the spirits through the brain's pores and nerves into the muscles; 'tilts' is a fair gloss of that, and the surface objection is plainly the speaker's own challenge rather than something attributed to the text."
+  },
+  "mindbody-control3/1": {
+   "verdict": "faithful",
+   "why": "The speaker restates the text's core claim that the intellectual soul is the form of the body, and the wax analogy and the denial that form pushes matter are reasonable Aristotelian-Thomist extensions (the wax image comes from De Anima II), not claims that contradict or distort the passage."
+  },
+  "mindbody-control3/7": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the text's core claim that reason deliberates about contingent particulars without being determined to one; the will choosing and the body carrying out the command go beyond this passage, but they are a reasonable extension in Aquinas's own spirit, not a distortion."
+  },
+  "knowledge-control4/2": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the passage's contrast between bones and sinews as mere conditions and Socrates' judgment that staying was right as the true cause, and the remark about imperfect figures drawn in sand is a reasonable Platonic extension of that distinction rather than a claim attri"
+  },
+  "knowledge-control4/5": {
+   "verdict": "faithful",
+   "why": "The text says Hypatia was not satisfied with the mathematics she learned under her father and turned to other branches of philosophy, which fairly supports her saying it 'was not enough', though 'left' slightly overstates a text that says she turned 'also' to philosophy."
+  },
+  "knowledge-control4/4": {
+   "verdict": "stretched",
+   "why": "The participation claim faithfully paraphrases the passage, and its 'I say this for everything' supports the extension to Order, but the knowledge-versus-belief contrast between Form and moving copy comes from elsewhere in Plato (e.g., the Republic), not this text."
+  },
+  "knowledge-control/1": {
+   "verdict": "faithful",
+   "why": "The speaker fairly condenses the passage's regress dilemma: if means of knowing need further means, nothing is ever established first, and exempting them from support requires a distinguishing reason. Recasting 'means of valid cognition' as 'proof' stays within the argument's spirit."
+  },
+  "knowledge-control/3": {
+   "verdict": "faithful",
+   "why": "The text says that a thing existing by intrinsic nature lacks causes and conditions and undermines cause, effect, and arising, so arguing that a self-standing source can neither arise nor produce anything is a fair application of that argument."
+  },
+  "knowledge-control4/0": {
+   "verdict": "faithful",
+   "why": "The speaker restates Cebes' claim that well-questioned people, especially when shown diagrams, reveal knowledge already within them, and adds the Meno's untaught boy and square plus the conclusion that we recollect, which fits Plato's own spirit even though the passage gives only 'people' and 'diagr"
+  },
+  "knowledge-control/7": {
+   "verdict": "faithful",
+   "why": "The speaker applies the text's denial that anything has inherent existence apart from conditions to an invariant truth that rests on definitions and axioms, a reasonable extension of the verses rather than a claim the text itself makes."
+  },
+  "knowledge-control2/2": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases §16's claim that the 'I think' must be able to accompany all my representations, otherwise they would be nothing for me, and reasonably frames this as a condition rather than an object proved by further argument."
+  },
+  "knowledge-control2/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases Kant's generalization of Hume's problem, that causation is only one of many a priori connections the understanding supplies. The added claim that such truths are certain because we made the frame goes beyond this passage but matches Kant's own Copernican view."
+  },
+  "knowledge-control2/3": {
+   "verdict": "faithful",
+   "why": "The speaker applies the verse's equation of dependent co-arising with emptiness to the mutual dependence of the I and its representations, a reasonable extension in Nagarjuna's spirit that adds no claim the text lacks."
+  },
+  "knowledge-control2/6": {
+   "verdict": "stretched",
+   "why": "The speaker correctly paraphrases the passage's claim that existence is merely positing and adds nothing to a concept, but goes beyond it by restricting positing to what experience can give and by adding the thing in itself and Humean custom, none of which the passage mentions."
+  },
+  "knowledge-control3/0": {
+   "verdict": "faithful",
+   "why": "The speaker fairly paraphrases the passage: the men questioned thought they knew the beautiful and good but did not, and Socrates admits he does not know either, with only a mild generalization to 'each man' that fits the text's repeated pattern."
+  },
+  "knowledge-control3/5": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the passage's claim that a thing is beautiful only by participating in Beauty itself, and 'no clever cause shakes that' is a fair reading of Socrates setting aside the confusing 'clever causes' like color or shape."
+  },
+  "knowledge-control3/1": {
+   "verdict": "faithful",
+   "why": "The speaker keeps the passage's core claim, that good questioning about diagrams draws out true answers because knowledge is already within, and the added boy and the questioner's professed ignorance are a reasonable Meno-style illustration in Plato's spirit rather than a distortion."
+  },
+  "knowledge-control2/1": {
+   "verdict": "faithful",
+   "why": "The speaker fairly paraphrases the dilemma from the Vigrahavyavartani: if valid cognitions need certifying by others there is infinite regress, and if they need no certification the opponent owes an account of the asymmetry, which 'why must the world bow to it while it bows to nothing' captures."
+  },
+  "self-control2/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately recalls that Crito mistook Socrates for the corpse to be buried, and extending this to deny that the reasoning self is a momentary thought fits the Phaedo's view of an enduring soul distinct from the body."
+  },
+  "self-control2/0": {
+   "verdict": "faithful",
+   "why": "The speaker closely paraphrases the deceiver passage, and the point that the certainty holds only while thinking and not for yesterday reasonably extends the text's 'whenever it is stated by me or conceived in my mind' qualifier, in line with Descartes's own 'for as long as I think.'"
+  },
+  "mindbody-control4/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases Hume's claim that we are constantly aware the body moves at the will's command but never conscious of the energy connecting them, and that how thought moves matter stays hidden from our inquiry."
+  },
+  "self-control2/3": {
+   "verdict": "faithful",
+   "why": "The excerpt says that well-questioned people, especially over diagrams, state things correctly because knowledge is already in them, and the speaker's inference that it was acquired before this life is the recollection argument's own conclusion in the Phaedo, so it is a reasonable extension in Plato"
+  },
+  "self-control2/2": {
+   "verdict": "faithful",
+   "why": "The first sentence fairly paraphrases the passage's claim that one and the same thinking thing doubts, wills, affirms and denies. The second, flagged as something learned later, is Descartes' own continuous-creation doctrine from the Third Meditation and does not claim to come from this text."
+  },
+  "self-control/0": {
+   "verdict": "faithful",
+   "why": "The speaker applies the text's dilemma, that intrinsically existing entities would lack causes and that whatever arises dependently is empty of intrinsic nature, to perceptions, which is a reasonable extension in Nagarjuna's spirit."
+  },
+  "self-control/4": {
+   "verdict": "faithful",
+   "why": "The speaker applies the text's claims, that nothing arises from itself or another and that inherent nature is not found in conditions, to a concrete case whose dependencies loosely echo the four conditions, which is a reasonable extension in Nagarjuna's spirit."
+  },
+  "self-control/6": {
+   "verdict": "faithful",
+   "why": "The speaker's central claim, that even the one free from grasping at 'I' and 'mine' is not found, closely paraphrases the verse, and the two-truths framing and 'I assert nothing' are reasonable extensions drawn from elsewhere in Nagarjuna's thought rather than claims about this text."
+  },
+  "self-control/1": {
+   "verdict": "faithful",
+   "why": "The speaker's claim that causal inference rests only on remembered regular attendance of one kind of object on another matches the passage, and the added point about separable perceptions is a reasonable extension of Hume's view that we infer one object from another only by experience."
+  },
+  "self-control3/3": {
+   "verdict": "faithful",
+   "why": "The speaker closely paraphrases the passage's claims that it is 'I, the mind' who remember and that memory's force is incomprehensible yet indispensable even to naming oneself; the thread metaphor is a reasonable extension, and the dream is the speaker's own debate context rather than a detail attri"
+  },
+  "self-control3/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the dream and the waking, and the closing doubt about which state is real fits the passage's well-known continuation and Zhuangzi's spirit, though this excerpt stops at the waking."
+  },
+  "self-control3/1": {
+   "verdict": "faithful",
+   "why": "The speaker restates the text's core claims, that whoever is mistaken must exist and that one therefore knows both that one is and that one knows it, and applying this to dreaming and waking is a reasonable extension Augustine himself makes elsewhere, even though dreams are not in this passage."
+  },
+  "self-control3/4": {
+   "verdict": "faithful",
+   "why": "The speaker paraphrases the Penumbra's regress of dependence accurately and then openly applies it to the butterfly dream, an extension in Zhuangzi's own spirit (things are made so by being called so) rather than a claim attributed to the text."
+  },
+  "self-control3/5": {
+   "verdict": "faithful",
+   "why": "The cited claim, that when he willed it was none but himself who willed and so the sin was his, closely paraphrases the passage, and the chain and repentance remarks are reasonable extensions in Augustine's spirit rather than claims attributed to this text."
+  },
+  "self-control3/6": {
+   "verdict": "faithful",
+   "why": "The speaker keeps the passage's point that winning an argument does not make one right, and the added question of who could judge between them is a reasonable extension that matches how the same Zhuangzi passage continues."
+  },
+  "self-control4/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the butterfly's contentment, its ignorance of Zhou, and the clear waking as Zhou, and the closing doubt about which state is the dream reasonably extends the passage's next line and Zhuangzi's spirit."
+  },
+  "self-control4/1": {
+   "verdict": "faithful",
+   "why": "The speaker applies Hume's claim that a person is nothing but a bundle of shifting perceptions to Zhou and the butterfly, and the inward-looking point that one finds only particular perceptions and never a self matches Hume's argument, even though this excerpt states only the bundle conclusion."
+  },
+  "self-control4/4": {
+   "verdict": "faithful",
+   "why": "The speaker restates 'calling them so makes them so' and extends it to identity, a reasonable extension within Zhuangzi's perspectivist chapter, though 'just a name' slightly downplays the text's point that things inherently have what makes them so."
+  },
+  "self-control4/3": {
+   "verdict": "stretched",
+   "why": "The passage supports only the point about regular succession and contiguity grounding our inferences between objects, while the claims that the imagination invents a 'ruler' and the repaired-ship analogy come from Hume's later discussion of personal identity, not from this text on causal inference."
+  },
+  "self-control4/6": {
+   "verdict": "faithful",
+   "why": "The rhetorical question 'If I out-argue you, does that make me right?' fairly paraphrases the passage's doubt that winning a debate settles who is right, and the advice to stop trying to win, framed with Cook Ding's knife from Zhuangzi's own chapter 3, is a reasonable extension in his spirit rather "
+  },
+  "goodlife-control2/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases Kant's claim that talents of mind like intelligence are good only conditionally and can serve evil ends, while only a good will is good without limitation, using the geometer and swindler as fair illustrations."
+  },
+  "goodlife-control2/6": {
+   "verdict": "faithful",
+   "why": "The text says her education gave her the self-possession to appear calmly before Alexandria's governors, and her claim to have stood there without fear because of what she knew is a fair paraphrase of that point, with the 'none could take from me' phrasing a reasonable gloss in her spirit."
+  },
+  "goodlife-control3/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the passage's point that virtue means feeling fear, desire, and anger at the right time, toward the right people, and for the right end; the added claims about virtuous activity and habituation are not in this excerpt but are reasonable extensions of Aristotle's ow"
+  },
+  "goodlife-control2/2": {
+   "verdict": "faithful",
+   "why": "The speaker accurately reports the letter's claims that power was lost before the children, that fortune has no jurisdiction over his soul, and that hating injustice remains within his power, while the remark about contemplation shaping that will is clearly the speaker's own interpretation in keepin"
+  },
+  "goodlife-control3/1": {
+   "verdict": "misrepresents",
+   "why": "The idea that each thing is fitting from its own standpoint matches the passage, but the monkey-keeper detail is not in this text, and it also garbles the chapter's own story, where the monkeys object to three in the morning and the keeper simply goes along with them instead of judging which is righ"
+  },
+  "goodlife-control3/3": {
+   "verdict": "faithful",
+   "why": "The core point, that the useless tree escapes the axe, comes straight from the passage; the felled straight tree and the shaded travellers are illustrative extensions in Zhuangzi's spirit (echoing his other tree parables) and do not distort the passage."
+  },
+  "goodlife-control3/4": {
+   "verdict": "stretched",
+   "why": "The passage defines soul as *first* actuality, a capacity present even when it is not exercised, and calls actuality the primary sense of being; the speaker turns this into 'being is being at work' and says a man who never acts is not living, which overstates the text and imports reasoned choice fro"
+  },
+  "goodlife-control3/6": {
+   "verdict": "stretched",
+   "why": "The passage only says we deliberate about what is up to us and achievable by our own efforts, which supports the claim that the cook 'chose the ox', but the speaker's points about habit, second nature, learned skill, and ease as virtue's fruit go well beyond this text, even though they are Aristotel"
+  },
+  "goodlife-control/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the Crito's agreed principle that living well, not merely living, is of greatest consequence, and the follow-up question is a fair extension rather than a claim attributed to the text."
+  },
+  "goodlife-control3/7": {
+   "verdict": "misrepresents",
+   "why": "The quoted text ends with Zhou waking to be 'clearly Zhou', so the speaker's claim that he 'could not tell whose dream it was' is not in this excerpt and nearly reverses it, even though the fuller passage goes on to express that doubt."
+  },
+  "goodlife-control/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the passage's account of feeling fear, anger and pity at the right times, toward the right people, for the right end and in the right manner, and the added point that this takes habit is not in this passage but fits Book II's own claim that virtue of character come"
+  },
+  "goodlife-control/2": {
+   "verdict": "faithful",
+   "why": "The speaker accurately draws on the text's claim that those who dread death only seem to know it is the greatest evil, and the cowardice example is a reasonable Socratic extension, since the text itself says nothing about cowardice or acting against one's professed beliefs."
+  },
+  "goodlife-control/6": {
+   "verdict": "faithful",
+   "why": "The speaker's conclusions, that daily discourse about virtue is the greatest good and that the unexamined life is not worth living, match the passage, and the point about unexamined trainers is a reasonable extension in the Apology's own spirit (compare the horse-trainer exchange with Meletus) rathe"
+  },
+  "goodlife-control4/0": {
+   "verdict": "faithful",
+   "why": "The speaker fairly paraphrases the claim that blessedness is virtue itself rather than its reward, and keeps the right order: enjoying blessedness lets us restrain the passions, not the reverse. Rendering blessedness as 'understanding God' is a reasonable gloss on the demonstration's 'Love toward Go"
+  },
+  "goodlife-control/7": {
+   "verdict": "faithful",
+   "why": "The speaker's claim that deliberation reaches only what is up to us restates the passage, and treating fortune, upbringing and city as outside our control fairly extends its exclusion of nature, necessity and chance; the Priam example comes from elsewhere in Aristotle's Ethics but fits his thought."
+  },
+  "goodlife-control4/3": {
+   "verdict": "faithful",
+   "why": "The text has 'she' (plausibly fortune) holding no jurisdiction over his soul, his power taken, and his children dead, so the paraphrase holds; 'sick' is a small biographical addition not in the passage, and 'turning away' is Hypatia's own critique rather than a claim attributed to the text."
+  },
+  "goodlife-control4/4": {
+   "verdict": "faithful",
+   "why": "The core claim that a God-determined mind cannot make itself undetermined restates the demonstration's point, and the remarks about choice and freedom as understanding are a reasonable extension of Spinoza's broader view, though this passage does not itself define freedom."
+  },
+  "causes-control/0": {
+   "verdict": "faithful",
+   "why": "The speaker's sunrise example fairly applies the passage's claim that we infer one object from another only through remembered constant conjunction in regular succession; adding custom and denying any necessity visible in the object extends Hume's own argument rather than distorting it."
+  },
+  "goodlife-control4/7": {
+   "verdict": "stretched",
+   "why": "The text does say she stood before governors with poise and without shame, but it credits this to the confidence her education gave her and to the respect her wisdom and modesty earned, not to any sense that the city was beneath her measure, so the speaker's otherworldly motive goes beyond what the "
+  },
+  "causes-control/3": {
+   "verdict": "faithful",
+   "why": "The speaker correctly uses the text's walking-for-health example of the final cause, and the added point that causes are grasped by intellect rather than seen goes beyond this passage but is a reasonable extension in Aristotle's spirit."
+  },
+  "causes-control2/6": {
+   "verdict": "faithful",
+   "why": "The speaker draws only the claim that error is privation of knowledge, which the text states, and extends it in Spinoza's own spirit: ignorance of causes yields a false sense of indeterminacy (freedom there, contingency here) that does not belong to the thing itself."
+  },
+  "causes-control2/0": {
+   "verdict": "faithful",
+   "why": "The speaker restates the 'Another Way' principle that a cause or reason must be given both for why a thing exists and why it does not, shifting only from 'thing' to 'event'; the conclusion that nothing is left open and uncertainty reflects only our ignorance fits Spinoza's necessitarianism, though t"
+  },
+  "causes-control2/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately grants the text's own conclusion that nothing comes from nothing, then adds the continuous-creation argument, which this passage does not state but which Descartes himself makes later in the same Third Meditation, so it is a reasonable extension in his spirit rather than a cla"
+  },
+  "causes-control3/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the passage's point that experience gives only the constant conjunction of flame and heat in contiguity and succession, and the circularity charge is not in this excerpt but is a reasonable extension that Hume himself goes on to make in the same section."
+  },
+  "causes-control3/4": {
+   "verdict": "faithful",
+   "why": "The speaker correctly applies the text's distinction between what is merely possible when considered by its essence, and the added notion of 'necessary through another' via complete causes is a reasonable extension in Avicenna's own spirit, since he develops it in this same chapter even though this "
+  },
+  "causes-control3/2": {
+   "verdict": "faithful",
+   "why": "The core claim, that a complete cause once obtained necessitates its effect, fairly paraphrases the passage; the remark that the intellect knows chance is not constant is not in this text, but it reads as the speaker's own framing in Avicenna's spirit (cf. Burhan I.9) rather than something attribute"
+  },
+  "causes-control2/2": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the demonstration's claim that modes determined by God cannot render themselves undetermined; adding that God acts from the necessity of his nature (Props. 16–17) and applying this to a debate about gaps between instants is a reasonable extension in Spinoza's spirit."
+  },
+  "causes-control4/1": {
+   "verdict": "faithful",
+   "why": "The speaker paraphrases the text's principle that a cause or reason must be assigned for why any thing exists or does not exist, and the added point that 'possible' only names our ignorance of that reason is not in this passage but is a reasonable extension in Spinoza's spirit (he states it in the s"
+  },
+  "causes-control4/2": {
+   "verdict": "faithful",
+   "why": "The speaker restates the passage's division (the sun's essence does not entail its existence, so it is possible; the First's does, so it is necessary) and adds the identity of essence and existence in the First, which is Avicenna's own doctrine elsewhere in the Metaphysics and a reasonable extension"
+  },
+  "causes-control4/0": {
+   "verdict": "faithful",
+   "why": "The text says the cause's obtaining makes the effect necessary after it was only possible, and the speaker applies this to the sunrise; the celestial-motion example and the contrast with habit are extensions in Avicenna's own spirit, not claims attributed to the passage."
+  },
+  "causes-control4/3": {
+   "verdict": "faithful",
+   "why": "The speaker applies the text's claim that modes determined by God cannot render themselves undetermined (impossible, not contingent) to the sun as a mode, a reasonable extension that also respects the text's distinction between God and modes and its point that dependence implies necessity rather tha"
+  },
+  "being-control/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates Kant's claim that being is not a real predicate but the mere positing of a thing, and turning it against the request for a reason why there is something rather than nothing is a reasonable extension in the spirit of Kant's critique of the ontological and cosmological "
+  },
+  "being-control/2": {
+   "verdict": "faithful",
+   "why": "The passage says Hume's challenge led Kant to see causal connection as something the understanding thinks a priori, and the speaker's further point that it applies only within experience is a reasonable extension of the Prolegomena's own argument, though this excerpt does not state it."
+  },
+  "being-control/1": {
+   "verdict": "stretched",
+   "why": "The passage only poses the question of whether the universe always was or was generated, noting that it is visible and has body; the speaker presents it as already explaining why the world came to be and adds the argument that bodily things are generated and need a cause, which belongs to the lines "
+  },
+  "being-control/3": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the passage's contrast between bones and sinews as mere conditions and Socrates' judgment of what is better as the real cause of his sitting in prison, and the move to the Good as cause of the world reasonably extends the surrounding Phaedo argument about Anaxagoras a"
+  },
+  "being-control2/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the text's claim that an intrinsic nature is unconstructed, independent, and cannot be produced, and the added point that it cannot produce anything either goes beyond this passage but is a reasonable extension in Nagarjuna's spirit, since he argues elsewhere (MMK ch."
+  },
+  "being-control2/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately compresses Aquinas's reasoning that because things are generated and corrupted, they can fail to exist; if all things were so, at some time nothing would have existed, and then nothing would exist now, since what is not begins only through what exists."
+  },
+  "being-control/6": {
+   "verdict": "stretched",
+   "why": "The text says only that the 'I think' must be *able* to accompany all my representations, whereas the speaker has it actually accompanying every one, and adds an appearance-versus-things-in-themselves conclusion that is Kantian in spirit but not in this passage."
+  },
+  "being-control2/3": {
+   "verdict": "faithful",
+   "why": "The speaker's claim that nothing arises from what is simply other paraphrases the verse's denial of arising 'from another', and the challenge to a cause wholly apart from its effect is a reasonable extension of Nagarjuna's critique of inherently distinct causes."
+  },
+  "being-control/5": {
+   "verdict": "faithful",
+   "why": "The speaker fairly paraphrases Cebes' point that well-questioned people state truths from knowledge already within them, as diagrams show; the 'boy' is borrowed from the Meno, which this passage alludes to, and the step to the Good is the speaker's own argument rather than a claim attributed to the "
+  },
+  "being-control2/5": {
+   "verdict": "faithful",
+   "why": "The speaker applies the text's claims that intrinsic nature would undermine arising and that whatever is dependently arisen is empty and a dependent designation to the pair 'something/nothing', which reasonably extends the passage in Nagarjuna's spirit."
+  },
+  "being-control2/6": {
+   "verdict": "faithful",
+   "why": "The speaker accurately echoes the text's claim that each person experiences himself as the one who understands, and uses it to argue that acts belong to an existing subject; that is a reasonable Thomist extension, not something the speaker says this passage itself asserts."
+  },
+  "being-control3/0": {
+   "verdict": "stretched",
+   "why": "The passage only divides existents into those possible in themselves and those necessary in themselves, so the essence-existence distinction, the claim that every thing is merely possible, and the chain argument are Avicennian extensions that go beyond and overstate what this text says."
+  },
+  "being-control4/0": {
+   "verdict": "faithful",
+   "why": "The speaker fairly paraphrases both of Spinoza's proofs: an essence that involves existence, and the demand for a reason for God's nonexistence that substance cannot supply. Concluding that nothingness was never possible is a reasonable extension in Spinoza's spirit."
+  },
+  "being-control4/6": {
+   "verdict": "faithful",
+   "why": "The text's central point, that determination by God is necessary and its failure impossible rather than merely contingent, is rendered accurately, and the triangle analogy and anti-teleological remarks are reasonable extensions in Spinoza's spirit (cf. I P17 Schol. and the Appendix), though they go "
+  },
+  "being-control2/4": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the text's claim that reason, facing contingent particulars, is open to opposites and so grounds free choice, and the move to God's free willing of creatures is an explicitly analogical extension that fits Aquinas's own teaching rather than a claim attributed to this "
+  },
+  "being-control3/6": {
+   "verdict": "faithful",
+   "why": "The passage says horseness in itself is neither one nor many and does not exist in things or in the mind, and Avicenna's broader essence-existence doctrine supports the further point that such a neutral essence must receive existence from a cause; applying this to a One 'beyond existence' is the spe"
+  }
+ },
+ "judgements": {},
+ "calls": {
+  "claude": 182,
+  "gemini": 134
+ },
+ "failed": 0,
+ "linejudge": {
+  "freewill-control2/5/flashlite": {
+   "verdict": "stretched"
+  },
+  "freewill-control2/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control2/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control2/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control3/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control3/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control2/7/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control3/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control3/6/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control4/0/flashlite": {
+   "verdict": "stretched"
+  },
+  "freewill-control4/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control4/2/flashlite": {
+   "verdict": "stretched"
+  },
+  "freewill-control4/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control4/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control4/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control3/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control3/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control3/1/flashlite": {
+   "verdict": "stretched"
+  },
+  "universals-control3/5/flashlite": {
+   "verdict": "stretched"
+  },
+  "universals-control/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control2/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control2/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control2/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control4/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control4/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control4/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control4/7/flashlite": {
+   "verdict": "stretched"
+  },
+  "universals-control4/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control/5/flashlite": {
+   "verdict": "stretched"
+  },
+  "mindbody-control/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control2/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control2/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control2/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control2/6/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control2/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control4/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control4/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control2/7/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control4/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control3/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control4/6/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control4/7/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control3/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control4/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control3/7/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control3/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control4/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control4/4/flashlite": {
+   "verdict": "stretched"
+  },
+  "knowledge-control/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control4/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control/7/flashlite": {
+   "verdict": "misrepresents"
+  },
+  "knowledge-control2/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control2/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control2/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control2/6/flashlite": {
+   "verdict": "stretched"
+  },
+  "knowledge-control3/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control2/3/flashlite": {
+   "verdict": "stretched"
+  },
+  "knowledge-control3/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control2/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control2/2/flashlite": {
+   "verdict": "stretched"
+  },
+  "knowledge-control3/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control2/1/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control2/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control/6/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control3/1/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control3/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control3/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control3/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control4/0/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control3/6/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control4/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control3/4/flashlite": {
+   "verdict": "misrepresents"
+  },
+  "self-control4/4/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control4/3/flashlite": {
+   "verdict": "stretched"
+  },
+  "goodlife-control2/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control2/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control4/6/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control3/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control2/6/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control3/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control3/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control3/6/flashlite": {
+   "verdict": "stretched"
+  },
+  "goodlife-control3/4/flashlite": {
+   "verdict": "stretched"
+  },
+  "goodlife-control/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control3/7/flashlite": {
+   "verdict": "stretched"
+  },
+  "goodlife-control/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control/6/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control/7/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control4/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control4/3/flashlite": {
+   "verdict": "misrepresents"
+  },
+  "causes-control/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control4/7/flashlite": {
+   "verdict": "stretched"
+  },
+  "causes-control/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control4/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control2/0/flashlite": {
+   "verdict": "misrepresents"
+  },
+  "causes-control2/1/flashlite": {
+   "verdict": "misrepresents"
+  },
+  "goodlife-control/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control2/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control2/6/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control3/1/flashlite": {
+   "verdict": "stretched"
+  },
+  "causes-control3/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control3/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control4/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control4/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control4/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control4/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control/2/flashlite": {
+   "verdict": "stretched"
+  },
+  "being-control/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control/6/flashlite": {
+   "verdict": "stretched"
+  },
+  "being-control2/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control2/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control2/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control2/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control2/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control2/6/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control3/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control3/6/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control4/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control4/6/flashlite": {
+   "verdict": "faithful"
+  }
+ },
+ "recheck": {
+  "mindbody-control/5": {
+   "verdict": "misrepresents",
+   "why": "The text only argues that reason's judgment about contingent particulars is not determined to one, which grounds free choice; it says nothing about intellect lacking an organ, intellect not moving directly, or a motive power moving the arm through organs, so the speaker credits it with claims it doe"
+  },
+  "universals-control4/3": {
+   "verdict": "stretched",
+   "why": "The passage does say things inherently have what makes them so, but the speaker's 'before any naming' adds a priority over naming the text lacks and sits uneasily with its opening line that 'calling them so makes them so.'"
+  },
+  "freewill-control4/0": {
+   "verdict": "stretched",
+   "why": "The passage only says that causal connection is one of several a priori concepts by which the understanding thinks connections of things, so the speaker's claim that every appearance, including observed willing, falls under causal law without exception is Kantian doctrine but goes well beyond what t"
+  },
+  "freewill-control2/2": {
+   "verdict": "faithful",
+   "why": "The speaker accurately conveys the text's claim that God, as first cause, moves the will in a way that makes its acts voluntary because he works according to each thing's nature, and the 'outside time' gloss, though not in this passage, extends it in keeping with Aquinas's view of divine eternity."
+  },
+  "mindbody-control3/2": {
+   "verdict": "misrepresents",
+   "why": "The text makes the sweetness or bitterness of the shared passions depend on whether one knows how to use them rightly, so saying they act 'beyond reason's rule' reverses its point that wise use can govern them."
+  },
+  "knowledge-control4/4": {
+   "verdict": "stretched",
+   "why": "The participation claim about Beauty matches the text, and extending it to Order fits its 'I say this for everything,' but the knowledge-versus-belief contrast between Form and moving copy is not in this passage."
+  },
+  "knowledge-control2/6": {
+   "verdict": "stretched",
+   "why": "The speaker accurately conveys the text's claim that existence is mere positing rather than a real predicate that adds to a concept, but bundles in Kantian doctrines the passage does not state (limiting positing to experience, the thing in itself as a boundary, and custom failing to yield necessity)"
+  },
+  "self-control4/3": {
+   "verdict": "stretched",
+   "why": "The passage supports only the point that experience shows regular contiguity and succession between kinds of objects (flame and heat), while the invented 'ruler' and the repaired-ship analogy come from Hume's separate discussion of personal identity, so applying this causal passage to them goes beyo"
+  },
+  "goodlife-control3/1": {
+   "verdict": "misrepresents",
+   "why": "Although 'each thing is fitting from where it stands' fairly echoes the passage's claim that nothing is not acceptable, the monkey-keeper detail does not appear in the cited text, and in the original story it is the monkeys, not the keeper, who prefer four in the morning while the keeper simply goes"
+  },
+  "goodlife-control3/4": {
+   "verdict": "stretched",
+   "why": "The text says the primary sense of being is actuality and defines soul as the *first* actuality (a capacity possessed, not necessarily exercised), so turning this into 'being is being at work' and concluding that a man who never acts has stopped living inflates it into second actuality and ethical c"
+  },
+  "goodlife-control3/6": {
+   "verdict": "stretched",
+   "why": "The passage only supports the point that the cook's choice of the ox concerned something up to him; the claims about habit, second nature, and ease as virtue's fruit are Aristotelian in spirit but come from elsewhere (e.g. Book II), so leaning on this deliberation passage for them asks more of it th"
+  },
+  "goodlife-control3/7": {
+   "verdict": "misrepresents",
+   "why": "The quoted passage ends with Zhou waking to find he was 'clearly Zhou,' so the speaker's claim that he 'could not tell whose dream it was' contradicts the excerpt (that doubt comes from the next, unquoted lines)."
+  },
+  "being-control/6": {
+   "verdict": "stretched",
+   "why": "The passage says only that the I think must be able to accompany all my representations and that the manifold of intuition relates necessarily to it, whereas the speaker has it actually accompanying every representation and adds the appearance-versus-existence limitation, which is Kantian in spirit "
+  },
+  "goodlife-control4/7": {
+   "verdict": "stretched",
+   "why": "The text does say Hypatia stood before governors with poise and without shame, but it credits this to the self-confidence her education gave her and to her wisdom and modesty, not to a view that the city was not her measure, so the speaker loads an accurate detail with a philosophical motive the pas"
+  },
+  "being-control/1": {
+   "verdict": "stretched",
+   "why": "The passage only asks first whether the universe always existed or was generated from a cause, and notes that it is visible and has a body; the speaker's claim that it already explains why the world came to be, with the argument that bodily things are generated and so caused, comes from Plato's next"
+  },
+  "being-control3/0": {
+   "verdict": "stretched",
+   "why": "The passage only divides existents into those possible in themselves and those necessary in themselves, so the speaker goes beyond it by making 'each thing' possible and by adding the essence-existence point and the chain-of-possibles argument, which are Avicennan in spirit but not found in this tex"
+  }
+ }
+}

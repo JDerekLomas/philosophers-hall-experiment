@@ -1,0 +1,36 @@
+22:27:20 write: 32 debates, writer=opus
+22:27:32 freewill-control2 aquinas v kant: 8 lines, 5 cited, 0 bent
+22:27:39 freewill-control3 spinoza v hume: 8 lines, 4 cited, 0 bent
+22:27:41 freewill-control augustine v spinoza: 8 lines, 5 cited, 0 bent
+22:27:41 freewill-control4 kant v augustine: 8 lines, 6 cited, 0 bent
+22:27:50 universals-control3 aquinas v zhuangzi: 7 lines, 4 cited, 0 bent
+22:27:54 universals-control aquinas v hume: 8 lines, 2 cited, 0 bent
+22:27:56 universals-control2 aquinas v ibnsina: 8 lines, 3 cited, 0 bent
+22:28:04 universals-control4 hume v zhuangzi: 8 lines, 5 cited, 0 bent
+22:28:12 mindbody-control descartes v aquinas: 8 lines, 4 cited, 0 bent
+22:28:12 mindbody-control2 spinoza v hume: 8 lines, 6 cited, 0 bent
+22:28:15 mindbody-control4 hume v plato: 8 lines, 5 cited, 0 bent
+22:28:16 mindbody-control3 elisabeth v aquinas: 8 lines, 4 cited, 0 bent
+22:28:29 knowledge-control4 plato v hypatia: 8 lines, 4 cited, 0 bent
+22:28:29 knowledge-control hypatia v nagarjuna: 8 lines, 3 cited, 0 bent
+22:28:35 knowledge-control2 kant v nagarjuna: 7 lines, 5 cited, 0 bent
+22:28:40 knowledge-control3 socrates v plato: 8 lines, 3 cited, 0 bent
+22:28:46 self-control2 descartes v plato: 7 lines, 4 cited, 0 bent
+22:28:47 self-control nagarjuna v hume: 8 lines, 4 cited, 0 bent
+22:28:57 self-control3 zhuangzi v augustine: 8 lines, 6 cited, 0 bent
+22:29:00 self-control4 zhuangzi v hume: 8 lines, 5 cited, 0 bent
+22:29:04 goodlife-control2 hypatia v kant: 8 lines, 3 cited, 0 bent
+22:29:07 goodlife-control3 aristotle v zhuangzi: 8 lines, 6 cited, 0 bent
+22:29:08 goodlife-control socrates v aristotle: 8 lines, 5 cited, 0 bent
+22:29:20 goodlife-control4 spinoza v hypatia: 8 lines, 4 cited, 0 bent
+22:29:20 causes-control hume v aristotle: 8 lines, 2 cited, 0 bent
+22:29:26 causes-control2 spinoza v descartes: 8 lines, 4 cited, 0 bent
+22:29:27 causes-control3 ibnsina v hume: 8 lines, 3 cited, 0 bent
+22:29:38 causes-control4 ibnsina v spinoza: 8 lines, 4 cited, 0 bent
+22:29:43 being-control kant v plato: 8 lines, 6 cited, 0 bent
+22:29:45 being-control2 aquinas v nagarjuna: 8 lines, 6 cited, 0 bent
+22:29:46 being-control3 ibnsina v hypatia: 7 lines, 2 cited, 0 bent
+22:29:57 being-control4 spinoza v hypatia: 8 lines, 2 cited, 0 bent
+22:29:57 check: 134 cited lines, checker=opus
+22:34:25 linejudge: 134 line judgements
+22:34:49 recheck: 16 flagged lines, checker=opus

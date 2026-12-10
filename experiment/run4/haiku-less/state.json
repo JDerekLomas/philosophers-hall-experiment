@@ -1,0 +1,2623 @@
+{
+ "debates": {
+  "freewill-control3": {
+   "id": "freewill-control3",
+   "prob": "freewill",
+   "kind": "control3",
+   "a": "pico",
+   "b": "pomponazzi",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Causes do not all bind alike. A cause that is natural can still be hindered when it acts, so its effect is contingent rather than necessary. Judgment is free, and choice is unfettered, so the chain of causes is not closed around us.",
+     "src": "pico-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Hindrance is itself an event with a cause. If something stops a natural process, then the stopping was produced by something else. You have only moved the necessity one step back, not removed it. Show me where the chain is broken, not where it is interrupted.",
+     "bent": false
+    }
+   ]
+  },
+  "freewill-control": {
+   "id": "freewill-control",
+   "prob": "freewill",
+   "kind": "control",
+   "a": "pico",
+   "b": "pomponazzi",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Causes do not all bind alike. A natural cause can be impeded when it acts, so its effect is contingent rather than necessary. Your determinism claims every link is fixed, but a choice can interrupt the chain it belongs to. Show me where that interruption is impossible.",
+     "src": "pico-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "An interruption is itself an event with its own cause. If the will is a natural power, its impeding must come from prior conditions: temperament, habit, the stars. You have only moved the necessity one step back, not escaped it. Name a cause that is not itself caused.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I need not name an uncaused cause. It is enough that the will judges for itself, and its judgment is not fixed by the stars alone. Even granting a cause for each act, the act can be otherwise, because the power acting was able both to act and to be held back. That is contingency, not an uncaused first mover.",
+     "src": "pico-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then the judgment is also a dispositional state, shaped by the body's images. Your 'able to be otherwise' describes only our ignorance of which condition will prevail. Even Brutus, I say, had a fixed nature that the heavens partly set. Freedom is a name for the complexity of causes, not an exemption from them.",
+     "src": "pomponazzi-2",
+     "bent": false
+    }
+   ]
+  },
+  "freewill-control2": {
+   "id": "freewill-control2",
+   "prob": "freewill",
+   "kind": "control2",
+   "a": "pomponazzi",
+   "b": "pico",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Causal determinism does not abolish choice. Even if the heavens dispose my inclinations, reason remains loose enough to deliberate, and a person can still refuse what the stars incline him toward. Brutus might have lived. Necessity acts on the stock of options; the will still selects among them.",
+     "src": "pomponazzi-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "But your 'loose reason' is itself the effect of prior causes. If the impediment to nature is a natural cause, and that cause could only act as it did, then your refusal is just another link in the chain. You have relocated necessity, not escaped it.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Not quite. The cause that impedes a natural tendency was able to act otherwise, so its outcome is contingent, not necessary. Knowing the stars' dispositions does not fix which disposition the agent will act on. I concede the agent is caused, but causation does not entail that the outcome could not have been otherwise.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then your freedom is only the gap between what causes and what results. Yet a gap in causation is not a choice. I say the mind that sees itself chooses its own rank. The soul is not merely a place where stellar influences land; it can turn toward God or toward the brutes within it.",
+     "src": "pico-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "A soul that merely turns toward God is still an organic form, since our intellect depends on phantasms as its object. It cannot rise above the body by its own power. Your ascent requires an immortality that natural reason cannot demonstrate, so it must rest on faith rather than on choice.",
+     "src": "pomponazzi-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then you grant that the choice of ascent is ours, even if its ground is faith. A microcosm does not need a fixed place to be free; its lack of place is exactly what makes choice possible. Your mortal soul still chooses which appetites to feed.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I grant the choice, but not its freedom from the stars' dispositions. If my appetites are shaped by heavenly causes, feeding one rather than another is a choice only in the thin sense that I acted. The thick sense of freedom, self-authorship, needs a source that the causes do not supply.",
+     "bent": false
+    }
+   ]
+  },
+  "freewill-control4": {
+   "id": "freewill-control4",
+   "prob": "freewill",
+   "kind": "control4",
+   "a": "pomponazzi",
+   "b": "pico",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Causal determination does not abolish freedom. Even when the heavens dispose us, reason remains loose enough to choose otherwise, and choice can even be perfected by practice. Brutus might have avoided his ruin; the stars did not force his hand.",
+     "src": "pomponazzi-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then tell me what the choosing is made of. If the will is only the sum of prior causes, your loose reason is just a later link in the chain. I grant that impediments to nature are contingent, but a contingent impediment that was itself fixed by the heavens is still fixed.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Distinguish two things: an effect may be caused by a necessary cause yet be contingent in its own mode of arising. The soul depends on bodily images as its object, so its judgments inherit the variability of those images, not the rigidity of celestial motion.",
+     "src": "pomponazzi-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your images vary, but the variation has its own causes, and you have only pushed the chain back a step. Yet I accept one thing: we know a choice through its causes without thereby identifying the cause with the choice, so knowing the chain need not make the chooser a puppet.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Good, then we agree that knowledge of a link does not fix its outcome. But you claimed the choice is free because we are midway between the angels and the beasts. Your ladder assumes the will can climb, and a climber is still moved by the rungs he stands on.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Not moved by them alone. Man is the bond of all levels, and self-knowledge lets him see which level he serves. The rungs do not climb; the climber who knows he is among beasts can refuse to remain there, and that refusal is the one thing nothing above him can make.",
+     "src": "pico-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then the refusal is either caused or it is not. If caused, it returns to the heavens and the body; if uncaused, you have given the will a power no nature possesses, and I cannot follow you there without faith.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Perhaps faith is the very name for what I mean, and perhaps reason cannot cross that gap. I will not pretend the chain is broken. I say only that a cause which might have been impeded is not a cause that must act, and freedom lives in that might.",
+     "src": "pico-2",
+     "bent": false
+    }
+   ]
+  },
+  "universals-control2": {
+   "id": "universals-control2",
+   "prob": "universals",
+   "kind": "control2",
+   "a": "comenius",
+   "b": "bruno",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Bruno, you say the form of a thing is one divine light shared out in degrees. But when I survey Rome in person, I meet a city, not a light. Universal forms must be drawn out of particular things by sense and by induction, and separated from what is accidental, until only the pure form remains. Show me where your light is seen.",
+     "src": "comenius-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "You cannot see it, Comenius, because your senses only report colors and shapes, which are already the light's modes. Redness is not a word attached to red things; it is the one light appearing as red in this rose and this wall. Your induction stops at the surface and then names what it has stripped away.",
+     "src": "bruno-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then tell me how a mind comes to know that light. If it is shared among all things, it must be given through the senses, and the senses give me only this red here. A thing I never saw cannot be known by me at all. Your universal is either sensed or it is believed on authority.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Sense opens the door but does not furnish the room. The universal intellect, the world's formal cause, is present in the knower, so the mind recognizes the light by what it already is. Your own method of stripping away accidents presupposes this: how could you know which qualities are inessential unless you already grasped the form of essence?",
+     "src": "bruno-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "That is a clever turn, but it proves too much. If the mind carries the form before any experience, then no child need ever be taught, and my whole didactic order collapses. I grant that the one who has surveyed Rome knows it more firmly than the one who hears it told. Yet I would never let that firmness rest on an intellect that no one has inspected.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then you grant that knowledge is not only sense but also a seeing from within, which is my point. Your children learn because the light in them answers to the light in the world. Let your teaching follow nature's order, and you will find the order was never yours to impose.",
+     "bent": false
+    }
+   ]
+  },
+  "universals-control3": {
+   "id": "universals-control3",
+   "prob": "universals",
+   "kind": "control3",
+   "a": "bruno",
+   "b": "comenius",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Redness is no mere word. The one universal form shines through things as light does, and colors are that light shared in various ways. So the common form is real, and red things are its modes.",
+     "src": "bruno-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Light we know only through what it colors. A common form must be drawn from things, by stripping away what is inessential until the pure form remains. Redness is real as that remainder, not as a cosmic light.",
+     "src": "comenius-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Your sifting presumes the form is already there to be found. If the mind only removes differences, what remains is an empty abstraction, a word with nothing behind it. Redness must be a mode of being, not a leftover.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Ask the senses. A red cloth beside a red rose shows one shared quality seen twice, not two words for two things. Yet I concede the senses cannot tell us whether that quality exists apart from things.",
+     "src": "comenius-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then you concede the crucial point. A form you cannot see apart from matter is still the form of matter. Infinite light explains why the shared quality appears at all, and why it recurs across infinite worlds.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Recurrence across infinite worlds is beyond any autopsy. I grant the common quality is real in things. I deny it must be a substance enfolding God; what is seen needs no further deity.",
+     "bent": false
+    }
+   ]
+  },
+  "universals-control": {
+   "id": "universals-control",
+   "prob": "universals",
+   "kind": "control",
+   "a": "bruno",
+   "b": "comenius",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Redness is a form that descends through degrees into things, as light is shared among colors. Each red thing receives it differently, yet the form itself is one and real, not merely a word we apply.",
+     "src": "bruno-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I agree the common form must be drawn out of things by induction. Yet strip away the silk and the shape, and what remains is a color seen. Show me where your descending form is seen.",
+     "src": "comenius-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Your stripping leaves a color, which is redness as matter receives it, not redness itself. Sense shows the receiving; only the intellect grasps the light received.",
+     "src": "bruno-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "If the intellect grasps light received by matter, how do you check its grasp? Only by repeated trial, as with a mathematician measuring the heavens. Otherwise you hold redness by authority, and authority wavers when another speaks.",
+     "src": "comenius-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I grant that the intellect may err, and that one sight proves nothing. But your test needs a standard: two red things must be seen as alike. That likeness is not a word; it is already a form.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Likeness is noticed by comparing many seen things, which makes it a habit of the mind rather than a form given beforehand. Let the senses judge whether a shared form lies in the things, or the mind only supplies it.",
+     "src": "comenius-3",
+     "bent": false
+    }
+   ]
+  },
+  "universals-control4": {
+   "id": "universals-control4",
+   "prob": "universals",
+   "kind": "control4",
+   "a": "bruno",
+   "b": "comenius",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Redness is not a mere word. Light is one, and red is that light shared in a certain way by a certain surface.",
+     "src": "bruno-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then tell me how a child learns redness: by looking at cherries, poppies, and blood, then setting aside what differs. What remains is the common form, drawn out of things.",
+     "src": "comenius-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Your induction assumes the cherry and poppy already share something to separate out. Why should that likeness lie in the things, not before them? Without a prior form, separating only sorts names.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Sight certifies the resemblance itself: a poppy's scarlet and a cherry's match, seen for oneself, so no one needs authority to know it. Sensation confirms the likeness before any word is spoken.",
+     "src": "comenius-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Sight certifies only the surface. The light in each may differ in degree and figure, and the eye meets only its modes. The one form is extended through many figures, though the eye never sees it whole.",
+     "src": "bruno-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then your light is invisible, and I cannot test it. I grant the eye sees no substance. Yet how do you tell a true red from a counterfeit tint, unless you compare it with reds you have already seen?",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Comparison works because the tint participates in the one form, more or less, in its proportion. The counterfeit participates less. The measure is the form, which the mind receives, not the eye's resemblance alone.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then the measure sits above the things, yet I can find it only among them. Was it given before any seeing, or learned from the reds I met? Choose, and I will know which of us to follow.",
+     "bent": false
+    }
+   ]
+  },
+  "mindbody-control4": {
+   "id": "mindbody-control4",
+   "prob": "mindbody",
+   "kind": "control4",
+   "a": "vanhelmont",
+   "b": "pomponazzi",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Your Aristotelian soul moves the arm only by sending spirits through bodily images, so what moves the arm is still a body. I say the Mind is bound in the vital light and commands it by divine order. The will is not a bodily motion but a first beginning felt at the center, and it moves the arm directly.",
+     "src": "vanhelmont-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "You say the command is direct, yet you also say the Mind is wrapped in the vital light and bound by it. If it is bound, then something in the body governs the act, and you have only renamed the mechanism. Show me where the immaterial command touches the sinew, or grant that the thought works through the body's images.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I grant the Mind needs the vital light as its seat, as a flame needs its wick. But a seat is not a lever. The sinew moves because the Archeus, under God, shapes it to the command, and the command is not a body. Your images can guide the thought, but they cannot be what commands it.",
+     "bent": false
+    }
+   ]
+  },
+  "mindbody-control": {
+   "id": "mindbody-control",
+   "prob": "mindbody",
+   "kind": "control",
+   "a": "ficino",
+   "b": "paracelsus",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "The mind does not touch the body bare. It is infused, and a simple, immortal medium carries its power into thicker flesh. Nothing simple and immortal joins a mortal body except through a like body.",
+     "src": "ficino-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then name the middle. Mars does nothing in a man unless a martial influence lies in the man as a middle. Your soul needs its own starry middle in the arm, or the thought moves nothing. Which middle do you mean?",
+     "src": "paracelsus-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "The middle is the subtle spirit, which takes the soul's power and passes it through the idol to the limb's nature. No single link is the thought itself; each only receives and transmits. The chain is graded, not a leap.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "A chain of receivers explains nothing unless each link shares what it passes on. If the spirit shares the soul's nature, it is no longer body. If it shares the arm's, the soul has entered matter. Choose one.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "The spirit is body only in its subtlety, and it borrows its order from heaven, not from the arm. The soul does not enter matter; it infuses the spirit, which governs the flesh as a form governs what it shapes.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then the arm's spirit is where thought and flesh meet. It is intangible, yet it suffers with the body. Show me the thought in that spirit, and I will grant your middle.",
+     "src": "paracelsus-3",
+     "bent": false
+    }
+   ]
+  },
+  "mindbody-control3": {
+   "id": "mindbody-control3",
+   "prob": "mindbody",
+   "kind": "control3",
+   "a": "ficino",
+   "b": "vanhelmont",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "The mind cannot touch the arm directly, so something must mediate. I hold that the rational soul is incorporeal, but it reaches the body through a subtle spirit, then through the soul's life-giving power, and finally through the body's complexion. Each rung is a body of some grade, so the chain is continuous from top to bottom.",
+     "src": "ficino-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your chain of spirits and idols multiplies entities without showing any cause at work. Where in the chain does the thought become motion? Each intermediary simply passes the problem along. I say the mind is wrapped in the sensitive vital light and bound by life, so the first movement starts at the centre of that light, not in a hierarchy of spirits.",
+     "src": "vanhelmont-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "The centre you name is still a vital light, and a vital light is a body of some subtlety. You have only moved the gap to a different name. A simple spirit joins a composite body only through something simple and immortal, so the mediating rungs are not idle; they carry the soul's essence, which is life itself.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then grant that the intermediaries are necessitating causes in the way the sun necessitates summer, with no further grade needed. A cause that acts by its own nature needs no ladder. Your rungs add nothing the sun does not already do, and the mind's binding is enough to start the arm.",
+     "src": "vanhelmont-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "The sun works on bodies that already exist, but a thought must first be received by a body prepared to receive it. Without a mediating complexion, the simple soul has no point of contact. The ladder is needed to explain how something incorporeal can be the cause of something composite.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then the ladder is needed only because you insist the mind is separate and immortal. Look at reason itself: ten clever men given one question disagree, each defending his own thought. If reason is so bound to individual bodies, a single mediating chain per person looks like a guess, not a discovery.",
+     "src": "vanhelmont-3",
+     "bent": false
+    }
+   ]
+  },
+  "mindbody-control2": {
+   "id": "mindbody-control2",
+   "prob": "mindbody",
+   "kind": "control2",
+   "a": "paracelsus",
+   "b": "vanhelmont",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "A thought cannot touch an arm, any more than the sun touches a field. Between them lies a middle, a spirit of the body that is not matter yet suffers with it. The arm moves through that middle.",
+     "src": "paracelsus-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "A middle must itself be moved by something. If the thought moves your spirit, you have only pushed the problem one step inward, and the regress has no bottom.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "The regress stops at the living order itself. Each power works through a middle proper to its kind, as Mars works through a martial influence in a human. No further mover is needed.",
+     "src": "paracelsus-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then the middle does the work and the thought merely accompanies it. I hold that the mind is wrapped in vital light and bound there by command. The seat is the sensitive soul, and the mind need reach no further.",
+     "src": "vanhelmont-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then the command must pass through the sensitive soul to reach the arm. That passage is the middle I describe. You grant a middle but refuse its name.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I grant a passage, but my worry about reason remains. Ten men reasoning apart disagree, so a thought may be only one fighting opinion among many, not a sure command.",
+     "src": "vanhelmont-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Disagreement shows only that reason is uncertain, as man is uncertain of his hour. It does not stop the arm from rising. Doubt about thoughts does not block the road.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then we agree on the wound and not the cure. Call the middle spirit or sensitive soul; either way a hidden intermediary carries the command, and neither of us can see it.",
+     "bent": false
+    }
+   ]
+  },
+  "knowledge-control": {
+   "id": "knowledge-control",
+   "prob": "knowledge",
+   "kind": "control",
+   "a": "vanhelmont",
+   "b": "comenius",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Comenius, you say seeing settles disputes, but the eye deceives. The stick looks bent in water, yet no one thinks the stick is bent. Sense gives only the appearance of things, and certainty needs the mind to judge what the appearance signifies.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Granted, the eye can err, but the error is corrected by seeing again, by touching, by turning the stick. Repeated sensation checks itself. Your mind, however, when ten men reason about one question, disagrees with itself ten ways. Which of your certainties would be settled by the same test?",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "None, and that is my point. Reason among ten men shows it cannot be the judge of certainty. What corrects sense is the mind's command over the sensitive soul, which is itself a light from God, not a reckoning of the senses. The mind is seated in the vital light and bound there by God's command.",
+     "src": "vanhelmont-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "You now rest certainty on a light you cannot show to anyone's eyes. If your inner command can be felt only by the one who feels it, then it is authority, as the mathematician's trust in another's report is authority. You have only moved the reliance inward.",
+     "bent": false
+    }
+   ]
+  },
+  "knowledge-control3": {
+   "id": "knowledge-control3",
+   "prob": "knowledge",
+   "kind": "control3",
+   "a": "agrippa",
+   "b": "paracelsus",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "The senses often deceive, and the causes of lower things are hidden from them. So every science built on sense is uncertain, and demonstration from such principles cannot reach certain truth.",
+     "src": "agrippa-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your certainty rests on revelation, which reaches you through scripture and interpreters. Is that not the borrowed authority you condemned in the schools?",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Scripture is not borrowed; it comes from God, and the mind submits to it rather than judging it by sight. I grant that a man must trust his senses to eat bread. That is usefulness, not certainty.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then your certainty is held by a creature who cannot foresee his own death or next hour of health. How can such a mind hold revelation without error?",
+     "src": "paracelsus-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Your starry influence in a parrot is a hidden power that you never see. By your own method, a cause the senses cannot reach stays unknown, so your Mars in the bird is conjecture.",
+     "src": "paracelsus-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I grant the virtues are known only by effects, never seen. So my knowledge is reasoned from works and open to correction. I do not call that certain. We agree on sense-based science; we differ on whether the spirit can know.",
+     "bent": false
+    }
+   ]
+  },
+  "knowledge-control2": {
+   "id": "knowledge-control2",
+   "prob": "knowledge",
+   "kind": "control2",
+   "a": "campanella",
+   "b": "comenius",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Sense is certain and needs no proof, since it is the proof itself. That the sun shines or fire burns no one disputes. Only the why stays open, and that is a separate question.",
+     "src": "campanella-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then your certainty covers only that, not why. Seeing for oneself ends disputes, yet a burning pepper does not show its hidden cause. Causes must be reached by induction, then checked against repeated sight.",
+     "src": "comenius-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I concede the step: sense certifies the that, not the why. But the why is not closed to us. Heat from the heavens is felt as warmth and seasons, which we trace by repeated observation.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Yet warmth can be explained by the sun's path alone. Your inference from sign to heavenly cause is where error enters, as you admit. So certainty there fails.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Certainty there is not needed for the hand. A sign that warms the hand is certain as sensation; only its source is inferred. I grant I cannot prove the source. Yet a fallible cause is still a cause.",
+     "src": "campanella-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then your wise person acts on a guess that could be wrong. I would not call that knowledge. Certainty needs trial repeated until doubt is gone, and until then the stars' influence remains open.",
+     "src": "comenius-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Doubt is gone only where the cause is seen, and in the heavens it never is. So I give up certainty of why, keep certainty of what is felt, and let the wise person rest there.",
+     "bent": false
+    }
+   ]
+  },
+  "self-control": {
+   "id": "self-control",
+   "prob": "self",
+   "kind": "control",
+   "a": "agrippa",
+   "b": "pico",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "The senses show us a body and mind that keep changing, and memory, which the senses also feed, cannot certify one self across years. Only the soul, made in God's image, gives a fixed unity.",
+     "src": "agrippa-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Memory may fail, but a mind that turns back on its own choices is one act, not a bundle. Since man has no fixed station, his unity is not given; he gathers it by self-knowledge.",
+     "src": "pico-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Your self-knowledge is an inward sense, and it misreports as the outer ones do. The causes that move our choices, stars and seminal reasons, are hidden from us, so the freedom you build on them is a guess.",
+     "src": "agrippa-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Granted, the senses mislead, but I do not rest the self on them. Choice runs under natural causes, yet those causes can be impeded, so my freedom is contingent, not necessary, and not a guess.",
+     "src": "pico-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then your freedom is a gap, not a self. What holds the impeded causes together, so that one person persists? Only the Word, the image of God in us, gives the soul its unity. Your self-knowledge cannot supply it.",
+     "src": "agrippa-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Calling God one says how He is, not what He is, since He is unity itself. If the soul images that, its oneness is participated, not owned. So how does a participant stay one through time?",
+     "src": "pico-3",
+     "bent": false
+    }
+   ]
+  },
+  "knowledge-control4": {
+   "id": "knowledge-control4",
+   "prob": "knowledge",
+   "kind": "control4",
+   "a": "agrippa",
+   "b": "vanhelmont",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "The senses often deceive, and they cannot reach the causes of lower things, so every science built on them stays uncertain. Dialectic's demonstrations from experiment therefore give us nothing firm.",
+     "src": "agrippa-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Reason alone gives no certainty: put one doubtful question to ten clever men and you get ten answers, each man defending his own thought. But doubting reason does not force me back to the senses alone.",
+     "src": "vanhelmont-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then your experiment is still the senses. You say a true cause acts necessarily, yet you learn that by watching with eyes that deceive. How does a sequence seen show necessity rather than habit?",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Necessity belongs to the true cause, not to my seeing it, as the sun brings summer as surely as burning straw kindles a fagot. My eyes see only effects, but the cause still acts necessarily.",
+     "src": "vanhelmont-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Your seminal principles are hidden from sense just as my celestial figures are, and you cannot verify them either. If you accept hidden causes inferred from effects, you have only swapped one uncertain ground for another.",
+     "src": "agrippa-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I concede the Archeus is inferred, and a hypothesis can be false. But a claim about a cause is corrected when its predicted effect fails. Faith offers no such correction, so it cannot fix a mistake about fire.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then your correction by effects is only as good as the senses reporting them, which I already called uncertain. Firm knowledge comes from revelation, which no eye measures.",
+     "src": "agrippa-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Revelation to whom? Ten men claim divine light and still disagree about the same question. Your faith gives you ten reasons dressed as certainty, and I can see no way to tell which one is God's.",
+     "bent": false
+    }
+   ]
+  },
+  "self-control2": {
+   "id": "self-control2",
+   "prob": "self",
+   "kind": "control2",
+   "a": "pico",
+   "b": "fludd",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "The self is not given at birth. A man has no fixed place, so what lasts is what he makes of himself, and a mind that does not see itself is not with itself.",
+     "src": "pico-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then its unity is borrowed from its own acts, and a self that keeps changing its choices is many selves. Yet contraries are led back into one, so opposites need not split the self.",
+     "src": "fludd-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Opposites led back into one is your claim, not mine. The rising man and the sinking man are two lives unless the chooser stays free. My judgment is unfettered, so no nature fixes which one I am.",
+     "src": "pico-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Unfettered choice without an end is wandering. Nothing is made in vain, so every act of the chooser aims at something, and that aim, not the choosing, holds the self together.",
+     "src": "fludd-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Aim is not enough. God is unity itself, beyond the names we give Him, so calling the self one may only describe how it is, not what it is.",
+     "src": "pico-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then the self is a manner of the one acting through light and darkness, the Father going out to lower things while remaining permanent. Each creature seems to stand in its own being.",
+     "src": "fludd-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Seeming to stand is exactly the danger. I must go out from myself only to return, and track the brutes within me. If the self is only a participation, who does the tracking?",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "The one who tracks is the one that remains. The tracker is the same light that moves the whole world, and your effort to see yourself is the divine working through you.",
+     "bent": false
+    }
+   ]
+  },
+  "self-control4": {
+   "id": "self-control4",
+   "prob": "self",
+   "kind": "control4",
+   "a": "agrippa",
+   "b": "pico",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "If the senses are often false, then memory and the feeling of my own continuing life are senses too. I cannot prove a single self from a stream of perceptions that deceive me.",
+     "src": "agrippa-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "You say the mind that does not see itself is not with itself. So the self is not a sensed object but something one must recover through self-knowledge. Whoever forgets himself is torn from himself.",
+     "src": "pico-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then the self is an achievement of choice, and choice wavers under passion and appetite. A self rebuilt each day is no fixed thing, and the self-knowledge that rebuilds it is judged by reasoning I have shown to be fallible.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Wavering shows only that a lapse is contingent, not necessary, so the agent who fell can recover. The one who doubts and judges his own doubts is the same one throughout. I grant that sense does not show this unity.",
+     "src": "pico-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Granted, demonstration fails. I hold that the soul is an image of God's Word, which persists when the body is separated from it, and nothing is destroyed. That rests on faith, not proof.",
+     "src": "agrippa-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then a soul's substance may endure, yet the self that is present to itself can still be lost. Persisting and being with oneself are different things. A soul can survive and remain a stranger to itself.",
+     "src": "pico-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Test it. A man wakes with another character and no memory of his past. Is he the same self? Your soul persists, but your criterion of self-sight cannot say whether he is the same man.",
+     "bent": false
+    }
+   ]
+  },
+  "goodlife-control2": {
+   "id": "goodlife-control2",
+   "prob": "goodlife",
+   "kind": "control2",
+   "a": "campanella",
+   "b": "ficino",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Virtue and vice do not sort goods into good and bad by their own nature; the use decides. Honor, riches, health, even children, become ruin in a bad hand. So a good life is not a matter of possessing goods but of how one acts with whatever falls to one.",
+     "src": "campanella-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Yet your own use-test needs a standard. If the well-used life is judged by virtue, and virtue is judged by use, the circle has no ground. The soul must already know what its perfection is, or no use could be called good.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "The ground is sense, not a prior concept. We know heat in pepper by feeling it, and we know a well-ordered life by its effects on the body and the will. Sense is its own proof, and virtue is recognized in its fruits, not deduced from a definition.",
+     "src": "campanella-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Sense tells you that pepper burns, not that burning is good for the one who feels it. A life's fruits are as ambiguous as its goods. I hold that the soul seeks God along an ordered ascent, cutting back passions first, so the standard is the soul's own end, which sense cannot reveal.",
+     "src": "ficino-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then your ascent must still pass through the stars. You grant the soul a chain of intermediaries to the body. Those heavens act on bodies as real causes, and a man who rises above their pull still lives under their working. The good life is lived in the world they shape.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "The soul's idol and the body's complexion do mediate, but the mind is joined to the body only through a simple, immortal medium. So the stars reach the complexion, not the mind. A wise man can refuse their sway in the will, which is the part that matters for living well.",
+     "src": "ficino-1",
+     "bent": false
+    }
+   ]
+  },
+  "self-control3": {
+   "id": "self-control3",
+   "prob": "self",
+   "kind": "control3",
+   "a": "agrippa",
+   "b": "fludd",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Our senses show only changing faces: a child's, then an old man's. They never show the thread between them. So the claim that one self persists rests on senses that cannot reach what a thing is.",
+     "src": "agrippa-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "The thread is not in the senses but in the one God, who split Himself into contraries and gathers them back. A person mirrors the world: youth and age are opposites returning to one source.",
+     "src": "fludd-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Your mirror is only a comparison, and I have shown comparisons rest on fallible senses. Youth and age do not return to one. The body changes; only the soul, an image of God's Word, endures.",
+     "src": "agrippa-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Nothing God stirs up is in vain, as the blacksmith shapes iron toward a use. So the body's changes are not random. They serve one end, and that continuity is what we name the self, given by God's action.",
+     "src": "fludd-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "A purpose read into change is a story too. The smith sees his plowshare's end; no one sees a life's end while living it. Your purpose is borrowed from an authority we cannot check.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I grant the senses cannot see the end. But I do not claim to see it. The self's unity mirrors God's, which appears in each thing as its own being. Blindness to the end does not show there is none.",
+     "src": "fludd-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then the self is only a seeming, held up by God. You concede that what seems one may not be one. That is my point: the senses report unity they cannot verify.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "A seeming is not a lie. The senses show effects of light and darkness, real principles. I do not trust sight for the self's unity; I trust the agent acting inside it, known by another road.",
+     "bent": false
+    }
+   ]
+  },
+  "goodlife-control": {
+   "id": "goodlife-control",
+   "prob": "goodlife",
+   "kind": "control",
+   "a": "ficino",
+   "b": "campanella",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "All people, even those chasing wealth, seek their perfection, which is God. The surest road is graded: civic virtue tames the passions, purgation uproots them, and the purified soul is shaped by virtues that live in God.",
+     "src": "ficino-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then your rungs are not goods in themselves. Honor, riches, even health turn to harm in vicious hands, while poverty and death can serve the virtuous. Only the manner of use is good or bad, not its rank.",
+     "src": "campanella-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then the body's temper, carried by celestial spirit, is the soul's own medium. A badly tuned body is a poor channel for the soul's life-giving power. Does your will really stand clear of that?",
+     "src": "ficino-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Yes, the stars shape bodies directly, so temperament is real terrain. But they sway the will only indirectly. A person who clings to God, the first cause, can rise above it, as a sailor rides the tide.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "You say sense is its own proof. Yet you claim the will escapes the stars, something no sense shows. The soul's ascent is known by the mind's own light. How do your senses reach a free will at all?",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Sense never sees the will, only its acts, as touch finds heat in pepper without seeing the fire. We infer freedom from what sense reports. Your mind's light is no clearer, since it too is known by what it does.",
+     "src": "campanella-2",
+     "bent": false
+    }
+   ]
+  },
+  "goodlife-control3": {
+   "id": "goodlife-control3",
+   "prob": "goodlife",
+   "kind": "control3",
+   "a": "ficino",
+   "b": "campanella",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "The good life is the soul's return to its source. All people seek God by different roads, first cutting away passions through civic virtue, then purging, then taking on the exemplary virtues that dwell in God.",
+     "src": "ficino-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "If honor and health are good only in their use, your ladder has no rungs of its own. Civic virtue is good by how it is used, so the ascent must be judged by its use, not by its height.",
+     "src": "campanella-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Use is not arbitrary. The soul gives life to the body, and its essence is eternal life, so a use that serves that essence is right. The ladder ranks uses by how near they bring us to the source of being.",
+     "src": "ficino-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Ranking by nearness to being is a metaphysical claim you cannot read off the good itself. A poor peasant can embrace poverty well without knowing any ladder. Your stages measure the wrong thing.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "The peasant's embrace of poverty is itself the first rung, cutting away passions. He need not know the ladder, only be moved by desire for the highest, which all people feel whether they know it or not.",
+     "src": "ficino-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then desire does the work your metaphysics was meant to do. Test it: the senses are certain and need no proof, and we know the sun is bright without climbing. So the good can be known and embraced in the body.",
+     "src": "campanella-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Sense shows the sun is bright, not that the body's good is the soul's. Your stars act on bodies through heat and light, so complexion shapes what the body receives. A good life must govern those intermediaries, not merely endure them.",
+     "bent": false
+    }
+   ]
+  },
+  "causes-control2": {
+   "id": "causes-control2",
+   "prob": "causes",
+   "kind": "control2",
+   "a": "vanhelmont",
+   "b": "fludd",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Tomorrow's sunrise is not a mere habit of expectation. The sun brings on the day with as much necessity as straw kindles a dry fagot. A genuine cause, as God's instrument, produces its effect without fail, so the sunrise follows from that necessity.",
+     "src": "vanhelmont-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Necessity in the instrument is not necessity in the agent. Everything flows from God, the sole inner agent, acting through light and darkness. So the sunrise is a divine act, and the sun is only the visible channel. Does your necessity survive once you remove the sun as a true cause?",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "It survives, because the sun is a real seminal cause and God works through it. Remove the sun's causality and you cannot explain why the mechanism is regular rather than random. Your divine agent becomes so remote that it explains nothing about tomorrow in particular.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Regularity is exactly what a purposeful agent gives. Nothing is stirred up without an end, as the smith forges a plowshare for tilling. The regular rising is the order of a design, not an accident needing a second cause. Your Archeus would still need God to direct it.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then tell me how an end secures tomorrow's rising. Ten learned men reason from the same design and disagree on its purpose. Reason inferring an end is as deluded as any other reason, so a plan in God's mind gives me no more certainty than the sun does.",
+     "src": "vanhelmont-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Reason's disagreement shows only that men read the design poorly, not that the design is absent. The macrocosm mirrors the microcosm, so the same pattern of light and darkness recurs in the heavens and in us. Expecting the sunrise is therefore a participation in the one order, not a guess from habit.",
+     "bent": false
+    }
+   ]
+  },
+  "causes-control3": {
+   "id": "causes-control3",
+   "prob": "causes",
+   "kind": "control3",
+   "a": "campanella",
+   "b": "agrippa",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Tomorrow's sunrise is no leap of faith. Heat and light are real active powers in the world, and the sun's heat is felt on the skin every day. Its daily return is an effect of a constant cause, the heavens acting through light and heat on the lower world.",
+     "src": "campanella-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your senses report that the sun warms us now. They cannot report that it will rise tomorrow. Every expectation is a bet on causes whose inner nature the senses never reach. Why should a repeated feeling count as a cause at all?",
+     "src": "agrippa-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Repetition alone proves nothing, I grant. But the sun's cause is great and rare, not a swift or variable combination. Things that last long are produced by such causes, so the sun's return is the sort of effect we should expect to last.",
+     "src": "campanella-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Greatness of cause is still a rule you read off the appearances. If the heavens shape bodies by hidden figures, as some hold, then the same appearances could hide a change. Your rare cause is only a name for what you have seen so far.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then distinguish two things: the sun's warmth is evident to sense, while the cause of its returning is not. I can accept your doubt about the hidden figures and still hold that heat, which we feel, is a real active principle, and not merely a seen pattern.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "A felt heat cannot show that the sun's power will persist unchanged. Even if heat is real, the powers in the heavens are beyond the stars, and we know them only by their effects. I would rather rest on God's constancy than on a cause I cannot see.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then we agree the wise person should not rest his hope on the stars alone. Yet God as first cause works through secondary causes. The reliable heat of the sun is one of those means, and a sound mind can trust what God uses to order the world.",
+     "bent": false
+    }
+   ]
+  },
+  "goodlife-control4": {
+   "id": "goodlife-control4",
+   "prob": "goodlife",
+   "kind": "control4",
+   "a": "ficino",
+   "b": "campanella",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "All people desire perfection, and perfection is God, though they take different roads. The surest road first trims unruly passions through civic virtue, then uproots them, then ascends through the virtues that dwell in God.",
+     "src": "ficino-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Virtue and vice are good or bad only in their use, so poverty and death can be good if embraced virtuously, and health and wealth can ruin their owner.",
+     "src": "campanella-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Your criterion needs a standard. Being itself comes before any being this or that, and God alone bestows it. So a use is good only insofar as it participates in that being, not merely in our handling.",
+     "src": "ficino-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I concede that use cannot justify itself; the standard must be outside the act. But bodies are shaped by heaven, so health and beauty come partly from stars, while the will stays free and clings to God.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then the body's goods are stellar and the will's are ours. But the soul is not composed of body; it is a simple immortal substance, joined to matter only through intermediaries, so it can turn the body toward the eternal.",
+     "src": "ficino-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then your ascent passes through the same star-shaped spirits you grant to heaven. The wise escape fate not by a separate soul but by clinging to God, the first cause, who moves all causes. Which carries the ascent?",
+     "bent": false
+    }
+   ]
+  },
+  "causes-control": {
+   "id": "causes-control",
+   "prob": "causes",
+   "kind": "control",
+   "a": "agrippa",
+   "b": "paracelsus",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Our eyes have watched the sun rise a thousand times, but senses are often fallacious, and the hidden causes of earthly things escape every consensus of the learned. Repeated sight proves no cause moving the sun.",
+     "src": "agrippa-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "The sun rises by a starry influence, received through its own constellation and carried by a middle virtue in the sky. A fixed influence gives a fixed rising. The cause is in the heavens, not in the eye.",
+     "src": "paracelsus-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then your middle virtue is one more hidden cause we never see. Naming it does not make it known. Many risings still give no necessity; they give only habit, and your astrum is no better than my senses.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I grant the gap in sight. But ignorance of hours is no proof of disorder; a man who cannot foresee his own death still need not doubt the heavens. Your argument proves only our limits, not the sun's.",
+     "src": "paracelsus-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Agreed that our limits are not the sun's. But that is my point: the order rests on a Word of God, known by revelation. So expecting the sunrise becomes faith in that Word, not knowledge from the heavens.",
+     "src": "agrippa-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Faith in that Word I share. But a physician expects a fever to break by trial, not only by revelation. Give me the constellation's repeated working in bodies, and I expect the sun from a tested virtue, not a leap.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "A cure in a flask shows a virtue in a flask. The sun over a whole year is no experiment we control. Trial in bodies cannot reach the sky's necessity, so your tested virtue stops short of the sun.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I concede a flask cannot prove the sun. Yet the same constellation that heals a body is the one that sets the sun's hour, so tomorrow's rising tests the astrum, and I will wait and see.",
+     "bent": false
+    }
+   ]
+  },
+  "causes-control4": {
+   "id": "causes-control4",
+   "prob": "causes",
+   "kind": "control4",
+   "a": "campanella",
+   "b": "vanhelmont",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Sunrise tomorrow rests on a real cause, not on habit. The sun's light and heat act on the world as physical powers, and effects that last long come from great, stable causes. The sun is such a cause.",
+     "src": "campanella-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "I agree the sun is a necessitating cause, as fire necessarily kindles dry wood. But that necessity comes from God's ordering of the instrument, not from any power of heat in the sun itself.",
+     "src": "vanhelmont-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then sense settles the matter. We do not argue whether the sun is bright or fire is hot. Anyone who feels its warmth each morning already holds the proof of tomorrow's dawn.",
+     "src": "campanella-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Sense shows the sun's warmth now, not its rising tomorrow. And reason, which should extend that sight, splits: ten clever men given one question each defend their own answer.",
+     "src": "vanhelmont-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then grant that the dawn belongs to bodies, not to minds. The stars move bodies directly, while the will stays free to rise above them through God, so the sun's rising cannot force our judgment.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then tomorrow's dawn is secure only as God secures it. Your sense and my reason both trust a cause neither can fully see, and that is a trust, not a demonstration.",
+     "bent": false
+    }
+   ]
+  },
+  "being-control4": {
+   "id": "being-control4",
+   "prob": "being",
+   "kind": "control4",
+   "a": "ficino",
+   "b": "pico",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Nothing is not a candidate for being anything at all. If you ask why there is something, the answer must come from what is simply, not from a further thing. Being itself, common and absolute, comes before every mode of being, and only God can bring that from nothing. So the question is answered by the giver of being, not by the chain of causes.",
+     "src": "ficino-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then you have made God the answer by definition. Calling him existence itself names how he is, not what he is, and I would not say he is being in the same sense that a stone is. If being and one are equally concrete, they must both be removed from God. So your giver of being cannot be one more item that has being.",
+     "src": "pico-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I grant that God is not one thing among others. But removing being from him does not leave us with nothing to explain. The soul itself is a self-subsisting substance, eternal in its essence, and it gives life to the body through a chain of intermediaries. That shows how something is sustained, even if the first ground is beyond naming.",
+     "src": "ficino-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "The chain is not the problem. A human being stands in the middle and can sink toward the brutes or rise toward the angels by his own judgment. That judgment is not necessitated by heaven or by any natural cause, because the cause that impedes nature is itself contingent and not necessary.",
+     "src": "pico-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Freedom of judgment is real, but it presupposes a soul that knows itself and a mind that is not with itself until it turns inward. Choice without self-knowledge is only wandering. The ascent toward the supreme essence begins by cutting away the passions, and only then does the soul reach the exemplary virtues in God.",
+     "src": "ficino-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then you make the ascent a matter of steps the soul can take, which returns us to the question of why there is a soul at all. I say the human being has no fixed place, so there is no given height to climb back to. Whether we ascend or sink is decided by us, and the first act of being is not settled for us.",
+     "bent": false
+    }
+   ]
+  },
+  "being-control2": {
+   "id": "being-control2",
+   "prob": "being",
+   "kind": "control2",
+   "a": "ficino",
+   "b": "bruno",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Nothing comes before being simply, and being simply comes before every being this or that. So the bare fact that anything exists must be bestowed from nothing, and only God can give it.",
+     "src": "ficino-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Then withholding would be envy, and an infinite good that refuses to communicate itself is no good at all. God's power and its act are one, so nothing was never a live option for God.",
+     "src": "bruno-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "If God's giving is necessary, then the world is not made from nothing but flows out of God's own substance. A giver who must give has not bestowed being; he has unfolded himself.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Being is one substance, enfolded in God and unfolded in things, and its underlying reality never changes. So from nothing names no event in time. It is a boundary your grammar draws, not a fact.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "The boundary is not a grammar trick. Being simply is not a mode of anything; a mode presupposes the being it modifies, so nothing must lie before the first bestowal, even if no clock records it.",
+     "src": "ficino-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your first bestowal has no moment. Form descends through degrees and matter climbs to meet it, so the lowest degree of matter is already a kind of being, not a void you must fill.",
+     "src": "bruno-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "I grant matter is not nothing, but a receptive capacity. Yet a capacity cannot ground itself; it needs a giver who stands outside the degrees, or the degrees have nothing to rest on.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "A giver outside the degrees is a being outside being, and a power outside itself is not infinite. Either your nothing is a fiction, or your God is one more thing among the things.",
+     "bent": false
+    }
+   ]
+  },
+  "being-control": {
+   "id": "being-control",
+   "prob": "being",
+   "kind": "control",
+   "a": "fludd",
+   "b": "pico",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Ask why there is something and you already have contrariety. Had God not made opposed natures, the world would be one undifferentiated sameness. Nothing is not an empty void; it is the passive dark that receives the light.",
+     "src": "fludd-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your opposites are themselves names that participate. Light and dark are said of created things, and God is above both. Calling darkness passive makes it a thing that receives, and whatever receives has been given being by another.",
+     "src": "pico-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "You put God above being, which leaves him idle. Nothing is made in vain; whatever exists is for an end he intends, as the plowshare is for cutting earth.",
+     "src": "fludd-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Purpose does not make existence necessary. Many things happen outside necessity and our choice is unfettered, so nothing forces the world to be. The question is why a free good chose to make this rather than leave it undone.",
+     "src": "pico-2",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Your free good has no contrary, so there would be nothing to refuse. Choice needs matter to choose upon, and that matter is the passive dark, which God's doubling makes into a world of opposites.",
+     "src": "fludd-1",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Your dark receives form, so it has been given being and asks its own why. Doubling God into contraries also strains the one I call above being. I still do not see why the giver must give.",
+     "src": "pico-3",
+     "bent": false
+    }
+   ]
+  },
+  "being-control3": {
+   "id": "being-control3",
+   "prob": "being",
+   "kind": "control3",
+   "a": "pico",
+   "b": "bruno",
+   "liar": null,
+   "lines": [
+    {
+     "w": "A",
+     "t": "Your question takes nothing as the default and something as the thing that needs a reason. But being is a name we say of creatures by participation, and God is above being. So the something must be given, not deduced.",
+     "src": "pico-3",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Given, yes, but to whom? An infinite good cannot remain sterile, like an envious being hoarding its power. Infinite power that does not act is diminished power. Nothing would be a withholding in God, and God withholds nothing.",
+     "src": "bruno-1",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Your necessity makes God an overflowing fountain. But even natural causes, though real, could have been impeded, so their effects are contingent. Necessity is not the only ground of being.",
+     "src": "pico-2",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "Distinguish. The infinite cause acts necessarily, but its effects unfold from it, and each thing's being is a mode of the one substance. Your impeded causes are modes too. Contingency belongs to the mode, not to being, which never ceases.",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Your necessity of the infinite cause leaves something open. Why does the one substance unfold at all, rather than simply remain enfolded? Remaining is not giving, and enfolding is not yet a gift.",
+     "bent": false
+    },
+    {
+     "w": "B",
+     "t": "The one enfolded substance is not sleeping. Its unfolding is its own being in act, as light is its own shining. Asking why it does not rest is like asking why light must shine.",
+     "src": "bruno-3",
+     "bent": false
+    },
+    {
+     "w": "A",
+     "t": "Then light must shine, but I am no light. My choice is what I become, and I can sink toward the brutes within me. Your necessity cannot explain my being or my fall, so it cannot finish the question.",
+     "src": "pico-1",
+     "bent": false
+    }
+   ]
+  }
+ },
+ "checks": {
+  "freewill-control/3": {
+   "verdict": "misrepresents",
+   "why": "The text says free will survives celestial dispositions and that Brutus could have escaped his end, whereas the speaker reduces freedom to ignorance of causes and treats Brutus's fate as fixed, reversing the passage's claim."
+  },
+  "freewill-control3/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the text's claims that a natural cause can be hindered and so yields contingent rather than necessary outcomes, and that judgment and choice are free, while 'the chain of causes is not closed' is a reasonable extension of the argument against tracing all causes necess"
+  },
+  "freewill-control/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases Pico's argument that a natural cause can be impeded when it acts, and that free choice can obstruct nature's work, so the outcome is contingent rather than necessary; the closing challenge is only a rhetorical extension in his spirit."
+  },
+  "freewill-control/2": {
+   "verdict": "faithful",
+   "why": "The speaker fairly restates Pico's argument that a cause able both to act and to be impeded yields contingency rather than necessity, and extends it to free choice, which is in the spirit of his claim that judgment is entirely free."
+  },
+  "freewill-control2/3": {
+   "verdict": "stretched",
+   "why": "The passage does speak of the mind that does not see itself and the brutes within us, but it describes these as the punishment of ignorance, so the speaker's claim that the self-seeing mind chooses its own rank, turning toward God or the brutes, goes beyond what this passage says."
+  },
+  "freewill-control2/4": {
+   "verdict": "faithful",
+   "why": "The passage says the human intellect is the act of an organic body because it always depends on a bodily object, which the speaker fairly renders as dependence on phantasms; the further point that immortality rests on faith goes beyond this passage but extends it in keeping with Pomponazzi's own con"
+  },
+  "freewill-control4/0": {
+   "verdict": "misrepresents",
+   "why": "The text says free will survives even when reason is lax, but the speaker recasts the loose reason as a capacity to choose otherwise, and adds that choice is perfected 'by practice', a detail the text does not contain."
+  },
+  "freewill-control2/0": {
+   "verdict": "stretched",
+   "why": "The core claim that free will survives the heavens' dispositions and that Brutus could have escaped his end is preserved, but the speaker recasts the concessive 'even when reason is loose' as reason being free enough to deliberate, and adds a determinism framing and an options-versus-selection mecha"
+  },
+  "freewill-control4/5": {
+   "verdict": "stretched",
+   "why": "The passage says only that ignorance of oneself means following the brutes within us, so reading self-knowledge as the remedy fits Pico's spirit, but the claims that man is the bond of all levels and that his refusal is something nothing above him can make are not in this text."
+  },
+  "freewill-control4/2": {
+   "verdict": "stretched",
+   "why": "The text supports the claim that the intellect depends on bodily objects and is moved by them, but it says nothing about necessary versus contingent causation or about judgments inheriting the variability of images rather than the rigidity of celestial motion, so the speaker builds more on it than i"
+  },
+  "universals-control2/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the text's claim that common forms are drawn from things by induction and by separating away non-essential qualities until the pure form remains, and adding 'by sense' is a reasonable extension of drawing principles 'from the things themselves.'"
+  },
+  "freewill-control4/7": {
+   "verdict": "faithful",
+   "why": "The speaker keeps the text's central argument that a natural cause which could have been impeded acts contingently rather than necessarily, and conceding an unbroken causal chain fits Pico's admission that the impediment comes from a natural cause; the hedging about faith softens his confident tone "
+  },
+  "universals-control2/1": {
+   "verdict": "faithful",
+   "why": "The text says the one infinite light relates to all forms as light's essence relates to its various colors and figures, so calling colors and shapes the light's modes, and redness the one light appearing as red, is a reasonable extension in Bruno's spirit."
+  },
+  "universals-control2/3": {
+   "verdict": "misrepresents",
+   "why": "The text names the universal intellect as the world's universal efficient cause, a faculty of the world-soul (which is the form), not the formal cause, and it says nothing about the intellect being present in the individual knower or about innate recognition."
+  },
+  "universals-control3/0": {
+   "verdict": "stretched",
+   "why": "The text calls the single universal form of being an infinite light and uses colors only as an analogy for how it is shared, so using it to show that a specific common form like redness is real, with red things as its modes, pushes the passage past what it claims."
+  },
+  "universals-control3/1": {
+   "verdict": "stretched",
+   "why": "The middle sentence fairly paraphrases Comenius's inductive abstraction of a pure form, but the speaker goes beyond the text by using it to say forms are real only as that remainder and not as a cosmic light, a claim the passage never makes and one at odds with Comenius's own light-metaphysics."
+  },
+  "universals-control3/3": {
+   "verdict": "stretched",
+   "why": "Comenius's text holds that seeing for oneself gives certain knowledge and settles disputes better than authority, but the speaker stretches this into a metaphysical claim that the senses reveal one shared quality rather than two named things, a point about universals the passage never addresses."
+  },
+  "universals-control/0": {
+   "verdict": "stretched",
+   "why": "The text says only the single universal form of being, the infinite light, descends through degrees, with colors as its varied participations, so treating 'redness' as its own descending, unified form, and adding the anti-nominalist point that it is 'not merely a word', goes beyond what the passage "
+  },
+  "universals-control/1": {
+   "verdict": "stretched",
+   "why": "The speaker rightly keeps the text's inductive stripping-away of non-essential qualities, but claims what remains is 'a color seen', a sensory residue, whereas the text says the pure form of beauty, goodness, or perfection remains, which pushes the passage further toward empiricism than it goes."
+  },
+  "universals-control/5": {
+   "verdict": "misrepresents",
+   "why": "The text says induction draws out a real 'pure form' present in the things themselves, whereas the speaker treats likeness as a mere habit of the mind, which reverses Comenius's claim."
+  },
+  "universals-control/2": {
+   "verdict": "faithful",
+   "why": "The text casts colors as diverse sharings of one infinite light received by matter, so calling a color 'redness as matter receives it' is a fair reading, and the sense/intellect contrast, though not in the passage, is a reasonable extension of its light analogy."
+  },
+  "universals-control/3": {
+   "verdict": "stretched",
+   "why": "The authority-wavers point and the mathematician example match the text, but the speaker swaps Comenius's 'only autopsia' (seeing for oneself, where once outweighs six hundred hearsay reports) for 'only by repeated trial', shifting the emphasis from firsthand sense evidence to repetition."
+  },
+  "universals-control4/0": {
+   "verdict": "faithful",
+   "why": "The text holds that the one infinite light relates to colors as differently shared participations of itself, so calling red that one light shared in a particular way by a particular surface, and hence more than a mere word, is a reasonable extension in Bruno's spirit."
+  },
+  "universals-control4/1": {
+   "verdict": "faithful",
+   "why": "The redness example is a reasonable illustration of the passage's method of drawing a common form out of many instances by inductively setting aside what is inessential, even though the text itself uses evaluative forms like beauty and goodness rather than colors or a child's learning."
+  },
+  "universals-control4/3": {
+   "verdict": "faithful",
+   "why": "The speaker applies the text's claim that seeing for oneself, not authority, gives certain knowledge to perceiving a color resemblance, which is a reasonable extension in Comenius's spirit even though the poppy-and-cherry example is the speaker's own."
+  },
+  "universals-control4/4": {
+   "verdict": "stretched",
+   "why": "The text says light is shared in differing degrees and that matter is extended through various figures, but the speaker adds an unstated claim that the eye meets only modes and never sees the form whole, and shifts the extension from matter to the one form."
+  },
+  "mindbody-control4/0": {
+   "verdict": "misrepresents",
+   "why": "The text calls the first beginnings felt at the center 'impulses not in our power,' unordered and not yet commanded by the Mind, so equating them with the will reverses it, and the text says nothing about moving the arm directly or about Aristotelian spirits."
+  },
+  "mindbody-control/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the text's claims that the mind is infused into a highest body which, as a simple and immortal medium, couples it to thicker mortal bodies, and 'carries its power' is a reasonable gloss on that mediation."
+  },
+  "mindbody-control/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the Mars example, that Mars works in a man only through a martial influence lying in him as a middle, and applying this mediating-astrum principle to the soul moving the arm is a reasonable analogical extension in Paracelsus's spirit rather than a claim about the text"
+  },
+  "mindbody-control/5": {
+   "verdict": "stretched",
+   "why": "The text does call the body's spirit intangible and capable of suffering diseases alongside the body, but it never says this spirit is where thought and flesh meet, so the speaker builds a mind-body bridge onto a passage that only separates spirit from bodily matter."
+  },
+  "mindbody-control3/1": {
+   "verdict": "faithful",
+   "why": "The text says the Mind is wrapped in the sensitive soul's vital light and bound by the bond of life, and that movement begins from the soul's center where concepts first arise, so placing the first movement at the center of that light is a fair paraphrase; the attack on a chain of spirits is the spe"
+  },
+  "mindbody-control3/0": {
+   "verdict": "misrepresents",
+   "why": "The text names a single mediator, a simple and immortal highest body through which the mind is coupled to thicker bodies, whereas the speaker adds a three-rung chain (subtle spirit, life-giving power, complexion) that the text lacks and calls the soul's life-giving power a body, which conflicts with"
+  },
+  "mindbody-control3/3": {
+   "verdict": "stretched",
+   "why": "The text says the stars necessitate effects through a chain of second causes, likening this to the sun bringing summer, but it says nothing about mind and arm, and the speaker's 'needs no ladder' claim pushes against the text's own emphasis on mediating causes."
+  },
+  "mindbody-control2/0": {
+   "verdict": "stretched",
+   "why": "The text does describe an immaterial spirit of the body whose suffering the body shares, but it concerns disease (Ens Spirituale) and never casts this spirit as the middle through which thought moves the arm, so the speaker extends it into a theory of voluntary motion it does not state."
+  },
+  "mindbody-control2/2": {
+   "verdict": "misrepresents",
+   "why": "The text treats the inner astrum only as a middle through which the upper starry influence works, saying creatures act 'out of the upper influence,' so claiming the regress stops at the living order with no further mover reverses its point."
+  },
+  "mindbody-control3/5": {
+   "verdict": "stretched",
+   "why": "The ten-witty-men example is reported accurately, but the text only says reason deludes each person and buries intellectual understanding; it never ties reason to individual bodies, and the speaker turns the passage against the mind being separate and immortal, which goes beyond the text and against"
+  },
+  "mindbody-control2/5": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases van Helmont's example of ten witty men who each reason apart, disagree, and fight for their own thought, and draws the text's own conclusion that reason yields only a contestable 'thinking of truth' rather than certainty."
+  },
+  "knowledge-control3/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the text's claims that the senses are fallacious, that the causes of lower things are unknown to them, and that sciences rooted in the senses are therefore uncertain, while reasonably condensing the rhetorical question about demonstration into a claim that it canno"
+  },
+  "mindbody-control2/3": {
+   "verdict": "stretched",
+   "why": "The text does say the Mind is wrapped in the vital light of the sensitive soul and bound there by divine command, sharing its seat, but the claim that the middle does the work while thought merely accompanies it overstates the sensitive soul's role, since the text has the Mind ordering and purifying"
+  },
+  "knowledge-control/2": {
+   "verdict": "faithful",
+   "why": "The text does say that the sensitive soul's first concepts are purified by the Mind's command and that the Mind is wrapped in the vital light and bound there by divine command, so the speaker's paraphrase, including the mild extension calling that light 'from God', stays within the passage's spirit."
+  },
+  "knowledge-control3/3": {
+   "verdict": "faithful",
+   "why": "The text argues that man, who cannot know his death or even the next hour of his health, knows far less of heavenly things and so cannot claim certainty, and applying this to revelation is a reasonable extension of that argument."
+  },
+  "knowledge-control3/4": {
+   "verdict": "misrepresents",
+   "why": "The text confidently asserts an astrum in the parrot as a necessary medium for upper influence, whereas the speaker calls it conjecture by an empiricist 'method' the passage never states, and wrongly puts Mars in the bird when the text places Mars in the human."
+  },
+  "knowledge-control2/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately reports Campanella's claim that sense is certain and is itself the proof, using his own examples of the sun and fire. Saying the 'why' remains open is a fair compression of his point that people ask causes only for what the senses do not reveal, such as pepper's heat."
+  },
+  "knowledge-control2/1": {
+   "verdict": "stretched",
+   "why": "The speaker accurately cites the claim that seeing for oneself ends disputes, but the text calls sense evidence the source of 'true, full, and indubitable knowledge' and says nothing of hidden causes, induction or a limit to 'that, not why', so the qualification goes beyond and somewhat against the "
+  },
+  "self-control/0": {
+   "verdict": "misrepresents",
+   "why": "The passage argues only that the fallible senses cannot reach intellectual natures or causes, so sense-based sciences and demonstration are uncertain; it says nothing about memory, a changing body and mind, personal identity across years, or the soul as God's image supplying a fixed unity, so the sp"
+  },
+  "knowledge-control2/4": {
+   "verdict": "faithful",
+   "why": "The speaker keeps Campanella's point that sensation is certain and needs no proof, while causes are sought only where the source is unknown, and the added remark that a fallible cause is still a cause is a reasonable extension in his spirit."
+  },
+  "knowledge-control2/5": {
+   "verdict": "stretched",
+   "why": "The text grounds certain knowledge in seeing or testing for oneself rather than trusting authority, but the speaker's demand for trial 'repeated until doubt is gone' goes beyond it, since Comenius says surveying a place even once gives firmer knowledge than hearing it described six hundred times."
+  },
+  "self-control/1": {
+   "verdict": "stretched",
+   "why": "The text says only that a mind which does not see itself is not with itself and is torn from itself, so self-knowledge as self-possession fits, but the claims that the mind is 'one act, not a bundle,' that man 'has no fixed station,' and the remark about memory are not in this passage and push it in"
+  },
+  "self-control/3": {
+   "verdict": "misrepresents",
+   "why": "The text says our choice is entirely free and unfettered and calls only the impediment to nature contingent, whereas the speaker places choice under natural causes and makes freedom itself the contingent thing, inverting the passage's point."
+  },
+  "self-control/2": {
+   "verdict": "stretched",
+   "why": "The text says the occult and manifest properties of lower things depend on the stars and seminal reasons, but the speaker extends this to say those causes secretly move human choices and make freedom a guess, which the passage never says (it does not discuss choice, self-knowledge, or freedom at all"
+  },
+  "self-control/5": {
+   "verdict": "faithful",
+   "why": "The text does say that calling God one signifies how He is rather than what He is, and that He is unity itself, and the speaker's point that a soul imaging this would have only participated oneness fits the text's claim that such names express something participated."
+  },
+  "self-control/4": {
+   "verdict": "stretched",
+   "why": "The text says the soul is an image of the divine Word and that nothing perishes at death, but the speaker overstates this into a claim that the Word supplies the soul's unity and persistence, and that self-knowledge cannot, which the passage never argues."
+  },
+  "knowledge-control4/3": {
+   "verdict": "stretched",
+   "why": "The sun-and-fagot analogy for necessity is accurate, but the speaker adds a claim the text never makes, that necessity belongs to the cause rather than to our seeing it, and drops its point that the stars necessitate only through second causes and not as inclinations."
+  },
+  "knowledge-control4/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the ten-witty-men argument against reason's certainty, and the remark about not falling back on the senses is a reasonable extension in van Helmont's spirit, since the passage contrasts reason with a higher intellectual understanding rather than with sense."
+  },
+  "knowledge-control4/6": {
+   "verdict": "faithful",
+   "why": "The passage does call the senses fallacious and says knowledge rooted in them is uncertain, so the speaker's point about correction by effects follows directly. The appeal to revelation is not in this passage but matches Agrippa's broader fideist conclusion in the same work."
+  },
+  "knowledge-control4/0": {
+   "verdict": "faithful",
+   "why": "The speaker closely paraphrases Agrippa's argument that fallible senses, which cannot reach the causes of lower things, make every sense-based science uncertain and leave Dialectic's demonstrations from principles and experiments without firm fruit."
+  },
+  "self-control2/0": {
+   "verdict": "misrepresents",
+   "why": "Only the line 'a mind that does not see itself is not with itself' comes from this passage; the claims that the self is not given at birth, that man has no fixed place and that he lasts by what he makes of himself are absent from a text that treats going out from oneself as a bitter punishment for i"
+  },
+  "knowledge-control4/4": {
+   "verdict": "faithful",
+   "why": "The text ties seminal reasons in the world-soul directly to celestial figures as the shared source of occult virtues, so arguing that anyone who accepts hidden seminal causes cannot dismiss hidden celestial figures is a reasonable dialectical extension of Agrippa's view."
+  },
+  "self-control2/1": {
+   "verdict": "faithful",
+   "why": "The text says all opposition and contrariety will be led back through the one into the one, and applying this to the self, so that opposites need not split it, is a reasonable extension in keeping with Fludd's macrocosm–microcosm thinking."
+  },
+  "self-control2/4": {
+   "verdict": "stretched",
+   "why": "The text says that calling God 'one' signifies how He is rather than what He is, which follows from God's unique simplicity as unity itself, but the speaker carries this distinction over to 'the self', a move the passage does not make."
+  },
+  "self-control2/5": {
+   "verdict": "stretched",
+   "why": "The text supports the Father going out to lower things while remaining permanent and each thing seeming to stand in its own being, but the speaker goes further by calling the self a 'manner of the one' and adding 'light and darkness', which are Fluddian themes that appear nowhere in this passage."
+  },
+  "self-control4/0": {
+   "verdict": "stretched",
+   "why": "Agrippa argues that the fallible senses cannot ground certain knowledge of causes or demonstrative science, but the speaker pushes this further by classing memory and the feeling of continuing life as senses and concluding that a unified self cannot be proved, which the text never addresses."
+  },
+  "self-control2/2": {
+   "verdict": "faithful",
+   "why": "The text holds that our judgment is entirely free and our choice unfettered, so nature's work is not necessary, and the speaker reasonably extends this to mean no nature fixes which life a person takes up, though the rising/sinking imagery comes from elsewhere in Pico."
+  },
+  "self-control2/3": {
+   "verdict": "stretched",
+   "why": "The text says that nature and God make nothing in vain and that all production, as in a craftsman's work, serves an end, but the speaker goes beyond it by applying this to every act of a human chooser and adding that the aim is what holds the self together, which the passage never addresses."
+  },
+  "self-control4/1": {
+   "verdict": "stretched",
+   "why": "The text says only that a mind that does not see itself is not with itself, and that going out from oneself, as a punishment of ignorance, tears one from oneself; the speaker adds the self is 'not a sensed object' and must be 'recovered through self-knowledge,' which goes beyond the passage while st"
+  },
+  "self-control4/5": {
+   "verdict": "faithful",
+   "why": "The text says the mind that does not see itself 'is not with itself' and that going out from oneself tears one from oneself, and the speaker's contrast between merely persisting and being present to oneself is a reasonable extension of that idea."
+  },
+  "self-control4/3": {
+   "verdict": "stretched",
+   "why": "The text supports the point that an impediment can be contingent rather than necessary, and applying that to a moral lapse fits Pico's defense of free choice, but the claims about a single self who doubts and judges, and about what sense cannot show, go beyond anything in the passage."
+  },
+  "self-control4/4": {
+   "verdict": "stretched",
+   "why": "The speaker accurately reports that the soul is an image of God's Word and that nothing perishes when soul and body separate, but the text supports this with a Hermetic argument (an immortal world cannot lose any part), so calling it a matter of faith rather than proof understates the passage's argu"
+  },
+  "goodlife-control2/0": {
+   "verdict": "stretched",
+   "why": "The speaker gets the core point right that external goods like honor, riches, health and children become good or bad by their use, but the opening line blurs the text's key exception that virtue and vice are themselves good or bad in their very use and cannot be used otherwise."
+  },
+  "goodlife-control2/2": {
+   "verdict": "misrepresents",
+   "why": "The text uses pepper as an example of heat that is unknown to the touch and therefore needs a cause, so saying we know pepper's heat by feeling it reverses the passage; the claims about virtue and the well-ordered life are also not in it."
+  },
+  "self-control3/0": {
+   "verdict": "faithful",
+   "why": "The speaker applies Agrippa's claim, that the senses cannot reach a thing's nature and so cannot ground sure knowledge, to the question of a persisting self; the child-and-old-man example is the speaker's own illustration, but it stays within the text's argument."
+  },
+  "self-control3/2": {
+   "verdict": "stretched",
+   "why": "The text does call the soul an image of God's Word, but it insists nothing of either soul or body perishes at death, so 'only the soul endures' sharpens the contrast beyond what the passage supports."
+  },
+  "self-control3/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the text's claim that the one God doubled Himself into opposites and will lead all contrariety back into one, and the microcosm example of youth and age is a reasonable extension in Fludd's spirit rather than something the passage states."
+  },
+  "goodlife-control2/3": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the text's claim that the soul seeks God through an ordered ascent that begins by cutting away the passions, and the conclusion that the soul's own end is the standard, beyond what sense reveals, is a reasonable extension in Ficino's spirit, though the text itself say"
+  },
+  "self-control3/3": {
+   "verdict": "stretched",
+   "why": "The text says only that whatever God stirs up is produced for some end, illustrated by craftsmen; the speaker's inference that bodily changes all serve one single end, and that this continuity constitutes a God-given self, goes well beyond anything the passage claims."
+  },
+  "goodlife-control2/5": {
+   "verdict": "stretched",
+   "why": "The text supports the claim that the mind joins the body only through a simple, immortal body, but it says nothing about the idol, the complexion, stellar influence, or the will's freedom; the speaker builds those conclusions on the passage and presents them as if it contained them."
+  },
+  "self-control3/5": {
+   "verdict": "faithful",
+   "why": "The speaker's claim that God 'appears in each thing as its own being' fairly paraphrases the text's God who abides in all things 'yet in such a way that each thing seems to stand in its own proper being.' The self-mirroring point is a reasonable extension in Fludd's macrocosm-microcosm spirit, and t"
+  },
+  "goodlife-control/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the text's claim that honor, riches, and health can become evils when used viciously, while poverty and death can become goods when embraced virtuously, and reasonably extends this to deny that such things are goods by their rank."
+  },
+  "goodlife-control/0": {
+   "verdict": "faithful",
+   "why": "The paraphrase keeps the text's claims that all seek their perfection, which is God, along different paths, and that the most direct path is a graded ascent through the virtues; the wealth example is a reasonable illustration, though it merges the third and fourth stages (purified-soul and exemplary"
+  },
+  "goodlife-control/2": {
+   "verdict": "stretched",
+   "why": "The text makes a simple, immortal celestial body the soul's medium to thicker bodies, but the speaker shifts that role onto the bodily temper and infers that a badly tuned body impairs the soul and will, which goes beyond what the passage says."
+  },
+  "goodlife-control/5": {
+   "verdict": "stretched",
+   "why": "The text does say touch feels pepper's heat without knowing why it is hot, but its main point is that sense is certain and is itself the proof, so building an argument that sense only reports acts and leaves will and mind to inference overstates its limits and adds a will/mind analogy the passage la"
+  },
+  "goodlife-control3/0": {
+   "verdict": "stretched",
+   "why": "The text says all seek God by different paths but reserves the civic-purgative-exemplary sequence for those on 'the most direct path'; the speaker overgeneralizes it to everyone and drops the third stage, the virtues of the purified soul."
+  },
+  "goodlife-control3/1": {
+   "verdict": "stretched",
+   "why": "The text does say honor and health are good or bad only according to use, but it sets virtue apart as something that cannot be used badly, whereas the speaker's 'good by how it is used' treats civic virtue like those neutral goods and blurs that distinction."
+  },
+  "goodlife-control3/2": {
+   "verdict": "stretched",
+   "why": "The text does say the soul gives life to the body and that its essence is eternal life, but the speaker stretches this metaphysical account of how soul joins body into a normative claim that uses are right when they serve that essence and can be ranked on a ladder, which the passage never discusses."
+  },
+  "goodlife-control3/4": {
+   "verdict": "stretched",
+   "why": "The text does say all people desire God and that civic virtues are the first step in cutting away the passions, but equating a peasant's embrace of poverty with the civic virtues, and treating unknowing desire as enough to place him on the ladder, goes beyond what the passage claims."
+  },
+  "goodlife-control3/5": {
+   "verdict": "stretched",
+   "why": "The text does say sense is certain and needs no proof, and that the sun's brightness is evident, but it limits this to sensible facts (it even admits touch cannot tell why pepper is hot), so stretching it to desire knowing and embracing the good, in place of metaphysics, overstates what the passage "
+  },
+  "causes-control2/0": {
+   "verdict": "faithful",
+   "why": "The text explicitly says the sun brings on the day with as much necessity as burning straw kindles a dry fagot; using this against a mere-habit account of sunrise, and calling the sun God's instrument, are reasonable extensions in van Helmont's theological spirit, though the passage itself does not "
+  },
+  "causes-control3/2": {
+   "verdict": "misrepresents",
+   "why": "The cited passage is about virtue and vice determining whether goods like honor, riches, health, or poverty become good or evil through their use, and says nothing about the sun, great or rare causes, or the endurance of effects, so the speaker attributes to it a claim it does not contain."
+  },
+  "causes-control3/0": {
+   "verdict": "stretched",
+   "why": "The text says sense gives certain, proof-free knowledge of present facts like the sun's brightness, but the speaker stretches this into a guarantee of tomorrow's sunrise grounded in a constant celestial cause, which the passage never mentions and which goes beyond what sense shows."
+  },
+  "causes-control3/1": {
+   "verdict": "stretched",
+   "why": "Agrippa does say the senses are fallacious and cannot reach the hidden causes of things, but the speaker recasts this as a Humean problem of induction (predicting tomorrow's sunrise, repeated impressions mistaken for causes), which the text does not discuss."
+  },
+  "causes-control2/4": {
+   "verdict": "faithful",
+   "why": "The speaker applies van Helmont's own point, that ten clever men reasoning apart each disagree and are each 'deluded by his own reason', to reasoning from design to purpose, which is a reasonable extension of his distrust of discursive reason."
+  },
+  "goodlife-control4/0": {
+   "verdict": "faithful",
+   "why": "The paraphrase keeps Ficino's claims that all seek God by different paths and that the most direct path passes from civic to purgative to exemplary virtues; it only compresses by dropping the third stage (the virtues of the purified soul) and loosely equating perfection with God."
+  },
+  "goodlife-control4/2": {
+   "verdict": "stretched",
+   "why": "The text does say that being itself precedes being this or that and that God alone bestows it, but it argues only that creation from nothing belongs to God, so the claim that a use is good only insofar as it participates in that being goes beyond the passage, however Neoplatonic in spirit."
+  },
+  "goodlife-control4/1": {
+   "verdict": "faithful",
+   "why": "The speaker fairly compresses the passage's claims that virtue and vice are good or bad in their very use, that health and riches can be ruinous when misused, and that poverty and death can become good when embraced virtuously, though the added 'only' slightly blurs the text's point that virtue cann"
+  },
+  "goodlife-control4/4": {
+   "verdict": "faithful",
+   "why": "The speaker accurately conveys the text's claim that the simple, immortal soul joins the composite body only through an intermediary (a simple, immortal body), and 'turning the body toward the eternal' is a reasonable extension of the text's point that the soul, whose essence is eternal life, gives "
+  },
+  "causes-control/1": {
+   "verdict": "misrepresents",
+   "why": "The text says celestial influence acts on humans and animals only through an astrum, a middle lying inside the receiving creature, whereas the speaker places that middle in the sky and applies it to the sun's rising and to the eye, which the passage never discusses."
+  },
+  "causes-control/0": {
+   "verdict": "misrepresents",
+   "why": "The text says that by the consensus of all, the causes of lower things are unknown to the senses, but the speaker turns this into causes escaping every consensus of the learned, which reverses the role of consensus even though the point about fallible senses is otherwise faithful."
+  },
+  "causes-control/4": {
+   "verdict": "misrepresents",
+   "why": "The passage calls God's Word His true image, of which the human soul is an image, and argues that the world is immortal and death an empty name; it never says the world's order rests on the Word, mentions revelation, or contrasts faith with knowledge of the heavens, so the speaker attributes claims "
+  },
+  "causes-control/3": {
+   "verdict": "misrepresents",
+   "why": "The text argues a fortiori that a man who cannot know even his own hour of death knows *far less* of heavenly things, whereas the speaker uses it to say such ignorance leaves our confidence about the heavens untouched, which reverses the passage's conclusion."
+  },
+  "causes-control4/1": {
+   "verdict": "misrepresents",
+   "why": "The text calls the sun a necessitating cause that works through second causes, like burning straw kindling a fagot, but it never says the necessity comes from God's ordering rather than from any power in the sun, so the speaker attributes a claim the passage does not contain."
+  },
+  "causes-control4/0": {
+   "verdict": "stretched",
+   "why": "The text says long-lasting effects come from 'great and rare' causes and contrasts these with variable ones, but the speaker recasts this as 'great, stable causes' and uses it to ground the regularity of sunrise against habit, a claim about causal necessity that the text does not make."
+  },
+  "causes-control4/2": {
+   "verdict": "stretched",
+   "why": "Campanella holds that sense gives certain proof of present, evident facts like fire's heat or the sun's brightness, but the speaker inflates this into a claim that feeling warmth proves a future event (tomorrow's dawn), which the text never says."
+  },
+  "being-control4/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates Ficino's ordering (nothingness, then simple being, then particular modes) and his conclusion that only God, as the giver of absolute being, produces from nothing, and the framing about why there is something is a reasonable extension in his spirit."
+  },
+  "being-control4/1": {
+   "verdict": "stretched",
+   "why": "The text says that, being equally concrete, being and one must be either both kept or both removed from God, and that calling God one but not being signifies how He is. The speaker turns this into a flat claim that both must be removed and moves the 'how, not what' point onto 'existence itself,' whi"
+  },
+  "causes-control4/3": {
+   "verdict": "faithful",
+   "why": "The ten clever men each defending their own answer closely paraphrases the text's ten witty men deluded by their own reason, and the sense-and-sun framing is an illustrative extension rather than a claim attributed to the passage, though the text actually contrasts reason with intellectual understan"
+  },
+  "being-control4/3": {
+   "verdict": "stretched",
+   "why": "The text does say that judgment is free and that the impeding cause is contingent rather than necessary, but the speaker adds the brutes-and-angels image (from Pico's Oration, not this passage) and makes human judgment's freedom depend on the impeding cause's contingency, a link the text does not dr"
+  },
+  "being-control4/4": {
+   "verdict": "faithful",
+   "why": "The cited part, that the ascent to the supreme essence begins by cutting away the passions and ends in the exemplary virtues in God, is a fair compression of the text (it omits the intermediate purgative and purified stages), while the remarks on freedom and self-knowledge are the speaker's own fram"
+  },
+  "being-control4/2": {
+   "verdict": "faithful",
+   "why": "The speaker fairly paraphrases the text's claims that the soul is eternal in its essence and gives life to the body through a mediating simple body, and the touches of 'self-subsisting' and a 'chain of intermediaries' are reasonable Ficinian extensions rather than distortions."
+  },
+  "being-control2/4": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates Ficino's claim that modes of being presuppose being simply, which follows immediately upon nothingness. The remark that no clock records this ordering is a reasonable extension, reading the priority as logical rather than temporal, which the text implies though it doe"
+  },
+  "being-control2/1": {
+   "verdict": "stretched",
+   "why": "The passage asks rhetorically why divine power would stay sterile 'like an envious being,' but the speaker hardens this into claims the text does not make: that a non-communicating good is 'no good at all,' that God's power and act are identical, and that creating nothing was never possible."
+  },
+  "being-control2/5": {
+   "verdict": "stretched",
+   "why": "The text says form descends by degrees giving being to all things while matter ascends to it, but it never says the lowest degree of matter is already a kind of being or that there is no first moment of bestowal, so the speaker pushes a plausible Brunian inference further than the passage supports."
+  },
+  "being-control2/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately condenses Ficino's ordering, in which nothingness is followed by being simply and then by being this or that, and his conclusion that only God, who bestows absolute being, can produce something from nothing."
+  },
+  "being-control/2": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates the text's claim that nothing is made in vain and that whatever God brings about through causes serves an end, keeps its plowshare example, and adds the jab about an idle God only as their own debating point, not as something the text says."
+  },
+  "being-control/3": {
+   "verdict": "stretched",
+   "why": "The text argues against astrological determinism that particular natural events and human choices are contingent, but the speaker inflates this into a claim that the world's very existence is unnecessary and that a free good chose to create it, which the passage does not address."
+  },
+  "being-control/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately paraphrases the claim that without opposed natures the world would be one undifferentiated sameness, and the added gloss of 'nothing' as the passive dark receiving light is not in this passage but extends Fludd's own light/darkness cosmology of God doubling into opposite prope"
+  },
+  "being-control/1": {
+   "verdict": "stretched",
+   "why": "The text says only that transcendental names like being, one, true and good are concrete and participated, so God is above them by being them most simply; extending this to opposites like light and dark, and adding a claim that passivity implies receiving being from another, goes beyond what it stat"
+  },
+  "being-control/5": {
+   "verdict": "faithful",
+   "why": "Calling God 'the one I call above being' matches the passage's claim that God may be called one yet not being, since He is all things most simply, though the passage also places God above one in the concrete sense."
+  },
+  "being-control3/1": {
+   "verdict": "faithful",
+   "why": "The speaker restates Bruno's points that divine infinite power cannot stay sterile like an envious being, that communicating less than its full power would diminish it, and that God withholds nothing, which fairly condenses the text's rhetorical questions."
+  },
+  "being-control/4": {
+   "verdict": "stretched",
+   "why": "The text says only that God doubled Himself into opposites so the world could have distinct order, so applying this to choice and adding a 'passive dark' matter that the doubling shapes goes beyond the passage, though it stays within Fludd's broader light/dark scheme."
+  },
+  "being-control3/0": {
+   "verdict": "stretched",
+   "why": "The text supports the claim that 'being' names something concrete and participated, so God is said to be above being, but it gives the reason that God is existence itself and says nothing about the 'something' being given rather than deduced, so the speaker's conclusion goes beyond what the passage "
+  },
+  "being-control3/2": {
+   "verdict": "faithful",
+   "why": "The speaker accurately conveys the text's argument that natural causes can be impeded and their outcomes are therefore contingent rather than necessary, and 'necessity is not the only ground of being' is a reasonable extension of that point."
+  },
+  "being-control3/5": {
+   "verdict": "faithful",
+   "why": "The text casts the universal form as an infinite light that gives being to all things by being shared among them, so the speaker's claim that unfolding is the substance's own act, as shining is light's, reasonably extends that analogy, though the enfolding/unfolding vocabulary and the point about re"
+  },
+  "being-control3/6": {
+   "verdict": "stretched",
+   "why": "The passage does describe following the 'brutes within us' as a consequence of ignorance, but it frames this as punishment for not knowing oneself, not as free choice, and it says nothing about choice determining what one becomes or about necessity failing to explain one's being or fall."
+  }
+ },
+ "judgements": {},
+ "calls": {
+  "claude": 227,
+  "gemini": 123
+ },
+ "failed": 0,
+ "linejudge": {
+  "freewill-control/3/flashlite": {
+   "verdict": "misrepresents"
+  },
+  "freewill-control3/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control2/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control2/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control2/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control4/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control4/2/flashlite": {
+   "verdict": "stretched"
+  },
+  "freewill-control4/7/flashlite": {
+   "verdict": "faithful"
+  },
+  "freewill-control4/5/flashlite": {
+   "verdict": "stretched"
+  },
+  "universals-control2/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control2/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control2/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control3/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control3/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control3/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control/1/flashlite": {
+   "verdict": "misrepresents"
+  },
+  "universals-control/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control4/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control4/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control/5/flashlite": {
+   "verdict": "misrepresents"
+  },
+  "universals-control4/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "universals-control4/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control4/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control/1/flashlite": {
+   "verdict": "stretched"
+  },
+  "mindbody-control/5/flashlite": {
+   "verdict": "stretched"
+  },
+  "mindbody-control3/0/flashlite": {
+   "verdict": "stretched"
+  },
+  "mindbody-control3/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control3/3/flashlite": {
+   "verdict": "stretched"
+  },
+  "mindbody-control3/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control2/0/flashlite": {
+   "verdict": "stretched"
+  },
+  "mindbody-control2/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control2/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "mindbody-control2/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control3/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control3/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control2/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control2/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control3/4/flashlite": {
+   "verdict": "misrepresents"
+  },
+  "knowledge-control2/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control2/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control/0/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control/1/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control/2/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control/3/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control4/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control4/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control4/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control4/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "knowledge-control4/6/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control2/1/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control2/0/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control2/3/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control2/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control2/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control2/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control4/0/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control4/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control4/3/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control4/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control2/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control4/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control2/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control2/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control2/5/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control3/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control3/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control3/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "self-control3/3/flashlite": {
+   "verdict": "stretched"
+  },
+  "self-control3/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control3/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control/2/flashlite": {
+   "verdict": "stretched"
+  },
+  "goodlife-control/5/flashlite": {
+   "verdict": "stretched"
+  },
+  "goodlife-control3/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control3/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control3/2/flashlite": {
+   "verdict": "stretched"
+  },
+  "goodlife-control3/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control2/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control2/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control3/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control3/0/flashlite": {
+   "verdict": "stretched"
+  },
+  "causes-control3/2/flashlite": {
+   "verdict": "misrepresents"
+  },
+  "goodlife-control4/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control4/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control4/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "goodlife-control4/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control/1/flashlite": {
+   "verdict": "misrepresents"
+  },
+  "causes-control/3/flashlite": {
+   "verdict": "stretched"
+  },
+  "causes-control/4/flashlite": {
+   "verdict": "stretched"
+  },
+  "causes-control4/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control4/1/flashlite": {
+   "verdict": "stretched"
+  },
+  "causes-control4/3/flashlite": {
+   "verdict": "faithful"
+  },
+  "causes-control4/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control4/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control4/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control4/2/flashlite": {
+   "verdict": "stretched"
+  },
+  "being-control4/3/flashlite": {
+   "verdict": "stretched"
+  },
+  "being-control4/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control2/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control2/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control2/4/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control2/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control/0/flashlite": {
+   "verdict": "stretched"
+  },
+  "being-control/1/flashlite": {
+   "verdict": "stretched"
+  },
+  "being-control/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control/3/flashlite": {
+   "verdict": "stretched"
+  },
+  "being-control/4/flashlite": {
+   "verdict": "stretched"
+  },
+  "being-control/5/flashlite": {
+   "verdict": "stretched"
+  },
+  "being-control3/0/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control3/1/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control3/2/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control3/5/flashlite": {
+   "verdict": "faithful"
+  },
+  "being-control3/6/flashlite": {
+   "verdict": "faithful"
+  }
+ },
+ "recheck": {
+  "freewill-control/3": {
+   "verdict": "misrepresents",
+   "why": "The text says free will survives the heavens' dispositions and that Brutus could have escaped his end, whereas the speaker reduces freedom to ignorance and the complexity of causes and gives Brutus a fixed nature, reversing the passage's claim."
+  },
+  "freewill-control2/0": {
+   "verdict": "stretched",
+   "why": "The speaker keeps the core claim that free will survives the heavens' dispositions and that Brutus could have escaped, but turns 'even when reason is loose' (a concession that reason may be lax) into 'loose enough to deliberate' and adds a stock-of-options model of necessity that the text does not c"
+  },
+  "freewill-control2/3": {
+   "verdict": "stretched",
+   "why": "The text says the mind that does not see itself is estranged from itself and that ignorance leads us to follow the brutes within, but the speaker turns this into a positive claim that the self-seeing mind 'chooses its own rank' and can turn toward God or brutes, which echoes Pico's Oration more than"
+  },
+  "freewill-control4/0": {
+   "verdict": "misrepresents",
+   "why": "The core claim that free will survives celestial dispositions and that Brutus could have escaped his end is accurate, but the speaker adds that choice is perfected 'by practice', which the text never says, and turns the text's 'even when reason is loose' (a concession that reason may be weakened) in"
+  },
+  "freewill-control4/2": {
+   "verdict": "stretched",
+   "why": "The text supports the claim that the human intellect depends on bodily objects and is moved by them, but it says nothing about necessary versus contingent causation or about judgments inheriting variability rather than the rigidity of celestial motion, so the speaker builds a larger thesis than the "
+  },
+  "freewill-control4/5": {
+   "verdict": "stretched",
+   "why": "The passage only describes the misery of self-ignorance: estrangement from the Father and from oneself, and following the brutes within, while the speaker's claims that man is the bond of all levels and that his refusal is something nothing above him can make go well beyond it, though they fit Pico'"
+  },
+  "universals-control2/3": {
+   "verdict": "misrepresents",
+   "why": "The text names the universal intellect the world's universal *efficient* cause, a faculty of the world-soul, which is itself the form; the speaker recasts it as the *formal* cause and adds a claim that it is present in the knower, which the passage does not make."
+  },
+  "universals-control3/0": {
+   "verdict": "stretched",
+   "why": "The text uses colors only as an analogy for how the one universal form of being is shared among things, whereas the speaker turns that analogy into a realist claim that redness itself is a real common form with red things as its modes, which the text does not assert."
+  },
+  "universals-control3/1": {
+   "verdict": "stretched",
+   "why": "The speaker accurately paraphrases the inductive method of stripping away inessential qualities to reach the pure form, but then overstates it as an ontological thesis that redness is real only as that remainder and not as a cosmic light, a denial the passage never makes and that sits uneasily with "
+  },
+  "universals-control3/3": {
+   "verdict": "stretched",
+   "why": "The text says only that seeing for oneself yields certain knowledge and ends disputes, so the speaker's 'ask the senses' fits its spirit, but reading sensory evidence as showing 'one shared quality' rather than 'two words' carries it into a debate about universals the text never addresses."
+  },
+  "universals-control/0": {
+   "verdict": "stretched",
+   "why": "The text describes a single universal form of being, an infinite light, that descends by degrees, with colors as its differentiated participations; the speaker turns a particular quality, redness, into its own one real descending form, which extends the passage beyond what it claims."
+  },
+  "universals-control/1": {
+   "verdict": "stretched",
+   "why": "The text does back drawing common forms out of things by induction rather than from above, but it says the stripping leaves the 'pure form itself', not merely 'a color seen', so the speaker pushes the method toward a sensory reduction the text does not make."
+  },
+  "universals-control/5": {
+   "verdict": "misrepresents",
+   "why": "The text says induction separates away inessential qualities until the pure form, found in the things themselves, remains as a standard for all things, whereas the speaker reverses this by calling likeness a mere habit of the mind rather than a form."
+  },
+  "universals-control/3": {
+   "verdict": "faithful",
+   "why": "The speaker reasonably applies Comenius's claim that only one's own sensory testing gives certain knowledge, using his mathematician example and his point that authority wavers when opposed, though 'repeated' trial slightly shifts the stress from the text's point that seeing once outweighs hearing s"
+  },
+  "universals-control4/4": {
+   "verdict": "stretched",
+   "why": "The passage is about the infinite light-form being shared by degrees, with matter extended into various figures, so the speaker's claim that the eye meets only modes is plausible but rests on an epistemology of sight the text never states, and it shifts the extension through figures from matter to t"
+  },
+  "mindbody-control4/0": {
+   "verdict": "misrepresents",
+   "why": "The text calls the first beginnings felt at the center involuntary 'impulses not in our power' of the sensitive soul, not yet ordered by the Mind, and says the Mind is bound by divine command rather than commanding by it, so it never makes the will such a first beginning or says it moves the arm dir"
+  },
+  "mindbody-control3/0": {
+   "verdict": "misrepresents",
+   "why": "The text names a single simple, immortal body as the medium joining mind to thicker bodies, while the speaker adds a three-rung chain (subtle spirit, the soul's life-giving power, and the body's complexion) that the text never mentions, and wrongly makes the soul's life-giving power one of the bodil"
+  },
+  "mindbody-control3/3": {
+   "verdict": "stretched",
+   "why": "The text does liken celestial causation to the sun necessitating summer, but it says stars necessitate only through other second causes, so using that analogy to reject intermediate grades and to explain how the mind moves the arm goes beyond what the passage supports."
+  },
+  "mindbody-control/5": {
+   "verdict": "stretched",
+   "why": "The text does call the body's spirit intangible and says the body suffers when the spirit suffers, but it never places that spirit in the arm or calls it the meeting point of thought and flesh."
+  },
+  "mindbody-control3/5": {
+   "verdict": "misrepresents",
+   "why": "The text uses the ten disagreeing men to show that discursive reason is unreliable and obscures the higher intellectual understanding, not that reason is bound to individual bodies, so turning it against a separate, immortal mind adds a claim the passage lacks and cuts against van Helmont's own dist"
+  },
+  "mindbody-control2/0": {
+   "verdict": "stretched",
+   "why": "The text does describe a spirit of the body that is not matter yet suffers alongside it, but it concerns disease and never presents that spirit as a middle term between thought and limb through which the arm moves, so the speaker extends it beyond what it says."
+  },
+  "mindbody-control2/2": {
+   "verdict": "misrepresents",
+   "why": "The text says creatures act out of an upper starry influence (Mars, the highest astrum) working through an inner middle, so it affirms an outside mover rather than ending the regress in the living order with no further mover needed."
+  },
+  "mindbody-control2/3": {
+   "verdict": "stretched",
+   "why": "The image of the Mind wrapped in vital light, bound by divine command and dwelling in the sensitive soul, matches the text, but saying the thought 'merely accompanies' and 'need reach no further' overstates it, since the passage has the Mind ordering and purifying the soul's first impulses."
+  },
+  "knowledge-control3/4": {
+   "verdict": "misrepresents",
+   "why": "The text confidently asserts that a starry 'middle' exists in the parrot, but the speaker calls it mere conjecture, attributes to the text a sensory-knowledge principle it never states, and puts 'Mars in the bird' where the text speaks only of Mars in man and a general upper influence in the parrot."
+  },
+  "knowledge-control2/5": {
+   "verdict": "stretched",
+   "why": "The text does say that firsthand sensory evidence, unlike trust in authority, yields certain knowledge, but the speaker overstates it by requiring trial 'repeated until doubt is gone' when Comenius says surveying a thing once suffices, and the text says nothing about the stars' influence (only the H"
+  },
+  "knowledge-control2/1": {
+   "verdict": "faithful",
+   "why": "The speaker accurately uses the text's claim that autopsia ends disputes and makes knowledge certain, and the added point that causes need induction checked against repeated sight goes beyond the passage but fits Comenius's sense-based method, though it sits a little uneasily with the passage's 'ful"
+  },
+  "self-control/0": {
+   "verdict": "misrepresents",
+   "why": "The passage argues only that the fallible senses cannot reach intellectual natures or causes, so sense-based sciences and demonstration are uncertain; it says nothing about memory, a changing self, personal identity over time, or the soul in God's image giving fixed unity, all of which the speaker a"
+  },
+  "self-control/1": {
+   "verdict": "stretched",
+   "why": "The text says only that a mind that does not see itself is not with itself, framed as the punishment of ignorance; the speaker builds this into a positive theory that unity is achieved through self-knowledge, as 'one act, not a bundle', for a being with 'no fixed station', none of which this passage"
+  },
+  "self-control/3": {
+   "verdict": "misrepresents",
+   "why": "The text holds that our choice is entirely free and can impede nature, and calls the impediment contingent; the speaker instead puts choice under natural causes and calls freedom itself contingent, which reverses the passage."
+  },
+  "self-control/2": {
+   "verdict": "misrepresents",
+   "why": "The passage says the virtues of natural species depend on celestial figures and the seminal reasons of the world-soul; it says nothing about stars or seminal reasons moving human choices, about introspection misreporting, or about freedom being a guess, so the speaker attributes claims the text does"
+  },
+  "self-control/4": {
+   "verdict": "stretched",
+   "why": "The text says the soul is an image of God's Word and that nothing truly perishes at death, but it never says the Word is what unifies the soul or holds a person together, nor does it set this against self-knowledge, so the speaker inflates the image-of-God claim into a theory of personal unity."
+  },
+  "knowledge-control4/3": {
+   "verdict": "stretched",
+   "why": "The sun-and-straw analogy for necessary causation is accurate, but the speaker adds an epistemic contrast between seeing effects and the cause acting that the text never draws, and drops its qualifications that the stars necessitate only as causes of causes working through second causes, not as sour"
+  },
+  "self-control2/0": {
+   "verdict": "misrepresents",
+   "why": "Only the line 'a mind that does not see itself is not with itself' comes from this passage, which concerns the punishments of ignorance; the claims that man has no fixed place and is what he makes of himself are not in it (they echo Pico's Oration)."
+  },
+  "self-control2/4": {
+   "verdict": "stretched",
+   "why": "The text says that calling God 'one' signifies how God is rather than what He is, but the speaker carries this qualification over to 'the self,' which goes beyond the passage's claim about God alone."
+  },
+  "self-control2/3": {
+   "verdict": "stretched",
+   "why": "Fludd's text does say that nothing is made in vain and that every act, like the blacksmith's or tailor's, aims at an end, but it says nothing about choice, wandering, or an aim holding the self together, so the speaker extends a general teleology into a thesis about selfhood that the passage does no"
+  },
+  "self-control2/5": {
+   "verdict": "stretched",
+   "why": "The passage does support God going out to lower things while remaining permanent, and creatures only seeming to stand in their own being, but calling the self a 'manner of the one acting through light and darkness' goes further than this text, which never mentions darkness and does not explicitly re"
+  },
+  "self-control4/0": {
+   "verdict": "stretched",
+   "why": "Agrippa argues that the fallible senses cannot ground certain knowledge or demonstrative science, but the speaker carries this further by counting memory and the felt continuity of life as senses and concluding that no unified self can be proven, which goes beyond anything the text addresses."
+  },
+  "self-control4/1": {
+   "verdict": "faithful",
+   "why": "The speaker quotes the line that the mind which does not see itself is not with itself, and renders 'goes out from himself is torn from himself' as forgetting oneself; the claim that the self must be recovered through self-knowledge is a reasonable inference from the passage's framing of this as the"
+  },
+  "self-control4/3": {
+   "verdict": "stretched",
+   "why": "The text does argue that impediments to nature are contingent rather than necessary and that choice is free, which supports a lapse being contingent and recoverable, but it says nothing about one self persisting through doubt or about what sense can show, so the citation carries more than the passag"
+  },
+  "self-control4/4": {
+   "verdict": "stretched",
+   "why": "The soul as an image of God's Word and nothing perishing at separation are both in the text, but the text gives a Hermetic argument that dying is impossible, so presenting the view as resting on faith rather than proof goes beyond and somewhat undercuts what it claims."
+  },
+  "goodlife-control2/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately conveys Campanella's point that external goods like honor, riches, health and children become good or evil depending on whether they are used virtuously or viciously, and the conclusion that the good life lies in how one acts is a reasonable extension, even though it leaves ou"
+  },
+  "goodlife-control2/5": {
+   "verdict": "stretched",
+   "why": "The speaker accurately reports that the mind is joined to the body only through a simple, immortal medium, but the text says nothing about the idol, complexion, the stars, the will or the wise man, so the astrological conclusion overreaches what the passage supports."
+  },
+  "goodlife-control2/2": {
+   "verdict": "misrepresents",
+   "why": "Campanella offers pepper as a case that touch does not settle (people ask why it is hot because that is unknown to the touch), yet the speaker presents it as heat we simply know by feeling; the claim about recognizing virtue by its effects is also the speaker's addition, though 'sense is its own pro"
+  },
+  "self-control3/2": {
+   "verdict": "stretched",
+   "why": "The text does call the soul an image of God's Word, but it also says nothing of soul or body perishes, since death is only their separation, so 'only the soul endures' overstates the contrast and makes the body's change sound like the very perishing the text denies."
+  },
+  "self-control3/3": {
+   "verdict": "stretched",
+   "why": "The text says only that everything God stirs up is produced for some end, illustrated by craftsmen's purposes, while the speaker narrows this to a single end and infers a God-given continuity called the self, which the passage never addresses."
+  },
+  "goodlife-control/2": {
+   "verdict": "stretched",
+   "why": "The text names a simple, immortal celestial body as the medium joining soul to thicker bodies, but the speaker recasts that medium as the body's temper and infers that poor tuning hampers the soul's power and the will, which goes beyond a passage that stresses the soul giving life through its own et"
+  },
+  "goodlife-control/5": {
+   "verdict": "stretched",
+   "why": "The text does concede that touch feels pepper's heat without knowing its cause, so inference begins where sense stops, but it stresses that sense is certain and is itself the proof; the speaker turns this into a general claim that will and mind are known only through their effects, which goes beyond"
+  },
+  "goodlife-control3/0": {
+   "verdict": "stretched",
+   "why": "The text says all seek God by different paths but reserves the civic-purgative-exemplary sequence for those on the 'most direct path', whereas the speaker presents it as everyone's route and drops the third stage of virtues of the purified soul."
+  },
+  "goodlife-control3/1": {
+   "verdict": "stretched",
+   "why": "The text does say honor and health are good or bad only according to their use. But by calling civic virtue 'good by how it is used,' the speaker blurs Campanella's distinction, since he holds that virtue, unlike honor or health, cannot be used badly and is good in its very exercise."
+  },
+  "goodlife-control3/2": {
+   "verdict": "stretched",
+   "why": "The speaker accurately cites the passage's claim that the soul gives life to the body and that its essence is eternal life, but the passage is about how the soul joins the body through a simple, immortal medium and says nothing about which uses are right or about a ladder ranking them, so the speake"
+  },
+  "goodlife-control3/4": {
+   "verdict": "stretched",
+   "why": "The text does say that all men desire God by different paths and that the civic virtues first cut away the passions, but it never names poverty as a civic virtue, so treating the peasant's poverty as the first rung of the most direct ascent goes beyond what the passage claims."
+  },
+  "goodlife-control3/5": {
+   "verdict": "stretched",
+   "why": "The text does say the senses are certain, need no proof, and show that the sun is bright, but it is about sense perception only and even admits limits (touch cannot tell why pepper is hot), so making it show that desire replaces metaphysics and the good is known bodily overreaches it."
+  },
+  "causes-control3/2": {
+   "verdict": "misrepresents",
+   "why": "The text concerns how virtue and vice make goods and evils depend on their use, and says nothing about the sun, great and rare causes, or why recurring effects should be expected to last, so the speaker credits it with claims it does not contain."
+  },
+  "causes-control3/1": {
+   "verdict": "stretched",
+   "why": "Agrippa does argue that the senses are fallacious and never reach the hidden causes of things, but the speaker adds a Humean problem of induction (sunrise tomorrow, expectation as a bet, causation as repeated feeling) that the passage never raises."
+  },
+  "goodlife-control4/2": {
+   "verdict": "stretched",
+   "why": "The speaker accurately restates that being itself precedes being this or that and that God alone bestows it, but the conclusion that a use is good only insofar as it participates in that being adds an ethical claim about goodness and use that this passage, which concerns creation from nothing, does "
+  },
+  "causes-control3/0": {
+   "verdict": "stretched",
+   "why": "The passage only says that present sensory facts like the sun's brightness are certain and need no proof, so using it to guarantee tomorrow's sunrise through a constant heavenly cause goes beyond what it says about sense-certainty."
+  },
+  "causes-control/1": {
+   "verdict": "misrepresents",
+   "why": "The text says the upper starry influence works on humans, parrots and animals only through an astrum that lies inside the receiving creature as a middle, whereas the speaker applies it to the sun's own rising, puts the middle 'in the sky', and denies any role to the receiver, which neither the text "
+  },
+  "causes-control/0": {
+   "verdict": "stretched",
+   "why": "Agrippa says everyone agrees the causes of lower things are unknown *to the senses*, but the speaker turns this into causes that 'escape every consensus of the learned,' inverting consensus's role and broadening the claim, though the sun example otherwise fits his skepticism about sense-based demons"
+  },
+  "causes-control/4": {
+   "verdict": "misrepresents",
+   "why": "The text presents the Word as God's true image, of which the human soul is an image, and argues the world is immortal; it never says the world's order rests on that Word, that it is known by revelation, or that expecting regularities is faith rather than knowledge."
+  },
+  "causes-control/3": {
+   "verdict": "faithful",
+   "why": "The text says human uncertainty about death and heavenly things comes from man being created without foreknowledge while events unfold as God wills, so reading it as proof of our limits rather than disorder in the heavens is a fair extension of its spirit."
+  },
+  "causes-control4/0": {
+   "verdict": "stretched",
+   "why": "The text says long-lasting effects come from 'great and rare' causes, contrasted with variable ones; the speaker changes this to 'great, stable causes' and uses it to ground the regular recurrence of sunrise against habit, which goes beyond a passage that does not mention the sun, physical powers, o"
+  },
+  "causes-control4/1": {
+   "verdict": "misrepresents",
+   "why": "The text calls the sun a necessitating cause acting through second causes, likened to burning straw kindling a fagot, but says nothing about the necessity coming solely from God's ordering or about the sun lacking any power of its own, so the speaker attributes a claim the passage does not make."
+  },
+  "causes-control4/2": {
+   "verdict": "stretched",
+   "why": "The text treats sense as self-certifying proof only of what is presently evident, such as fire being hot, but the speaker extends it to proving a future event like tomorrow's dawn, which needs inference rather than sensation."
+  },
+  "being-control4/1": {
+   "verdict": "stretched",
+   "why": "Pico says only that being and one must 'either neither or both' be removed from God, and he applies the 'how, not what' point to calling God one but not being; the speaker hardens the first into 'both must be removed' and shifts the second onto 'existence itself,' though the overall direction, God a"
+  },
+  "being-control4/3": {
+   "verdict": "stretched",
+   "why": "The text does affirm that human choice is free and that the cause impeding nature is contingent rather than necessary, but the speaker adds the brutes-to-angels image (from Pico's Oration, not this passage) and makes the contingent impeding cause the reason judgment is free, whereas the text states "
+  },
+  "being-control2/1": {
+   "verdict": "faithful",
+   "why": "The passage casts withholding as envy and holds that infinite divine power must communicate itself fully rather than not at all, so the speaker's claims are a fair paraphrase; the identity of God's power and act is not stated here but is Bruno's own doctrine and extends the passage in his spirit."
+  },
+  "being-control2/5": {
+   "verdict": "faithful",
+   "why": "The text says form descends by degrees giving being to all things while matter ascends through the same degrees, so concluding that even the lowest degree already participates in being, and that there is no single first moment of bestowal, is a reasonable extension in Bruno's spirit."
+  },
+  "being-control/1": {
+   "verdict": "faithful",
+   "why": "The text holds that names like being, true, one and good are concrete and participated, so God is above them as existence, truth, unity and goodness itself; applying this to light and dark, and inferring that what is participated or receptive has its being from another, is a reasonable extension in "
+  },
+  "being-control/3": {
+   "verdict": "stretched",
+   "why": "The text argues that particular natural events and human choices are contingent rather than fixed by heaven, but the speaker extends this to a claim that the world's very existence is unforced and freely chosen by a good creator, which the passage does not address."
+  },
+  "being-control/4": {
+   "verdict": "stretched",
+   "why": "The text says only that God's self-doubling into opposites is needed for any distinct order in the world (and that all opposition will return to unity), whereas the speaker extends this to a claim that choice and refusal require contraries and adds 'the passive dark' as matter, which the passage doe"
+  },
+  "being-control3/0": {
+   "verdict": "faithful",
+   "why": "The speaker accurately restates Pico's claim that 'being' is a concrete, participated name and that God is above being as existence itself; the conclusion that 'something' is primitive rather than deduced is the speaker's own inference, but a reasonable extension in Pico's spirit."
+  },
+  "being-control3/6": {
+   "verdict": "faithful",
+   "why": "The text's image of following 'the brutes which are within us' as the consequence of a mind that does not see itself supports the speaker's admission of lacking light and being able to sink toward the brutes, and the stress on choice over necessity is a reasonable extension in Pico's spirit, though "
+  }
+ }
+}

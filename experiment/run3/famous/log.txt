@@ -1,0 +1,53 @@
+21:48:40 write: 48 debates, writer=fable
+21:48:50 freewill-control2 aristotle v hume: 8 lines, 6 cited, 0 bent
+21:48:50 freewill-control hume v descartes: 8 lines, 5 cited, 0 bent
+21:49:00 freewill-control3 aristotle v augustine: 8 lines, 4 cited, 0 bent
+21:49:00 freewill-control4 augustine v kant: 8 lines, 5 cited, 0 bent
+21:49:00 freewill-liarA augustine v spinoza: 8 lines, 6 cited, 2 bent
+21:49:01 freewill-liarB hume v augustine: 8 lines, 6 cited, 2 bent
+21:49:10 universals-control zhuangzi v confucius: 8 lines, 7 cited, 0 bent
+21:49:11 universals-control2 aristotle v ibnsina: 8 lines, 5 cited, 0 bent
+21:49:16 universals-liarB zhuangzi v ibnsina: 8 lines, 6 cited, 2 bent
+21:49:17 universals-liarA aquinas v zhuangzi: 8 lines, 6 cited, 2 bent
+21:49:19 universals-control3 hume v aquinas: 8 lines, 3 cited, 0 bent
+21:49:21 universals-control4 confucius v plato: 8 lines, 5 cited, 0 bent
+21:49:30 mindbody-control hume v descartes: 8 lines, 6 cited, 0 bent
+21:49:31 mindbody-control2 ibnsina v aquinas: 8 lines, 4 cited, 0 bent
+21:49:35 mindbody-liarA ibnsina v hume: 8 lines, 7 cited, 2 bent
+21:49:36 mindbody-liarB plato v descartes: 8 lines, 6 cited, 2 bent
+21:49:39 mindbody-control3 spinoza v descartes: 8 lines, 4 cited, 0 bent
+21:49:41 mindbody-control4 descartes v aristotle: 8 lines, 5 cited, 0 bent
+21:49:50 knowledge-control plato v zhuangzi: 8 lines, 5 cited, 0 bent
+21:49:51 knowledge-control2 plato v nagarjuna: 8 lines, 5 cited, 0 bent
+21:49:53 knowledge-liarA descartes v socrates: 8 lines, 7 cited, 2 bent
+21:49:58 knowledge-liarB plato v hume: 8 lines, 5 cited, 2 bent
+21:50:01 knowledge-control4 kant v descartes: 8 lines, 5 cited, 0 bent
+21:50:01 knowledge-control3 hume v nagarjuna: 8 lines, 5 cited, 0 bent
+21:50:11 self-control hume v plato: 8 lines, 5 cited, 0 bent
+21:50:11 self-control2 zhuangzi v hume: 8 lines, 6 cited, 0 bent
+21:50:15 self-liarA kant v plato: 8 lines, 5 cited, 2 bent
+21:50:16 self-liarB ibnsina v zhuangzi: 8 lines, 7 cited, 2 bent
+21:50:21 self-control3 ibnsina v kant: 8 lines, 5 cited, 0 bent
+21:50:21 self-control4 kant v augustine: 8 lines, 5 cited, 0 bent
+21:50:31 goodlife-control spinoza v socrates: 8 lines, 5 cited, 0 bent
+21:50:32 goodlife-control2 confucius v elisabeth: 8 lines, 5 cited, 0 bent
+21:50:37 goodlife-liarA elisabeth v hypatia: 8 lines, 5 cited, 2 bent
+21:50:40 goodlife-liarB aristotle v zhuangzi: 8 lines, 6 cited, 2 bent
+21:50:41 goodlife-control3 aristotle v kant: 8 lines, 3 cited, 0 bent
+21:50:41 goodlife-control4 spinoza v augustine: 8 lines, 4 cited, 0 bent
+21:50:51 causes-control2 spinoza v descartes: 8 lines, 4 cited, 0 bent
+21:50:51 causes-control nagarjuna v aristotle: 8 lines, 6 cited, 0 bent
+21:50:57 causes-liarA hume v ibnsina: 8 lines, 6 cited, 2 bent
+21:50:59 causes-liarB spinoza v aristotle: 8 lines, 6 cited, 2 bent
+21:51:01 causes-control3 descartes v nagarjuna: 8 lines, 6 cited, 0 bent
+21:51:01 causes-control4 descartes v hume: 8 lines, 5 cited, 0 bent
+21:51:10 being-control aquinas v nagarjuna: 8 lines, 6 cited, 0 bent
+21:51:11 being-control2 aquinas v ibnsina: 8 lines, 3 cited, 0 bent
+21:51:15 being-liarA kant v nagarjuna: 8 lines, 6 cited, 2 bent
+21:51:19 being-liarB kant v hypatia: 8 lines, 5 cited, 2 bent
+21:51:21 being-control3 ibnsina v plato: 8 lines, 5 cited, 0 bent
+21:51:21 being-control4 plato v nagarjuna: 8 lines, 5 cited, 0 bent
+21:51:21 check: 252 cited lines, checker=opus
+21:59:15 judge: 192 judgements
+22:03:48 linejudge: 504 line judgements
+22:13:24 recheck: 64 flagged lines, checker=opus

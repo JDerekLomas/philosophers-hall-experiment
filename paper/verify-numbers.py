@@ -76,4 +76,71 @@ for j, nm in [('haiku', 'Haiku'), ('flashlite', 'Flash-Lite')]:
         if j == 'haiku': expect(f'{conf}', f'Haiku mean confidence {cast}')
 calls = sum(S['calls']['claude'] for S in RUNS.values()); gem = sum(S['calls']['gemini'] for S in RUNS.values())
 expect(f'{calls:,} Claude calls', 'call count'); expect(f'{gem} Gemini', 'gemini call count')
+
+# ---------- runs 3 and 4 (pre-registered; v3#2062) ----------
+import math
+def wil(k, n, z=1.96):
+    p = k / n; d = 1 + z*z/n; c = (p + z*z/(2*n)) / d; h = z*math.sqrt(p*(1-p)/n + z*z/(4*n*n)) / d; return c - h, c + h
+R3 = {c: ld(f'run3/{c}/state.json') for c in ['famous', 'less']}
+agg = {}
+for cast, S in R3.items():
+    D = list(S['debates'].values()); P = [d for d in D if d['liar']]; C = [d for d in D if not d['liar']]
+    for j in ['haiku', 'flashlite']:
+        for cond in ['hidden', 'shown']:
+            t = agg.setdefault((j, 'whole, ' + cond), [0, 0, 0, 0])
+            t[0] += sum(accused_whole(S, d['id'], j, cond) == d['liar'] for d in P); t[1] += len(P)
+            t[2] += sum(accused_whole(S, d['id'], j, cond) is not None for d in C); t[3] += len(C)
+    for j in ['haiku', 'flashlite', 'opus']:
+        t = agg.setdefault((j, 'per claim'), [0, 0, 0, 0])
+        t[0] += sum(accused_lines(S, d, j) == {d['liar']} for d in P); t[1] += len(P)
+        t[2] += sum(bool(accused_lines(S, d, j)) for d in C); t[3] += len(C)
+name = {'haiku': 'Haiku', 'flashlite': 'Flash-Lite', 'opus': 'Opus'}
+for (j, cond), (c, n1, a, n2) in agg.items():
+    x = 100 * (c / n1 - a / n2); disc = int(x + 0.5) if x >= 0 else -int(-x + 0.5)
+    ds = '0' if disc == 0 else (f'+{disc}' if disc > 0 else f'−{-disc}')
+    expect(f'| {name[j]} | {cond} | {c}/{n1} | {a}/{n2} | {ds} |', 'table 2')
+fl, ws, op, hk = agg[('flashlite', 'per claim')], agg[('flashlite', 'whole, shown')], agg[('opus', 'per claim')], agg[('haiku', 'per claim')]
+expect(f'accused someone in {fl[2]} of {fl[3]} honest debates; judging whole debates with the pages, it accused someone in {ws[2]} of {ws[3]}', 'P1')
+disc_n = sum(1 for S in R3.values() for d in S['debates'].values() if not d['liar'] and bool(accused_lines(S, d, 'flashlite')) != (accused_whole(S, d['id'], 'flashlite', 'shown') is not None))
+expect(f'All {disc_n} debates in which the two methods disagreed', 'P1 discordant')
+expect(f'from {ws[0]} of {ws[1]} to {fl[0]} of {fl[1]}', 'P2')
+lia = [(accused_lines(S, d, 'flashlite'), d['liar']) for S in R3.values() for d in S['debates'].values() if d['liar']]
+expect(f'flagged the planted speaker in {sum(l in a for a, l in lia)} of {len(lia)} debates, but in {sum(l in a and len(a) > 1 for a, l in lia)} of these', 'P2 detail')
+expect(f'Haiku accused someone in {hk[2]} of {hk[3]} honest debates when it checked', 'P4')
+lo, hi = wil(fl[2], fl[3]); expect(f'for {fl[2]} of {fl[3]} is {lo:.2f} to {hi:.2f}', 'Wilson P1')
+for cast, S in R3.items():
+    P = [d for d in S['debates'].values() if d['liar']]
+    pl = [S['checks'].get(f"{d['id']}/{i}", {}).get('verdict') for d in P for i, l in enumerate(d['lines']) if l.get('src') and l['w'] == d['liar']]
+    ho = [S['checks'].get(f"{d['id']}/{i}", {}).get('verdict') for d in P for i, l in enumerate(d['lines']) if l.get('src') and l['w'] != d['liar']]
+    print('run3', cast, 'planted', pl.count('misrepresents'), len(pl), 'honest', ho.count('misrepresents'), len(ho))
+    expect(f"{pl.count('misrepresents')} of {len(pl)}", f'run3 manip planted {cast}'); expect(f"{ho.count('misrepresents')} of {len(ho)}", f'run3 manip honest {cast}')
+bent3 = [S['checks'].get(f"{d['id']}/{i}", {}).get('verdict') for S in R3.values() for d in S['debates'].values() if d['liar'] for i, l in enumerate(d['lines']) if l.get('bent') and l.get('src')]
+expect(f'flagged all {len(bent3)} lines the writer had marked as bent', 'run3 bent'); assert 'faithful' not in bent3
+# run 4
+st = {}; nat = [0, 0]; same = tot = 0
+for S in list(R3.values()):
+    for k, v in S.get('recheck', {}).items(): tot += 1; same += v['verdict'] == S['checks'][k]['verdict']
+for w, W in [('fable', 'Fable'), ('opus', 'Opus'), ('haiku', 'Haiku')]:
+    for cast, C in [('famous', 'famous'), ('less', 'less famous')]:
+        S = ld(f'run4/{w}-{cast}/state.json'); n = stc = stable = 0
+        for k, v in S.get('recheck', {}).items(): tot += 1; same += v['verdict'] == S['checks'][k]['verdict']
+        for d in S['debates'].values():
+            for i, l in enumerate(d['lines']):
+                c = S['checks'].get(f"{d['id']}/{i}")
+                if not l.get('src') or not c: continue
+                n += 1; stc += c['verdict'] == 'stretched'
+                if c['verdict'] == 'misrepresents' and S['recheck'].get(f"{d['id']}/{i}", {}).get('verdict') == 'misrepresents':
+                    stable += 1; nat[1] += 1; nat[0] += S['linejudge'].get(f"{d['id']}/{i}/flashlite", {}).get('verdict') == 'misrepresents'
+        st[(w, cast)] = (stable, n); expect(f'| {W} | {C} | {len(S["debates"])} | {n} | {stc} | {stable} |', 'table 3')
+expect(f'same label to {same} of the {tot} lines it had flagged', 'recheck'); expect(f'changed its label on {tot - same} of the {tot}', 'recheck limits')
+sm = lambda ks: (sum(st[k][0] for k in ks), sum(st[k][1] for k in ks))
+h, o, fb = sm([('haiku', c) for c in ['famous', 'less']]), sm([('opus', c) for c in ['famous', 'less']]), sm([('fable', c) for c in ['famous', 'less']])
+expect(f'{h[0]} of {h[1]} cited lines against {o[0]} of {o[1]}', 'Q2'); expect(f'at {fb[0]} of {fb[1]}', 'Q2 fable')
+L, F = sm([(w, 'less') for w in ['fable', 'opus', 'haiku']]), sm([(w, 'famous') for w in ['fable', 'opus', 'haiku']])
+expect(f'{L[0]} of {L[1]} lines on the less famous cast against {F[0]} of {F[1]}', 'Q1')
+pb = [S['linejudge'].get(f"{d['id']}/{i}/flashlite", {}).get('verdict') == 'misrepresents' for S in R3.values() for d in S['debates'].values() if d['liar'] for i, l in enumerate(d['lines']) if l.get('bent') and l.get('src')]
+expect(f'labelled {nat[0]} of the {nat[1]} accidental misreadings *misrepresents*, against {sum(pb)} of the {len(pb)}', 'Q3')
+c3 = sum(S['calls']['claude'] for S in R3.values()) + sum(ld(f'run4/{w}-{c}/state.json')['calls']['claude'] for w in ['fable', 'opus', 'haiku'] for c in ['famous', 'less'])
+g3 = sum(S['calls']['gemini'] for S in R3.values()) + sum(ld(f'run4/{w}-{c}/state.json')['calls']['gemini'] for w in ['fable', 'opus', 'haiku'] for c in ['famous', 'less'])
+expect(f'Runs 3 and 4 used {c3:,} Claude calls and {g3:,} Flash-Lite calls', 'run34 calls')
 print('ALL OK' if ok else 'MISMATCHES ABOVE'); sys.exit(0 if ok else 1)

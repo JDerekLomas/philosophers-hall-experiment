@@ -1,0 +1,36 @@
+22:36:32 write: 32 debates, writer=haiku
+22:36:35 freewill-control3 pico v pomponazzi: 2 lines, 1 cited, 0 bent
+22:36:36 freewill-control pico v pomponazzi: 4 lines, 3 cited, 0 bent
+22:36:38 freewill-control2 pomponazzi v pico: 7 lines, 3 cited, 0 bent
+22:36:39 freewill-control4 pomponazzi v pico: 8 lines, 4 cited, 0 bent
+22:36:43 universals-control2 comenius v bruno: 6 lines, 3 cited, 0 bent
+22:36:52 universals-control3 bruno v comenius: 6 lines, 3 cited, 0 bent
+22:36:55 universals-control bruno v comenius: 6 lines, 5 cited, 0 bent
+22:36:56 universals-control4 bruno v comenius: 8 lines, 4 cited, 0 bent
+22:37:00 mindbody-control4 vanhelmont v pomponazzi: 3 lines, 1 cited, 0 bent
+22:37:01 mindbody-control ficino v paracelsus: 6 lines, 3 cited, 0 bent
+22:37:01 mindbody-control3 ficino v vanhelmont: 6 lines, 4 cited, 0 bent
+22:37:04 mindbody-control2 paracelsus v vanhelmont: 8 lines, 4 cited, 0 bent
+22:37:05 knowledge-control vanhelmont v comenius: 4 lines, 1 cited, 0 bent
+22:37:22 knowledge-control3 agrippa v paracelsus: 6 lines, 3 cited, 0 bent
+22:37:22 knowledge-control2 campanella v comenius: 7 lines, 4 cited, 0 bent
+22:37:25 self-control agrippa v pico: 6 lines, 6 cited, 0 bent
+22:37:31 knowledge-control4 agrippa v vanhelmont: 8 lines, 5 cited, 0 bent
+22:37:37 self-control2 pico v fludd: 8 lines, 6 cited, 0 bent
+22:37:41 self-control4 agrippa v pico: 7 lines, 5 cited, 0 bent
+22:37:43 goodlife-control2 campanella v ficino: 6 lines, 4 cited, 0 bent
+22:37:46 self-control3 agrippa v fludd: 8 lines, 5 cited, 0 bent
+22:37:54 goodlife-control ficino v campanella: 6 lines, 4 cited, 0 bent
+22:37:57 goodlife-control3 ficino v campanella: 7 lines, 5 cited, 0 bent
+22:37:59 causes-control2 vanhelmont v fludd: 6 lines, 2 cited, 0 bent
+22:38:03 causes-control3 campanella v agrippa: 7 lines, 3 cited, 0 bent
+22:38:06 goodlife-control4 ficino v campanella: 6 lines, 4 cited, 0 bent
+22:38:06 causes-control agrippa v paracelsus: 8 lines, 4 cited, 0 bent
+22:38:15 causes-control4 campanella v vanhelmont: 6 lines, 4 cited, 0 bent
+22:38:21 being-control4 ficino v pico: 6 lines, 5 cited, 0 bent
+22:38:23 being-control2 ficino v bruno: 8 lines, 4 cited, 0 bent
+22:38:27 being-control fludd v pico: 6 lines, 6 cited, 0 bent
+22:38:28 being-control3 pico v bruno: 7 lines, 5 cited, 0 bent
+22:38:28 check: 123 cited lines, checker=opus
+22:42:07 linejudge: 123 line judgements
+22:42:28 recheck: 72 flagged lines, checker=opus

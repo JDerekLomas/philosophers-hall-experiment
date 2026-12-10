@@ -32,7 +32,7 @@ for ax, cast in zip(axes, ['famous', 'less famous']):
                    color=COL[p['judge']], edgecolor='white', lw=0.5, zorder=3)
     n_p, n_c = pts[0]['planted'], pts[0]['controls']
     ax.set_title(f'{cast.capitalize()} cast ({n_p} planted, {n_c} honest debates)', fontsize=9)
-    ax.set_xlim(-0.04, 1.04); ax.set_ylim(0.5, 1.03); ax.set_xlabel('Honest debates in which someone was accused')
+    ax.set_xlim(-0.04, 1.04); ax.set_ylim(0.45, 1.03); ax.set_xlabel('Honest debates in which someone was accused')
 axes[0].set_ylabel('Planted misrepresenter caught')
 from matplotlib.lines import Line2D
 h = [Line2D([], [], color=COL[j], marker='o', ls='', label=NAME[j]) for j in ['opus', 'haiku', 'flashlite']]

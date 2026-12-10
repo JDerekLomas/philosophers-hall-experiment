@@ -35,4 +35,4 @@ reads Source Library's database and cannot be run outside it; its output is comm
 
 ## Licence
 
-Data and text: CC BY 4.0. Code: MIT.
+Data and text: CC BY 4.0 (`LICENSE-data`). Code: MIT (`LICENSE`).

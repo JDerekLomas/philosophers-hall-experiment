@@ -1,0 +1,5 @@
+The data, text and figures in this repository (everything outside the code files: experiment/**/state.json, *.md,
+experiment/cast2/, experiment/figures/, paper/) are licensed under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+The code (*.mjs, *.js, *.py, *.sh) is licensed under the MIT licence in LICENSE.

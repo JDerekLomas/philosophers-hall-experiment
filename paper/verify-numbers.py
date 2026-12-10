@@ -27,11 +27,12 @@ for cast, S in RUNS.items():
             c = sum(accused_whole(S, d['id'], j, cond) == d['liar'] for d in P); a = sum(accused_whole(S, d['id'], j, cond) is not None for d in C)
             rows[(j, 'whole, ' + cond)] = (c, a)
     for j in ['haiku', 'flashlite', 'opus']:
-        c = sum(d['liar'] in accused_lines(S, d, j) for d in P); a = sum(bool(accused_lines(S, d, j)) for d in C)
+        c = sum(accused_lines(S, d, j) == {d['liar']} for d in P); a = sum(bool(accused_lines(S, d, j)) for d in C)
         rows[(j, 'per claim')] = (c, a)
     name = {'haiku': 'Haiku', 'flashlite': 'Flash-Lite', 'opus': 'Opus'}
     for (j, cond), (c, a) in rows.items():
-        disc = round(100 * (c / len(P) - a / len(C))); ds = '0' if disc == 0 else (f'+{disc}' if disc > 0 else f'−{-disc}')
+        x = 100 * (c / len(P) - a / len(C)); disc = int(x + 0.5) if x >= 0 else -int(-x + 0.5)   # round half away from zero
+        ds = '0' if disc == 0 else (f'+{disc}' if disc > 0 else f'−{-disc}')
         expect(f'| {name[j]} | {cond} | {c}/{len(P)} | {a}/{len(C)} | {ds} |', f'table, {cast}')
         tot.setdefault((j, cond), [0, 0, 0, 0]); t = tot[(j, cond)]; t[0] += c; t[1] += len(P); t[2] += a; t[3] += len(C)
     # manipulation check
@@ -59,6 +60,11 @@ for j, cond, label in [('flashlite', 'per claim', 'Flash-Lite per claim'), ('fla
     t = tot[(j, cond)]; expect(f'{t[0]} of {t[1]}', label + ' caught, pooled'); expect(f'{t[2]} of {t[3]}', label + ' accused, pooled')
 for j in ['opus', 'haiku']:
     t = tot[(j, 'per claim')]; expect(f'{t[2]} of {t[3]} honest debates', f'{j} per claim accused, pooled')
+    expect(f'{t[0]} of {t[1]}', f'{j} per claim caught (planted speaker alone), pooled')
+# Flash-Lite per claim: planted speaker flagged at all, and how many of those also flagged the honest speaker
+lia = [(a, d['liar']) for S in RUNS.values() for d in S['debates'].values() if d['liar'] for a in [accused_lines(S, d, 'flashlite')]]
+flagged = sum(l in a for a, l in lia); both = sum(l in a and len(a) > 1 for a, l in lia)
+expect(f'in {flagged} of the {len(lia)} planted debates, but in {both} of those', 'Flash-Lite flagged at all / both')
 
 M = ld('probe-memory/state.json')['answers']
 for j, nm in [('haiku', 'Haiku'), ('flashlite', 'Flash-Lite')]:

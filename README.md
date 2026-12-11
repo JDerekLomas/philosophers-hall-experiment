@@ -18,6 +18,9 @@ pre-registered replication (run 3) and a run measuring accidental misreading by 
   `recheck` (Opus's second reading of every line it flagged).
 - `experiment/run4/`: accidental misreading, 192 honest debates by three writers (`<writer>-<cast>/`).
   `experiment/analyze34.py` scores runs 3 and 4 against their pre-registration into `experiment/run34-results.json`.
+- `experiment/run56/`: symmetry and restatement, 128 debates written turn by turn by Fable and Haiku in all four
+  combinations (`<cast>/`), with plain restatements and judgements. `experiment/run56.mjs` runs them;
+  `experiment/analyze56.py` scores them against their pre-registration into `experiment/run56-results.json`.
 - `experiment/probe-memory/`: the memory probe (claim versus plausible reversal, without the text).
 - `experiment/cast2/`: the less famous cast's passages, built from Source Library pages by `build-cast2.mjs`.
 - `cast.js`, `souls.js`, `engine.js`: the famous cast's passages and the debate prompts, from the Philosophers'

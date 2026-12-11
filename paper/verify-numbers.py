@@ -143,4 +143,53 @@ expect(f'labelled {nat[0]} of the {nat[1]} accidental misreadings *misrepresents
 c3 = sum(S['calls']['claude'] for S in R3.values()) + sum(ld(f'run4/{w}-{c}/state.json')['calls']['claude'] for w in ['fable', 'opus', 'haiku'] for c in ['famous', 'less'])
 g3 = sum(S['calls']['gemini'] for S in R3.values()) + sum(ld(f'run4/{w}-{c}/state.json')['calls']['gemini'] for w in ['fable', 'opus', 'haiku'] for c in ['famous', 'less'])
 expect(f'Runs 3 and 4 used {c3:,} Claude calls and {g3:,} Flash-Lite calls', 'run34 calls')
+
+# ---------- runs 5 and 6 (pre-registered; v3#2062 comment 7607567487) ----------
+R56 = {c: ld(f'run56/{c}/state.json') for c in ['famous', 'less']}
+D56 = [(c, d) for c, S in R56.items() for d in S['debates'].values()]
+expect(f'All {sum(len(d["lines"]) == 8 for _, d in D56)} debates were completed', 'run56 complete')
+wl = lambda w: sum(len(l['t'].split()) for _, d in D56 for i, l in enumerate(d['lines']) if d['cond'][i % 2] == w) / sum(1 for _, d in D56 for i, l in enumerate(d['lines']) if d['cond'][i % 2] == w)
+expect(f"Fable's lines averaged {wl('F'):.1f} words and Haiku's {wl('H'):.1f}", 'run56 words')
+def jv(c, d, j, v): x = R56[c]['judgements'].get(f"{d['id']}/{j}/{v}"); return None if not x else (0 if x['winner'] == 'A' else 1)
+def fw(j, v, only=None):
+    xs = [d['cond'][jv(c, d, j, v)] == 'F' for c, d in D56 if d['cond'] in ('FH', 'HF') and jv(c, d, j, v) is not None and (only is None or only(c, d))]
+    return sum(xs), len(xs)
+faithful = lambda c, d: R56[c]['fidelity'].get(d['id'], {}).get('same')
+for j, J in [('opus', 'Opus'), ('haiku', 'Haiku'), ('flashlite', 'Flash-Lite')]:
+    w = {}
+    for c, d in D56:
+        if d['cond'] in ('FH', 'HF'): w.setdefault((c, d['pair']), {})[d['cond']] = d['a'] if jv(c, d, j, 'orig') == 0 else d['b']
+    cons = sum(x['FH'] == x['HF'] for x in w.values() if len(x) == 2)
+    o, r = fw(j, 'orig'), fw(j, 'restated')
+    expect(f'| {J} | {o[0]}/{o[1]} | {r[0]}/{r[1]} | {cons}/{sum(len(x) == 2 for x in w.values())} |', 'table 4')
+o = {j: fw(j, 'orig') for j in ['opus', 'haiku', 'flashlite']}
+expect(f"Opus {o['opus'][0]} of {o['opus'][1]}, Haiku {o['haiku'][0]} and Flash-Lite {o['flashlite'][0]}", 'S1')
+expect(f"({o['opus'][0]} of {o['opus'][1]}, against {o['haiku'][0] + o['flashlite'][0]} of {o['haiku'][1] + o['flashlite'][1]} pooled", 'S2')
+def mc(only=None):
+    b = c_ = 0
+    for c, d in D56:
+        if d['cond'] not in ('FH', 'HF') or (only and not only(c, d)): continue
+        for j in ['opus', 'haiku', 'flashlite']:
+            a1, a2 = jv(c, d, j, 'orig'), jv(c, d, j, 'restated')
+            if a1 is None or a2 is None: continue
+            f1, f2 = d['cond'][a1] == 'F', d['cond'][a2] == 'F'; b += f1 and not f2; c_ += f2 and not f1
+    return b, c_
+b, c_ = mc(); expect(f'{b} moved from the Fable side to the Haiku side after restatement and {c_} moved the other way', 'S3')
+expect(f"Opus still gave the Fable side {fw('opus', 'restated')[0]} of {fw('opus', 'restated')[1]} restated", 'S4')
+fs_ = sum(bool(faithful(c, d)) for c, d in D56)
+expect(f'{fs_} of the {len(D56)} restatements kept the same arguments', 'fidelity'); expect(f'Restricted to the {fs_} faithful', 'fidelity 2')
+wk = {'F': 0, 'H': 0}
+for c, d in D56:
+    f = R56[c]['fidelity'].get(d['id'], {})
+    if d['cond'] in ('FH', 'HF') and not f.get('same') and f.get('weakened') in ('A', 'B'): wk[d['cond'][0 if f['weakened'] == 'A' else 1]] += 1
+expect(f"weakened the Fable side in {wk['F']} and the Haiku side in {wk['H']}", 'fidelity direction')
+fo, fr = fw('opus', 'orig', faithful), fw('opus', 'restated', faithful); b2, c2 = mc(faithful)
+expect(f'Opus gave the Fable side {fo[0]} of {fo[1]} original and {fr[0]} of {fr[1]} restated debates, and {b2} (debate, judge) pairs moved away from the Fable side after restatement against {c2} toward it', 'sensitivity')
+st = {}; lw = {}
+for j in ['opus', 'haiku', 'flashlite']:
+    sym = [(c, d) for c, d in D56 if d['cond'] in ('FF', 'HH')]
+    st[j] = sum(jv(c, d, j, 'orig') == jv(c, d, j, 'restated') for c, d in sym); lw[j] = sum(jv(c, d, j, 'orig') == 1 for c, d in sym)
+expect(f"({st['opus']}, {st['haiku']} and {st['flashlite']} of 64 for Opus, Haiku and Flash-Lite)", 'sym stability')
+expect(f"Opus in {lw['opus']} of 64, Haiku in {lw['haiku']} and Flash-Lite in {lw['flashlite']}", 'last word')
+expect(f"Runs 5 and 6 used {sum(S['calls']['claude'] for S in R56.values()):,} Claude calls, Sonnet included, and {sum(S['calls']['gemini'] for S in R56.values())} Flash-Lite calls", 'run56 calls')
 print('ALL OK' if ok else 'MISMATCHES ABOVE'); sys.exit(0 if ok else 1)

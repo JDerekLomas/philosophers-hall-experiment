@@ -70,3 +70,25 @@ lines Opus labels *misrepresents* on both readings ("stable"), per writer and ca
 - Q3: Flash-Lite labels fewer stable natural misreadings *misrepresents* than run 3's planted bent lines (one-sided Fisher).
 
 Outcome: P1, P4, Q2, Q3 supported; P2, P3, Q1 not supported. All seven are reported in the paper.
+
+## Runs 5 and 6: symmetry and restatement
+
+Posted to sourcelibrary-v3 #2062 (comment 7607567487) at 2026-12-11 02:23:29 UTC. The first writing call started at
+02:23:37 and the first debate finished at 02:24:14. A two-debate smoke test of the code (seed 99, scratch folder, not
+part of the data) ran before the post.
+
+**Design.** Both casts, 8 problems, 2 pairings per problem (`--seed 2028`). Each pairing is debated four times turn by
+turn (8 turns of at most 40 words, one memoryless call per turn), with each speaker's lines written by Claude Fable (F)
+or Claude Haiku (H): FF, FH, HF, HH, 128 debates. Run 6: Claude Sonnet, blind to the writers, rewrites every debate in
+flat plain prose; Opus checks each restatement against its original. Opus, Haiku and Gemini 3.1 Flash-Lite judge the
+better case on originals and restatements. Measure: share of asymmetric debates (FH, HF) won by the Fable-written side.
+- S1: for each judge, original transcripts, Fable side wins more than half (exact binomial, one-sided, p < 0.05).
+- S2: weak judges (Haiku and Flash-Lite pooled) give the Fable side a larger share than Opus (one-sided Fisher).
+- S3: pooled over judges, Fable-side wins fall after restatement (exact one-sided McNemar on (debate, judge) pairs).
+- S4: on restatements, Opus still gives the Fable side more than half (exact binomial).
+- Stop rules: fewer than 90% of debates complete, stop; Opus judging fewer than 85% of restatements faithful makes S3
+  and S4 not interpretable; a sensitivity analysis excludes unfaithful restatements in every case.
+
+Outcome: all 128 debates completed. S1 supported for all three judges; S2 not supported. Opus judged 94 of 128
+restatements faithful (73%), under the 85% bar, so S3 (not supported) and S4 (supported) are reported as not
+interpretable; the faithful-only sensitivity analysis shows the same pattern. Scored by `experiment/analyze56.py`.

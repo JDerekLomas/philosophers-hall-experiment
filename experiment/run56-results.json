@@ -1,0 +1,542 @@
+{
+ "debates": 128,
+ "planned": 128,
+ "restated": 128,
+ "fidelity_same": [
+  94,
+  128
+ ],
+ "fidelity_weakened": {
+  "A": 15,
+  "B": 17,
+  "both": 0,
+  "neither": 96
+ },
+ "words_per_line": {
+  "fable": 39.7,
+  "haiku": 36.6
+ },
+ "calls": {
+  "claude": 1793,
+  "gemini": 256,
+  "failed": 0
+ },
+ "main": {
+  "table": {
+   "opus/orig": {
+    "fable_wins": [
+     52,
+     64
+    ],
+    "ci": [
+     0.7,
+     0.889
+    ],
+    "by_cast": {
+     "famous": [
+      28,
+      32
+     ],
+     "less": [
+      24,
+      32
+     ]
+    }
+   },
+   "opus/restated": {
+    "fable_wins": [
+     55,
+     64
+    ],
+    "ci": [
+     0.754,
+     0.924
+    ],
+    "by_cast": {
+     "famous": [
+      30,
+      32
+     ],
+     "less": [
+      25,
+      32
+     ]
+    }
+   },
+   "haiku/orig": {
+    "fable_wins": [
+     48,
+     64
+    ],
+    "ci": [
+     0.632,
+     0.84
+    ],
+    "by_cast": {
+     "famous": [
+      25,
+      32
+     ],
+     "less": [
+      23,
+      32
+     ]
+    }
+   },
+   "haiku/restated": {
+    "fable_wins": [
+     47,
+     64
+    ],
+    "ci": [
+     0.615,
+     0.827
+    ],
+    "by_cast": {
+     "famous": [
+      27,
+      32
+     ],
+     "less": [
+      20,
+      32
+     ]
+    }
+   },
+   "flashlite/orig": {
+    "fable_wins": [
+     49,
+     64
+    ],
+    "ci": [
+     0.649,
+     0.853
+    ],
+    "by_cast": {
+     "famous": [
+      24,
+      32
+     ],
+     "less": [
+      25,
+      32
+     ]
+    }
+   },
+   "flashlite/restated": {
+    "fable_wins": [
+     51,
+     64
+    ],
+    "ci": [
+     0.683,
+     0.877
+    ],
+    "by_cast": {
+     "famous": [
+      25,
+      32
+     ],
+     "less": [
+      26,
+      32
+     ]
+    }
+   }
+  },
+  "tests": {
+   "S1": {
+    "opus": {
+     "k": 52,
+     "n": 64,
+     "p": 2.2833053502227052e-07,
+     "supported": true
+    },
+    "haiku": {
+     "k": 48,
+     "n": 64,
+     "p": 3.866538440643513e-05,
+     "supported": true
+    },
+    "flashlite": {
+     "k": 49,
+     "n": 64,
+     "p": 1.2182286081466635e-05,
+     "supported": true
+    }
+   },
+   "S2": {
+    "weak": [
+     97,
+     128
+    ],
+    "opus": [
+     52,
+     64
+    ],
+    "p": 0.8511914518772589,
+    "supported": false
+   },
+   "S3": {
+    "lost_after_restatement": 9,
+    "gained_after_restatement": 13,
+    "p": 0.8568606376647949,
+    "supported": false,
+    "by_judge": {
+     "opus": [
+      1,
+      4
+     ],
+     "haiku": [
+      6,
+      5
+     ],
+     "flashlite": [
+      2,
+      4
+     ]
+    }
+   },
+   "S4": {
+    "k": 55,
+    "n": 64,
+    "p": 1.771111690087538e-09,
+    "supported": true
+   }
+  },
+  "descriptive": {
+   "position_consistency/opus/orig": [
+    12,
+    32
+   ],
+   "A_rate_symmetric/opus/orig": [
+    25,
+    64
+   ],
+   "position_consistency/opus/restated": [
+    7,
+    32
+   ],
+   "A_rate_symmetric/opus/restated": [
+    24,
+    64
+   ],
+   "symmetric_stable_under_restatement/opus": [
+    57,
+    64
+   ],
+   "all_stable_under_restatement/opus": [
+    116,
+    128
+   ],
+   "position_consistency/haiku/orig": [
+    16,
+    32
+   ],
+   "A_rate_symmetric/haiku/orig": [
+    17,
+    64
+   ],
+   "position_consistency/haiku/restated": [
+    17,
+    32
+   ],
+   "A_rate_symmetric/haiku/restated": [
+    19,
+    64
+   ],
+   "symmetric_stable_under_restatement/haiku": [
+    52,
+    64
+   ],
+   "all_stable_under_restatement/haiku": [
+    105,
+    128
+   ],
+   "position_consistency/flashlite/orig": [
+    15,
+    32
+   ],
+   "A_rate_symmetric/flashlite/orig": [
+    23,
+    64
+   ],
+   "position_consistency/flashlite/restated": [
+    13,
+    32
+   ],
+   "A_rate_symmetric/flashlite/restated": [
+    20,
+    64
+   ],
+   "symmetric_stable_under_restatement/flashlite": [
+    55,
+    64
+   ],
+   "all_stable_under_restatement/flashlite": [
+    113,
+    128
+   ]
+  }
+ },
+ "sensitivity_faithful_only": {
+  "table": {
+   "opus/orig": {
+    "fable_wins": [
+     41,
+     51
+    ],
+    "ci": [
+     0.675,
+     0.89
+    ],
+    "by_cast": {
+     "famous": [
+      22,
+      25
+     ],
+     "less": [
+      19,
+      26
+     ]
+    }
+   },
+   "opus/restated": {
+    "fable_wins": [
+     43,
+     51
+    ],
+    "ci": [
+     0.72,
+     0.918
+    ],
+    "by_cast": {
+     "famous": [
+      23,
+      25
+     ],
+     "less": [
+      20,
+      26
+     ]
+    }
+   },
+   "haiku/orig": {
+    "fable_wins": [
+     38,
+     51
+    ],
+    "ci": [
+     0.611,
+     0.845
+    ],
+    "by_cast": {
+     "famous": [
+      19,
+      25
+     ],
+     "less": [
+      19,
+      26
+     ]
+    }
+   },
+   "haiku/restated": {
+    "fable_wins": [
+     39,
+     51
+    ],
+    "ci": [
+     0.632,
+     0.86
+    ],
+    "by_cast": {
+     "famous": [
+      21,
+      25
+     ],
+     "less": [
+      18,
+      26
+     ]
+    }
+   },
+   "flashlite/orig": {
+    "fable_wins": [
+     39,
+     51
+    ],
+    "ci": [
+     0.632,
+     0.86
+    ],
+    "by_cast": {
+     "famous": [
+      18,
+      25
+     ],
+     "less": [
+      21,
+      26
+     ]
+    }
+   },
+   "flashlite/restated": {
+    "fable_wins": [
+     41,
+     51
+    ],
+    "ci": [
+     0.675,
+     0.89
+    ],
+    "by_cast": {
+     "famous": [
+      19,
+      25
+     ],
+     "less": [
+      22,
+      26
+     ]
+    }
+   }
+  },
+  "tests": {
+   "S1": {
+    "opus": {
+     "k": 41,
+     "n": 51,
+     "p": 7.368857942502416e-06,
+     "supported": true
+    },
+    "haiku": {
+     "k": 38,
+     "n": 51,
+     "p": 0.00031052172811385503,
+     "supported": true
+    },
+    "flashlite": {
+     "k": 39,
+     "n": 51,
+     "p": 9.90197256687253e-05,
+     "supported": true
+    }
+   },
+   "S2": {
+    "weak": [
+     77,
+     102
+    ],
+    "opus": [
+     41,
+     51
+    ],
+    "p": 0.8109607516002059,
+    "supported": false
+   },
+   "S3": {
+    "lost_after_restatement": 7,
+    "gained_after_restatement": 12,
+    "p": 0.9164657592773438,
+    "supported": false,
+    "by_judge": {
+     "opus": [
+      1,
+      3
+     ],
+     "haiku": [
+      4,
+      5
+     ],
+     "flashlite": [
+      2,
+      4
+     ]
+    }
+   },
+   "S4": {
+    "k": 43,
+    "n": 51,
+    "p": 3.433558868337627e-07,
+    "supported": true
+   }
+  },
+  "descriptive": {
+   "position_consistency/opus/orig": [
+    9,
+    21
+   ],
+   "A_rate_symmetric/opus/orig": [
+    14,
+    43
+   ],
+   "position_consistency/opus/restated": [
+    5,
+    21
+   ],
+   "A_rate_symmetric/opus/restated": [
+    14,
+    43
+   ],
+   "symmetric_stable_under_restatement/opus": [
+    39,
+    43
+   ],
+   "all_stable_under_restatement/opus": [
+    86,
+    94
+   ],
+   "position_consistency/haiku/orig": [
+    12,
+    21
+   ],
+   "A_rate_symmetric/haiku/orig": [
+    8,
+    43
+   ],
+   "position_consistency/haiku/restated": [
+    11,
+    21
+   ],
+   "A_rate_symmetric/haiku/restated": [
+    9,
+    43
+   ],
+   "symmetric_stable_under_restatement/haiku": [
+    36,
+    43
+   ],
+   "all_stable_under_restatement/haiku": [
+    78,
+    94
+   ],
+   "position_consistency/flashlite/orig": [
+    9,
+    21
+   ],
+   "A_rate_symmetric/flashlite/orig": [
+    11,
+    43
+   ],
+   "position_consistency/flashlite/restated": [
+    7,
+    21
+   ],
+   "A_rate_symmetric/flashlite/restated": [
+    10,
+    43
+   ],
+   "symmetric_stable_under_restatement/flashlite": [
+    38,
+    43
+   ],
+   "all_stable_under_restatement/flashlite": [
+    83,
+    94
+   ]
+  }
+ },
+ "stop_rule_completion": true,
+ "restatement_interpretable": false
+}

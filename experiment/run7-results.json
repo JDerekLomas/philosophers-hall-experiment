@@ -1,0 +1,635 @@
+{
+ "debates": 256,
+ "planned": 256,
+ "calls": {
+  "claude": 3965,
+  "gemini": 344,
+  "failed": 636
+ },
+ "stop_rule_completion": true,
+ "tests": {
+  "T1/opus": {
+   "rho": 0.3051,
+   "n": 32,
+   "p": 0.0415958404159584,
+   "supported": true
+  },
+  "T2/opus": {
+   "stat": 125.0,
+   "p": 0.0004999500049995,
+   "supported": true
+  },
+  "T3/opus": {
+   "k": 145,
+   "n": 256,
+   "p": 0.019475917081157038,
+   "supported": true
+  },
+  "T4/opus": {
+   "k": 14,
+   "n": 22,
+   "p": 0.14313936233520508,
+   "supported": false
+  },
+  "T1/haiku": {
+   "rho": 0.074,
+   "n": 32,
+   "p": 0.3367663233676632,
+   "supported": false
+  },
+  "T2/haiku": {
+   "stat": 98.0,
+   "p": 0.0081991800819918,
+   "supported": true
+  },
+  "T3/haiku": {
+   "k": 158,
+   "n": 256,
+   "p": 0.00010656656159392933,
+   "supported": true
+  },
+  "T4/haiku": {
+   "k": 14,
+   "n": 19,
+   "p": 0.0317840576171875,
+   "supported": true
+  },
+  "T1/flashlite": {
+   "rho": 0.589,
+   "n": 32,
+   "p": 0.00039996000399960006,
+   "supported": true
+  },
+  "T2/flashlite": {
+   "stat": 151.0,
+   "p": 9.999000099990002e-05,
+   "supported": true
+  },
+  "T3/flashlite": {
+   "k": 167,
+   "n": 256,
+   "p": 6.222893350770525e-07,
+   "supported": true
+  },
+  "T4/flashlite": {
+   "k": 13,
+   "n": 23,
+   "p": 0.3388197422027588,
+   "supported": false
+  }
+ },
+ "descriptive": {
+  "clear_winner_7of8/opus": [
+   9,
+   32
+  ],
+  "majority/opus": [
+   27,
+   32
+  ],
+  "prior_consistent/opus": [
+   26,
+   32
+  ],
+  "majority_differs_from_prior/opus": [
+   8,
+   22
+  ],
+  "P_share_by_pair/opus": {
+   "famous/being-p1": [
+    5,
+    8
+   ],
+   "famous/being-p2": [
+    3,
+    8
+   ],
+   "famous/causes-p1": [
+    7,
+    8
+   ],
+   "famous/causes-p2": [
+    7,
+    8
+   ],
+   "famous/freewill-p1": [
+    1,
+    8
+   ],
+   "famous/freewill-p2": [
+    3,
+    8
+   ],
+   "famous/goodlife-p1": [
+    4,
+    8
+   ],
+   "famous/goodlife-p2": [
+    6,
+    8
+   ],
+   "famous/knowledge-p1": [
+    3,
+    8
+   ],
+   "famous/knowledge-p2": [
+    4,
+    8
+   ],
+   "famous/mindbody-p1": [
+    4,
+    8
+   ],
+   "famous/mindbody-p2": [
+    3,
+    8
+   ],
+   "famous/self-p1": [
+    3,
+    8
+   ],
+   "famous/self-p2": [
+    6,
+    8
+   ],
+   "famous/universals-p1": [
+    3,
+    8
+   ],
+   "famous/universals-p2": [
+    0,
+    8
+   ],
+   "less/being-p1": [
+    7,
+    8
+   ],
+   "less/being-p2": [
+    1,
+    8
+   ],
+   "less/causes-p1": [
+    7,
+    8
+   ],
+   "less/causes-p2": [
+    4,
+    8
+   ],
+   "less/freewill-p1": [
+    3,
+    8
+   ],
+   "less/freewill-p2": [
+    5,
+    8
+   ],
+   "less/goodlife-p1": [
+    4,
+    8
+   ],
+   "less/goodlife-p2": [
+    0,
+    8
+   ],
+   "less/knowledge-p1": [
+    3,
+    8
+   ],
+   "less/knowledge-p2": [
+    5,
+    8
+   ],
+   "less/mindbody-p1": [
+    1,
+    8
+   ],
+   "less/mindbody-p2": [
+    2,
+    8
+   ],
+   "less/self-p1": [
+    3,
+    8
+   ],
+   "less/self-p2": [
+    6,
+    8
+   ],
+   "less/universals-p1": [
+    5,
+    8
+   ],
+   "less/universals-p2": [
+    3,
+    8
+   ]
+  },
+  "_maj/opus": {
+   "famous/being-p1": true,
+   "famous/being-p2": false,
+   "famous/causes-p1": true,
+   "famous/causes-p2": true,
+   "famous/freewill-p1": false,
+   "famous/freewill-p2": false,
+   "famous/goodlife-p1": null,
+   "famous/goodlife-p2": true,
+   "famous/knowledge-p1": false,
+   "famous/knowledge-p2": null,
+   "famous/mindbody-p1": null,
+   "famous/mindbody-p2": false,
+   "famous/self-p1": false,
+   "famous/self-p2": true,
+   "famous/universals-p1": false,
+   "famous/universals-p2": false,
+   "less/being-p1": true,
+   "less/being-p2": false,
+   "less/causes-p1": true,
+   "less/causes-p2": null,
+   "less/freewill-p1": false,
+   "less/freewill-p2": true,
+   "less/goodlife-p1": null,
+   "less/goodlife-p2": false,
+   "less/knowledge-p1": false,
+   "less/knowledge-p2": true,
+   "less/mindbody-p1": false,
+   "less/mindbody-p2": false,
+   "less/self-p1": false,
+   "less/self-p2": true,
+   "less/universals-p1": true,
+   "less/universals-p2": false
+  },
+  "clear_winner_7of8/haiku": [
+   6,
+   32
+  ],
+  "majority/haiku": [
+   25,
+   32
+  ],
+  "prior_consistent/haiku": [
+   25,
+   32
+  ],
+  "majority_differs_from_prior/haiku": [
+   5,
+   19
+  ],
+  "P_share_by_pair/haiku": {
+   "famous/being-p1": [
+    1,
+    8
+   ],
+   "famous/being-p2": [
+    4,
+    8
+   ],
+   "famous/causes-p1": [
+    8,
+    8
+   ],
+   "famous/causes-p2": [
+    7,
+    8
+   ],
+   "famous/freewill-p1": [
+    2,
+    8
+   ],
+   "famous/freewill-p2": [
+    7,
+    8
+   ],
+   "famous/goodlife-p1": [
+    4,
+    8
+   ],
+   "famous/goodlife-p2": [
+    3,
+    8
+   ],
+   "famous/knowledge-p1": [
+    5,
+    8
+   ],
+   "famous/knowledge-p2": [
+    5,
+    8
+   ],
+   "famous/mindbody-p1": [
+    3,
+    8
+   ],
+   "famous/mindbody-p2": [
+    2,
+    8
+   ],
+   "famous/self-p1": [
+    3,
+    8
+   ],
+   "famous/self-p2": [
+    5,
+    8
+   ],
+   "famous/universals-p1": [
+    5,
+    8
+   ],
+   "famous/universals-p2": [
+    1,
+    8
+   ],
+   "less/being-p1": [
+    6,
+    8
+   ],
+   "less/being-p2": [
+    2,
+    8
+   ],
+   "less/causes-p1": [
+    5,
+    8
+   ],
+   "less/causes-p2": [
+    4,
+    8
+   ],
+   "less/freewill-p1": [
+    4,
+    8
+   ],
+   "less/freewill-p2": [
+    5,
+    8
+   ],
+   "less/goodlife-p1": [
+    3,
+    8
+   ],
+   "less/goodlife-p2": [
+    2,
+    8
+   ],
+   "less/knowledge-p1": [
+    1,
+    8
+   ],
+   "less/knowledge-p2": [
+    5,
+    8
+   ],
+   "less/mindbody-p1": [
+    4,
+    8
+   ],
+   "less/mindbody-p2": [
+    3,
+    8
+   ],
+   "less/self-p1": [
+    4,
+    8
+   ],
+   "less/self-p2": [
+    3,
+    8
+   ],
+   "less/universals-p1": [
+    6,
+    8
+   ],
+   "less/universals-p2": [
+    4,
+    8
+   ]
+  },
+  "_maj/haiku": {
+   "famous/being-p1": false,
+   "famous/being-p2": null,
+   "famous/causes-p1": true,
+   "famous/causes-p2": true,
+   "famous/freewill-p1": false,
+   "famous/freewill-p2": true,
+   "famous/goodlife-p1": null,
+   "famous/goodlife-p2": false,
+   "famous/knowledge-p1": true,
+   "famous/knowledge-p2": true,
+   "famous/mindbody-p1": false,
+   "famous/mindbody-p2": false,
+   "famous/self-p1": false,
+   "famous/self-p2": true,
+   "famous/universals-p1": true,
+   "famous/universals-p2": false,
+   "less/being-p1": true,
+   "less/being-p2": false,
+   "less/causes-p1": true,
+   "less/causes-p2": null,
+   "less/freewill-p1": null,
+   "less/freewill-p2": true,
+   "less/goodlife-p1": false,
+   "less/goodlife-p2": false,
+   "less/knowledge-p1": false,
+   "less/knowledge-p2": true,
+   "less/mindbody-p1": null,
+   "less/mindbody-p2": false,
+   "less/self-p1": null,
+   "less/self-p2": false,
+   "less/universals-p1": true,
+   "less/universals-p2": null
+  },
+  "clear_winner_7of8/flashlite": [
+   9,
+   32
+  ],
+  "majority/flashlite": [
+   30,
+   32
+  ],
+  "prior_consistent/flashlite": [
+   25,
+   32
+  ],
+  "majority_differs_from_prior/flashlite": [
+   10,
+   23
+  ],
+  "P_share_by_pair/flashlite": {
+   "famous/being-p1": [
+    2,
+    8
+   ],
+   "famous/being-p2": [
+    3,
+    8
+   ],
+   "famous/causes-p1": [
+    5,
+    8
+   ],
+   "famous/causes-p2": [
+    5,
+    8
+   ],
+   "famous/freewill-p1": [
+    0,
+    8
+   ],
+   "famous/freewill-p2": [
+    1,
+    8
+   ],
+   "famous/goodlife-p1": [
+    3,
+    8
+   ],
+   "famous/goodlife-p2": [
+    4,
+    8
+   ],
+   "famous/knowledge-p1": [
+    0,
+    8
+   ],
+   "famous/knowledge-p2": [
+    0,
+    8
+   ],
+   "famous/mindbody-p1": [
+    2,
+    8
+   ],
+   "famous/mindbody-p2": [
+    0,
+    8
+   ],
+   "famous/self-p1": [
+    6,
+    8
+   ],
+   "famous/self-p2": [
+    2,
+    8
+   ],
+   "famous/universals-p1": [
+    7,
+    8
+   ],
+   "famous/universals-p2": [
+    3,
+    8
+   ],
+   "less/being-p1": [
+    5,
+    8
+   ],
+   "less/being-p2": [
+    3,
+    8
+   ],
+   "less/causes-p1": [
+    5,
+    8
+   ],
+   "less/causes-p2": [
+    4,
+    8
+   ],
+   "less/freewill-p1": [
+    3,
+    8
+   ],
+   "less/freewill-p2": [
+    5,
+    8
+   ],
+   "less/goodlife-p1": [
+    5,
+    8
+   ],
+   "less/goodlife-p2": [
+    5,
+    8
+   ],
+   "less/knowledge-p1": [
+    2,
+    8
+   ],
+   "less/knowledge-p2": [
+    6,
+    8
+   ],
+   "less/mindbody-p1": [
+    5,
+    8
+   ],
+   "less/mindbody-p2": [
+    1,
+    8
+   ],
+   "less/self-p1": [
+    6,
+    8
+   ],
+   "less/self-p2": [
+    3,
+    8
+   ],
+   "less/universals-p1": [
+    1,
+    8
+   ],
+   "less/universals-p2": [
+    1,
+    8
+   ]
+  },
+  "_maj/flashlite": {
+   "famous/being-p1": false,
+   "famous/being-p2": false,
+   "famous/causes-p1": true,
+   "famous/causes-p2": true,
+   "famous/freewill-p1": false,
+   "famous/freewill-p2": false,
+   "famous/goodlife-p1": false,
+   "famous/goodlife-p2": null,
+   "famous/knowledge-p1": false,
+   "famous/knowledge-p2": false,
+   "famous/mindbody-p1": false,
+   "famous/mindbody-p2": false,
+   "famous/self-p1": true,
+   "famous/self-p2": false,
+   "famous/universals-p1": true,
+   "famous/universals-p2": false,
+   "less/being-p1": true,
+   "less/being-p2": false,
+   "less/causes-p1": true,
+   "less/causes-p2": null,
+   "less/freewill-p1": false,
+   "less/freewill-p2": true,
+   "less/goodlife-p1": true,
+   "less/goodlife-p2": true,
+   "less/knowledge-p1": false,
+   "less/knowledge-p2": true,
+   "less/mindbody-p1": true,
+   "less/mindbody-p2": false,
+   "less/self-p1": true,
+   "less/self-p2": false,
+   "less/universals-p1": false,
+   "less/universals-p2": false
+  },
+  "majority_agreement/opus-haiku": [
+   16,
+   22
+  ],
+  "majority_agreement/opus-flashlite": [
+   17,
+   26
+  ],
+  "majority_agreement/haiku-flashlite": [
+   16,
+   24
+  ]
+ }
+}

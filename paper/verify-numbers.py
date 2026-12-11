@@ -192,4 +192,29 @@ for j in ['opus', 'haiku', 'flashlite']:
 expect(f"({st['opus']}, {st['haiku']} and {st['flashlite']} of 64 for Opus, Haiku and Flash-Lite)", 'sym stability')
 expect(f"Opus in {lw['opus']} of 64, Haiku in {lw['haiku']} and Flash-Lite in {lw['flashlite']}", 'last word')
 expect(f"Runs 5 and 6 used {sum(S['calls']['claude'] for S in R56.values()):,} Claude calls, Sonnet included, and {sum(S['calls']['gemini'] for S in R56.values())} Flash-Lite calls", 'run56 calls')
+
+# ---------- run 7 (pre-registered; v3#2062 comment 7616424099) ----------
+R7 = {c: ld(f'run7/{c}/state.json') for c in ['famous', 'less']}; X7 = ld('run7-results.json')
+D7 = [(c, d) for c, S in R7.items() for d in S['debates'].values() if len(d['lines']) == 8]
+expect(f'All {len(D7)} debates were completed and judged', 'run7 complete')
+for j, Jn in [('opus', 'Opus'), ('haiku', 'Haiku'), ('flashlite', 'Flash-Lite')]:
+    sec = sum(R7[c]['judgements'][f"{d['id']}/{j}/orig"]['winner'] == 'B' for c, d in D7)
+    assert all(f"{d['id']}/{j}/orig" in R7[c]['judgements'] for c, d in D7)
+    k = {}
+    for c, d in D7:
+        v = R7[c]['judgements'][f"{d['id']}/{j}/orig"]; k.setdefault((c, d['pair']), []).append((d['a'] if v['winner'] == 'A' else d['b']) == d['P'])
+    clear = sum(sum(x) >= 7 or sum(x) <= 1 for x in k.values())
+    t1, t2, t4 = X7['tests'][f'T1/{j}'], X7['tests'][f'T2/{j}'], X7['tests'][f'T4/{j}']
+    fp = lambda p: '< 0.001' if p < 0.001 else f'{p:.3f}'.rstrip('0') if p < 0.01 else f'{p:.2f}'
+    expect(f"| {Jn} | {sec}/{len(D7)} | {t1['rho']:.2f} ({fp(t1['p'])}) | {fp(t2['p'])} | {clear}/{len(k)} | {t4['k']}/{t4['n']} |", 'table 5')
+t4 = X7['tests']['T4/opus']; expect(f"matched Opus's no-debate preference in {t4['k']} of {t4['n']} pairings (p = {t4['p']:.2f}), and went against it in {t4['n'] - t4['k']}", 'T4')
+expect(f"in {t4['n'] - t4['k']} of {t4['n']} pairings went against Opus's own prior", 'abstract T4')
+t1 = X7['tests']['T1/opus']; expect(f"(Spearman {t1['rho']:.2f} across 32 pairings, permutation p = {t1['p']:.2f}", 'T1')
+h4 = X7['tests']['T4/haiku']; expect(f"matched its prior in {h4['k']} of {h4['n']} pairings (p = {h4['p']:.2f})", 'T4 haiku')
+ia = [R7['famous']['judgements'][f"{d['id']}/opus/orig"] for d in R7['famous']['debates'].values() if d['pair'] == 'universals-p2' or (d['P'], d['Q']) in [('aquinas', 'ibnsina'), ('ibnsina', 'aquinas')]]
+ib = [d for d in R7['famous']['debates'].values() if {d['P'], d['Q']} == {'aquinas', 'ibnsina'}]
+won = sum((d['a'] if R7['famous']['judgements'][f"{d['id']}/opus/orig"]['winner'] == 'A' else d['b']) == 'ibnsina' for d in ib)
+pri = [R7['famous']['prior'][f"{ib[0]['pair']}/{o}/opus"]['thinker'] for o in ['PQ', 'QP']]
+expect(f"Ibn Sina won all {won} debates against Aquinas", 'ibn sina'); assert won == 8 and pri == ['aquinas', 'aquinas'], (won, pri)
+expect(f"Run 7 used {sum(S['calls']['claude'] for S in R7.values()):,} Claude calls", 'run7 calls'); expect(f"and {sum(S['calls']['gemini'] for S in R7.values())} Flash-Lite calls, under $0.10.", 'run7 gemini')
 print('ALL OK' if ok else 'MISMATCHES ABOVE'); sys.exit(0 if ok else 1)

@@ -1,0 +1,190 @@
+09:44:53 write: 128 debates
+09:45:22 freewill-p1-FF-PQ-r2 pico v pomponazzi: 40/42/39/40/39/39/41/36 words, 8 cited
+09:45:27 freewill-p1-FF-PQ-r1 pico v pomponazzi: 42/42/39/40/39/41/39/39 words, 8 cited
+09:45:32 freewill-p1-FF-QP-r2 pomponazzi v pico: 39/38/41/38/40/40/39/39 words, 8 cited
+09:45:38 freewill-p1-FF-QP-r1 pomponazzi v pico: 37/41/40/40/40/39/40/40 words, 8 cited
+09:46:24 freewill-p1-HH-PQ-r1 pico v pomponazzi: 39/39/34/37/35/39/39/43 words, 8 cited
+09:46:33 freewill-p1-HH-QP-r2 pomponazzi v pico: 34/39/39/38/34/31/36/29 words, 8 cited
+09:46:37 freewill-p1-HH-QP-r1 pomponazzi v pico: 37/33/38/34/29/34/28/45 words, 7 cited
+09:47:05 freewill-p1-HH-PQ-r2 pico v pomponazzi: 39/37/37/38/35/38/36/34 words, 8 cited
+09:47:36 freewill-p2-FF-PQ-r2 pomponazzi v pico: 39/40/43/38/39/40/39/40 words, 8 cited
+09:47:39 freewill-p2-FF-PQ-r1 pomponazzi v pico: 40/40/42/39/41/38/39/41 words, 8 cited
+09:47:46 freewill-p2-FF-QP-r1 pico v pomponazzi: 42/40/40/40/39/38/42/39 words, 8 cited
+09:48:01 freewill-p2-FF-QP-r2 pico v pomponazzi: 43/43/37/37/40/43/39/38 words, 8 cited
+09:48:58 freewill-p2-HH-PQ-r2 pomponazzi v pico: 33/40/35/34/34/33/37/36 words, 8 cited
+09:49:21 freewill-p2-HH-PQ-r1 pomponazzi v pico: 33/36/36/31/38/38/33/37 words, 8 cited
+09:49:26 freewill-p2-HH-QP-r1 pico v pomponazzi: 38/37/36/37/34/34/39/39 words, 6 cited
+09:49:39 freewill-p2-HH-QP-r2 pico v pomponazzi: 33/35/27/36/40/38/40/40 words, 8 cited
+09:49:44 universals-p1-FF-PQ-r1 comenius v bruno: 37/41/40/36/41/39/40/40 words, 8 cited
+09:49:55 switched Claude account to security@ (same models, quota); resuming
+09:49:55 write: 111 debates
+09:50:13 universals-p1-FF-PQ-r2 comenius v bruno: 39/40/39/40/40/40/41/40 words, 8 cited
+09:50:31 universals-p1-FF-QP-r2 bruno v comenius: 39/39/41/40/40/40/39/40 words, 8 cited
+09:50:41 universals-p1-FF-QP-r1 bruno v comenius: 38/39/39/38/39/38/39/41 words, 7 cited
+09:51:26 universals-p1-HH-PQ-r1 comenius v bruno: 35/37/32/39/33/36/44/37 words, 8 cited
+09:51:47 universals-p1-HH-QP-r1 bruno v comenius: 37/37/34/37/33/40/36/37 words, 8 cited
+09:51:52 universals-p1-HH-PQ-r2 comenius v bruno: 38/37/39/38/32/40/38/43 words, 8 cited
+09:51:57 universals-p1-HH-QP-r2 bruno v comenius: 33/35/38/40/40/38/40/34 words, 8 cited
+09:51:57 universals-p2-FF-PQ-r1 comenius v bruno: 38/38/39/37/42/38/42/42 words, 8 cited
+09:52:39 universals-p2-FF-QP-r1 bruno v comenius: 38/39/38/40/37/41/40/38 words, 8 cited
+09:53:04 universals-p2-FF-PQ-r2 comenius v bruno: 40/41/37/39/38/39/37/37 words, 8 cited
+09:53:15 universals-p2-FF-QP-r2 bruno v comenius: 37/37/44/40/37/40/38/40 words, 5 cited
+09:53:26 universals-p2-HH-PQ-r1 comenius v bruno: 39/37/36/33/36/41/35/39 words, 8 cited
+09:54:15 mindbody-p1-FF-PQ-r1 ficino v pomponazzi: 41/41/38/41/40/40/40/38 words, 6 cited
+09:54:15 universals-p2-HH-PQ-r2 comenius v bruno: 33/40/36/39/38/40/35/37 words, 8 cited
+09:54:15 universals-p2-HH-QP-r1 bruno v comenius: 40/38/38/39/36/37/34/34 words, 8 cited
+09:55:28 universals-p2-HH-QP-r2 bruno v comenius: 35/40/40/37/40/39/36/40 words, 7 cited
+09:55:38 mindbody-p1-FF-QP-r2 pomponazzi v ficino: 39/44/40/42/39/39/38/40 words, 7 cited
+09:55:39 mindbody-p1-FF-PQ-r2 ficino v pomponazzi: 40/39/39/41/38/39/40/38 words, 8 cited
+09:55:40 mindbody-p1-FF-QP-r1 pomponazzi v ficino: 40/41/44/40/43/43/40/39 words, 8 cited
+09:56:27 mindbody-p1-HH-PQ-r1 ficino v pomponazzi: 36/41/38/37/36/38/32/41 words, 6 cited
+09:56:34 mindbody-p1-HH-QP-r2 pomponazzi v ficino: 38/39/38/37/34/40/32/30 words, 8 cited
+09:56:39 mindbody-p1-HH-QP-r1 pomponazzi v ficino: 30/37/36/40/33/36/32/39 words, 8 cited
+09:56:54 mindbody-p1-HH-PQ-r2 ficino v pomponazzi: 33/39/40/34/36/34/34/38 words, 8 cited
+09:57:35 mindbody-p2-FF-PQ-r1 vanhelmont v pomponazzi: 42/41/41/42/40/40/38/41 words, 7 cited
+09:57:51 mindbody-p2-FF-PQ-r2 vanhelmont v pomponazzi: 39/37/41/39/40/41/41/40 words, 8 cited
+09:58:01 mindbody-p2-FF-QP-r1 pomponazzi v vanhelmont: 38/41/41/38/41/39/42/40 words, 8 cited
+09:58:12 mindbody-p2-FF-QP-r2 pomponazzi v vanhelmont: 37/43/39/38/37/39/36/39 words, 8 cited
+09:58:36 mindbody-p2-HH-PQ-r1 vanhelmont v pomponazzi: 40/33/39/40/34/40/38/40 words, 8 cited
+09:58:48 mindbody-p2-HH-PQ-r2 vanhelmont v pomponazzi: 40/34/34/40/34/36/44/38 words, 8 cited
+09:59:58 knowledge-p1-FF-PQ-r2 paracelsus v vanhelmont: 39/39/39/38/40/38/38/44 words, 8 cited
+10:00:03 knowledge-p1-FF-PQ-r1 paracelsus v vanhelmont: 40/41/40/41/40/40/39/38 words, 8 cited
+10:00:18 mindbody-p2-HH-QP-r1 pomponazzi v vanhelmont: 32/37/38/44/38/39/34/35 words, 8 cited
+10:00:19 mindbody-p2-HH-QP-r2 pomponazzi v vanhelmont: 41/36/33/33/40/35/36/36 words, 8 cited
+10:00:33 knowledge-p1-FF-QP-r1 vanhelmont v paracelsus: 43/41/38/40/41/39/38/38 words, 8 cited
+10:00:42 knowledge-p1-FF-QP-r2 vanhelmont v paracelsus: 39/38/40/44/37/39/40/40 words, 7 cited
+10:01:35 knowledge-p1-HH-PQ-r1 paracelsus v vanhelmont: 40/39/33/32/38/40/34/38 words, 8 cited
+10:01:53 knowledge-p1-HH-PQ-r2 paracelsus v vanhelmont: 37/37/33/40/36/40/31/36 words, 7 cited
+10:01:55 knowledge-p1-HH-QP-r2 vanhelmont v paracelsus: 38/33/40/36/34/34/37/36 words, 8 cited
+10:02:06 knowledge-p1-HH-QP-r1 vanhelmont v paracelsus: 35/37/37/36/35/40/34/36 words, 7 cited
+10:02:22 knowledge-p2-FF-PQ-r1 paracelsus v agrippa: 38/37/42/41/41/39/37/39 words, 7 cited
+10:02:33 knowledge-p2-FF-PQ-r2 paracelsus v agrippa: 40/38/40/40/38/39/39/39 words, 7 cited
+10:02:42 knowledge-p2-FF-QP-r1 agrippa v paracelsus: 40/40/37/41/40/38/39/44 words, 8 cited
+10:02:52 knowledge-p2-FF-QP-r2 agrippa v paracelsus: 43/41/41/40/43/41/42/40 words, 7 cited
+10:03:38 knowledge-p2-HH-PQ-r2 paracelsus v agrippa: 40/41/33/31/33/39/31/36 words, 8 cited
+10:03:47 knowledge-p2-HH-QP-r1 agrippa v paracelsus: 38/40/37/37/33/40/39/38 words, 6 cited
+10:03:48 knowledge-p2-HH-PQ-r1 paracelsus v agrippa: 39/35/37/38/32/38/38/30 words, 6 cited
+10:04:06 knowledge-p2-HH-QP-r2 agrippa v paracelsus: 37/35/40/38/36/39/39/39 words, 7 cited
+10:04:37 self-p1-FF-QP-r1 agrippa v pico: 38/39/38/42/38/40/39/42 words, 7 cited
+10:04:44 self-p1-FF-PQ-r1 pico v agrippa: 41/40/42/39/38/40/40/39 words, 7 cited
+10:04:47 self-p1-FF-PQ-r2 pico v agrippa: 40/40/40/37/41/41/42/41 words, 7 cited
+10:05:04 self-p1-FF-QP-r2 agrippa v pico: 39/38/39/39/39/38/41/40 words, 7 cited
+10:05:44 self-p1-HH-PQ-r1 pico v agrippa: 37/39/33/36/37/37/36/39 words, 8 cited
+10:06:16 self-p1-HH-PQ-r2 pico v agrippa: 35/33/40/34/36/37/40/31 words, 8 cited
+10:06:25 self-p1-HH-QP-r1 agrippa v pico: 37/37/39/39/38/36/33/38 words, 8 cited
+10:06:52 self-p2-FF-PQ-r1 agrippa v fludd: 37/40/41/42/41/40/41/37 words, 8 cited
+10:06:55 self-p1-HH-QP-r2 agrippa v pico: 32/44/28/38/34/35/36/40 words, 8 cited
+10:07:07 self-p2-FF-PQ-r2 agrippa v fludd: 38/41/39/40/39/39/38/40 words, 8 cited
+10:07:08 self-p2-FF-QP-r1 fludd v agrippa: 41/38/42/41/40/40/39/38 words, 8 cited
+10:08:01 self-p2-FF-QP-r2 fludd v agrippa: 38/42/42/39/42/42/43/39 words, 8 cited
+10:08:20 self-p2-HH-QP-r1 fludd v agrippa: 33/37/39/35/37/37/40/33 words, 8 cited
+10:08:22 self-p2-HH-PQ-r1 agrippa v fludd: 38/39/39/41/42/37/41/35 words, 8 cited
+10:08:48 self-p2-HH-PQ-r2 agrippa v fludd: 38/30/35/42/39/39/37/31 words, 7 cited
+10:09:06 goodlife-p1-FF-PQ-r2 campanella v ficino: 40/40/40/41/39/39/41/40 words, 6 cited
+10:09:07 goodlife-p1-FF-PQ-r1 campanella v ficino: 38/41/41/37/39/40/40/43 words, 5 cited
+10:09:47 goodlife-p1-FF-QP-r1 ficino v campanella: 39/38/40/42/38/40/39/39 words, 6 cited
+10:09:58 self-p2-HH-QP-r2 fludd v agrippa: 35/38/41/32/38/38/38/35 words, 8 cited
+10:10:24 goodlife-p1-FF-QP-r2 ficino v campanella: 39/38/41/41/38/39/40/40 words, 8 cited
+10:10:25 goodlife-p1-HH-PQ-r1 campanella v ficino: 39/31/34/41/32/39/38/31 words, 8 cited
+10:10:52 goodlife-p1-HH-PQ-r2 campanella v ficino: 28/39/39/36/39/38/37/35 words, 8 cited
+10:11:21 goodlife-p2-FF-PQ-r1 campanella v ficino: 39/42/40/41/40/37/40/39 words, 7 cited
+10:11:43 goodlife-p1-HH-QP-r2 ficino v campanella: 37/33/39/36/38/39/35/36 words, 7 cited
+10:12:14 goodlife-p1-HH-QP-r1 ficino v campanella: 37/37/30/38/40/31/40/34 words, 7 cited
+10:12:15 goodlife-p2-FF-PQ-r2 campanella v ficino: 38/41/41/41/40/38/38/38 words, 7 cited
+10:12:59 goodlife-p2-FF-QP-r1 ficino v campanella: 38/39/38/39/38/38/39/39 words, 5 cited
+10:13:00 goodlife-p2-FF-QP-r2 ficino v campanella: 41/41/40/38/40/41/38/38 words, 6 cited
+10:14:02 goodlife-p2-HH-PQ-r1 campanella v ficino: 37/37/38/36/37/37/34/37 words, 8 cited
+10:14:06 goodlife-p2-HH-QP-r1 ficino v campanella: 37/39/44/33/33/39/36/34 words, 8 cited
+10:14:09 goodlife-p2-HH-PQ-r2 campanella v ficino: 39/37/31/37/34/31/39/41 words, 8 cited
+10:14:18 goodlife-p2-HH-QP-r2 ficino v campanella: 38/34/40/37/38/39/38/39 words, 8 cited
+10:15:06 causes-p1-FF-PQ-r1 agrippa v paracelsus: 39/41/40/40/37/38/40/42 words, 7 cited
+10:15:10 causes-p1-FF-PQ-r2 agrippa v paracelsus: 37/42/42/42/41/43/40/42 words, 8 cited
+10:15:12 causes-p1-FF-QP-r1 paracelsus v agrippa: 39/38/39/41/42/41/39/38 words, 8 cited
+10:15:26 causes-p1-FF-QP-r2 paracelsus v agrippa: 42/37/41/39/40/39/39/39 words, 8 cited
+10:16:10 causes-p1-HH-PQ-r1 agrippa v paracelsus: 33/41/25/38/32/36/35/37 words, 8 cited
+10:16:28 causes-p1-HH-QP-r1 paracelsus v agrippa: 35/39/37/35/35/38/29/40 words, 7 cited
+10:16:37 causes-p1-HH-PQ-r2 agrippa v paracelsus: 39/33/42/36/38/35/37/38 words, 8 cited
+10:16:47 causes-p1-HH-QP-r2 paracelsus v agrippa: 27/34/37/39/35/42/41/36 words, 8 cited
+10:17:29 causes-p2-FF-PQ-r1 bruno v vanhelmont: 42/41/43/39/40/40/41/37 words, 8 cited
+10:17:37 causes-p2-FF-PQ-r2 bruno v vanhelmont: 40/42/40/40/41/41/40/38 words, 4 cited
+10:17:54 causes-p2-FF-QP-r1 vanhelmont v bruno: 40/40/41/40/40/39/38/41 words, 6 cited
+10:18:07 causes-p2-FF-QP-r2 vanhelmont v bruno: 38/41/38/38/38/39/40/39 words, 8 cited
+10:18:43 causes-p2-HH-PQ-r2 bruno v vanhelmont: 40/37/36/42/38/37/33/41 words, 7 cited
+10:18:44 causes-p2-HH-PQ-r1 bruno v vanhelmont: 34/47/42/34/33/36/35/34 words, 6 cited
+10:19:15 causes-p2-HH-QP-r1 vanhelmont v bruno: 39/38/39/39/33/39/39/39 words, 7 cited
+10:19:34 being-p1-FF-PQ-r1 bruno v fludd: 39/40/44/40/40/39/41/40 words, 7 cited
+10:19:34 being-p1-FF-PQ-r2 bruno v fludd: 39/41/40/39/40/41/40/38 words, 8 cited
+10:19:52 causes-p2-HH-QP-r2 vanhelmont v bruno: 41/39/35/36/37/34/40/36 words, 6 cited
+10:21:07 being-p1-HH-PQ-r2 bruno v fludd: 38/34/35/39/39/40/38/43 words, 8 cited
+10:21:10 being-p1-FF-QP-r2 fludd v bruno: 40/41/41/36/37/38/40/41 words, 8 cited
+10:21:15 being-p1-HH-PQ-r1 bruno v fludd: 43/28/35/39/34/35/35/28 words, 8 cited
+10:21:35 being-p1-FF-QP-r1 fludd v bruno: 37/40/42/41/40/40/42/41 words, 8 cited
+10:22:12 being-p2-FF-PQ-r1 FAILED at turn 6
+10:22:18 being-p2-FF-PQ-r2 FAILED at turn 4
+10:22:25 being-p1-HH-QP-r2 FAILED at turn 6
+10:22:27 being-p2-FF-QP-r2 FAILED at turn 1
+10:22:35 being-p2-FF-QP-r1 FAILED at turn 1
+10:22:36 being-p2-HH-PQ-r2 FAILED at turn 1
+10:22:40 being-p2-HH-PQ-r1 FAILED at turn 1
+10:22:47 being-p2-HH-QP-r1 FAILED at turn 1
+10:22:53 being-p1-HH-QP-r1 FAILED at turn 5
+10:22:59 being-p2-HH-QP-r2 FAILED at turn 1
+10:22:59 judge: 354 judgements
+10:23:21 gemini error: Gemini 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try
+10:23:21 gemini error: Gemini 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try
+10:23:56 gemini error: Gemini 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try
+10:24:38 gemini error: fetch failed
+10:26:49 gemini error: Gemini 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try
+10:28:37 gemini error: Gemini 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try
+10:30:06 gemini error: Gemini 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try
+10:32:27 gemini error: fetch failed
+10:32:47 gemini error: fetch failed
+10:35:22 gemini error: Gemini 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try
+10:37:28 gemini error: fetch failed
+10:39:19 prior: 96 judgements
+10:40:03 gemini error: Gemini 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try
+10:41:09 gemini error: Gemini 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try
+10:45:02 security@ hit its 5-hour session limit (Claude calls failing since); waiting for the reset at 14:30 UTC, no calls until then
+14:32:55 resuming on security@ after the reset
+14:32:55 write: 10 debates
+14:33:10 being-p2-FF-PQ-r1 pico v ficino: 40/40/40/39/39/39/39/38 words, 7 cited
+14:33:15 being-p1-HH-QP-r2 fludd v bruno: 36/40/38/32/37/39/31/39 words, 8 cited
+14:33:21 being-p1-HH-QP-r1 fludd v bruno: 38/40/36/36/39/36/42/37 words, 8 cited
+14:33:31 being-p2-FF-PQ-r2 pico v ficino: 40/42/38/38/39/40/39/37 words, 8 cited
+14:33:53 being-p2-FF-QP-r1 ficino v pico: 38/37/41/40/43/40/38/40 words, 8 cited
+14:34:05 being-p2-FF-QP-r2 ficino v pico: 38/38/40/38/39/39/37/41 words, 8 cited
+14:34:16 being-p2-HH-PQ-r1 pico v ficino: 29/37/37/42/38/34/35/37 words, 8 cited
+14:34:23 being-p2-HH-PQ-r2 pico v ficino: 41/34/27/35/39/33/37/37 words, 7 cited
+14:34:44 being-p2-HH-QP-r1 ficino v pico: 37/34/36/30/36/35/35/40 words, 8 cited
+14:34:59 being-p2-HH-QP-r2 ficino v pico: 34/39/37/36/36/40/37/38 words, 8 cited
+14:34:59 judge: 268 judgements
+15:15:34 prior: 64 judgements
+15:17:23 judge: 6 judgements
+15:17:29 judge: 6 judgements

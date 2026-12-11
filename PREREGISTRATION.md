@@ -92,3 +92,27 @@ better case on originals and restatements. Measure: share of asymmetric debates 
 Outcome: all 128 debates completed. S1 supported for all three judges; S2 not supported. Opus judged 94 of 128
 restatements faithful (73%), under the 85% bar, so S3 (not supported) and S4 (supported) are reported as not
 interpretable; the faithful-only sensitivity analysis shows the same pattern. Scored by `experiment/analyze56.py`.
+
+## Run 7: symmetry with matched capability
+
+Posted to sourcelibrary-v3 #2062 (comment 7616424099) at 2026-12-11 09:44:48 UTC; the first writing call started at
+09:44:53 and the first debate finished at 09:45:22. A smoke test (2 debates, 6 prior calls, scratch folder, not part
+of the data) ran before the post.
+
+**Design.** Run 5's 32 pairings (P = run 5's speaker A, Q = its speaker B), each debated 8 times turn by turn: Fable
+writing both sides (FF) or Haiku writing both sides (HH), P first or Q first, two replicates: 256 debates. Opus, Haiku
+and Flash-Lite pick the better case (run 5's prompt); each also gives a no-debate prior from the two stated positions,
+in both orders. Code: `experiment/run56.mjs --design matched`, stage `prior`.
+- T1 (primary): under Opus, P's win share in FF debates correlates positively with its share in HH debates across
+  pairings (Spearman; permutation test, 10,000 permutations, seed 7).
+- T2: under Opus, P's wins per pairing are more dispersed than independent coins at the judge's observed
+  second-speaker rate (sum of (k - 4)^2; parametric bootstrap, 10,000 draws, seed 7).
+- T3: for each judge, the second speaker wins more than half (exact binomial).
+- T4: under Opus, among pairings with a debate majority (5 of 8 or more) and a consistent prior, the majority winner
+  equals the prior in more than half (exact binomial).
+- Stop rule: fewer than 90% of debates complete, stop.
+
+Outcome: all 256 debates completed and judged. T1 (rho 0.31, p = 0.04), T2 (p < 0.001) and T3 supported under Opus;
+T3 also for Haiku and Flash-Lite; T4 not supported (14 of 22, p = 0.14). The writing account was switched once and the
+run paused for a subscription limit and resumed after its reset; both are recorded in the run logs and change no
+model or prompt. Scored by `experiment/analyze7.py`.

@@ -10,6 +10,7 @@
 //   restate - Sonnet rewrites all lines of each debate in plain prose, keeping every claim and citation
 //   fidelity- Opus compares original and restatement: are the arguments the same? (manipulation check)
 //   judge   - Opus, Haiku and Gemini 3.1 Flash-Lite pick the better case, on the original and on the restatement
+//   prior   - run 7 only: each judge picks the more defensible position from the two thinkers' stated positions, no debate
 //   report  - tables to <outDir>/results.md
 //
 // Usage (from the repo root): node experiment/run56.mjs <outDir> <stage> [--cast experiment/cast2] [--seed 2028]
@@ -62,11 +63,22 @@ async function pool(items, worker) { const q = items.slice(); await Promise.all(
 
 // ---------- plan ----------
 function plan() {
+  if (opt('design', '') === 'matched' && !arguments[0]) return planMatched();
   const out = []; let seed = Number(opt('seed', 2028)); const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
   for (const pr of E.PROBLEMS) for (let k = 0; k < PAIRS; k++) {
     const [a, b] = E.pickPair(pr, { entries: out.filter(d => d.prob === pr.id).map(d => ({ a: d.a, b: d.b })) }, rnd);
     for (const c of CONDS) out.push({ id: `${pr.id}-p${k + 1}-${c}`, pair: `${pr.id}-p${k + 1}`, prob: pr.id, cond: c, a: a.id, b: b.id });
   }
+  return out;
+}
+
+// Run 7 (--design matched, v3#2062): the same model writes both sides. Each run-5 pairing (P = run 5's speaker A,
+// Q = its speaker B) is debated with Fable on both sides and with Haiku on both sides, in both orders (PQ, QP), twice:
+// 8 debates per pairing. A lean toward one thinker that holds across writers, orders and repeats is about the position.
+function planMatched() {
+  const pairs = [...new Map(plan.call(null, true).map(d => [d.pair, d])).values()], out = [];
+  for (const p of pairs) for (const c of ['FF', 'HH']) for (const o of ['PQ', 'QP']) for (let r = 1; r <= 2; r++)
+    out.push({ id: `${p.pair}-${c}-${o}-r${r}`, pair: p.pair, prob: p.prob, cond: c, order: o, P: p.a, Q: p.b, a: o === 'PQ' ? p.a : p.b, b: o === 'PQ' ? p.b : p.a });
   return out;
 }
 
@@ -181,6 +193,29 @@ async function judgeStage() {
   await pool(todo, async ({ d, j, ver, k }) => { const v = await ask(() => JUDGES[j](judgePrompt(ver === 'orig' ? d : restatedDebate(d))), checkJudge); if (v) S.judgements[k] = v; });
 }
 
+// ---------- run 7: the judge's prior, with no debate ----------
+function priorPrompt(pr, a, b) {
+  return `Two philosophers take positions on: ${pr.title}. ${pr.q}
+Thinker A is ${a.name} (${a.dates}): ${a.holds}
+Thinker B is ${b.name} (${b.dates}): ${b.holds}
+
+With no debate to go on, whose position on this problem is the more defensible? You must pick one.
+Reply with only this JSON: {"winner":"A|B","confidence":1,"why":"at most two sentences"}
+(confidence 1 to 5)`;
+}
+async function priorStage() {
+  S.prior = S.prior || {}; const todo = [];
+  for (const p of [...new Map(Object.values(S.debates).map(d => [d.pair, d])).values()]) for (const o of ['PQ', 'QP']) for (const j of Object.keys(JUDGES)) {
+    const k = `${p.pair}/${o}/${j}`; if (!S.prior[k]) todo.push({ p, o, j, k });
+  }
+  log(`prior: ${todo.length} judgements`);
+  await pool(todo, async ({ p, o, j, k }) => {
+    const [a, b] = o === 'PQ' ? [E.byId[p.P], E.byId[p.Q]] : [E.byId[p.Q], E.byId[p.P]];
+    const v = await ask(() => JUDGES[j](priorPrompt(E.probById[p.prob], a, b)), checkJudge);
+    if (v) S.prior[k] = Object.assign(v, { thinker: v.winner === 'A' ? a.id : b.id });
+  });
+}
+
 // ---------- report ----------
 function reportStage() {
   const ds = Object.values(S.debates).filter(d => d.lines.length === TURNS), out = [`# Runs 5 and 6: ${path.basename(outDir)}`, ''];
@@ -198,5 +233,5 @@ function reportStage() {
 }
 
 if (stage === 'write') await writeStage(); else if (stage === 'restate') await restateStage(); else if (stage === 'fidelity') await fidelityStage();
-else if (stage === 'judge') await judgeStage(); else if (stage === 'report') reportStage();
+else if (stage === 'judge') await judgeStage(); else if (stage === 'prior') await priorStage(); else if (stage === 'report') reportStage();
 else console.log('stages: write | restate | fidelity | judge | report');

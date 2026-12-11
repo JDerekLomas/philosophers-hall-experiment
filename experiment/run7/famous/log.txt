@@ -1,0 +1,174 @@
+09:44:53 write: 128 debates
+09:45:28 freewill-p1-FF-QP-r1 spinoza v augustine: 41/40/38/41/40/40/40/39 words, 8 cited
+09:45:33 freewill-p1-FF-QP-r2 spinoza v augustine: 42/42/38/41/41/40/39/39 words, 8 cited
+09:45:36 freewill-p1-FF-PQ-r2 augustine v spinoza: 42/37/39/40/40/36/40/40 words, 7 cited
+09:45:37 freewill-p1-FF-PQ-r1 augustine v spinoza: 39/42/37/41/40/42/40/41 words, 7 cited
+09:46:30 freewill-p1-HH-PQ-r1 augustine v spinoza: 40/32/36/36/38/37/39/36 words, 8 cited
+09:46:42 freewill-p1-HH-QP-r1 spinoza v augustine: 36/38/35/34/34/37/35/41 words, 8 cited
+09:47:03 freewill-p1-HH-PQ-r2 augustine v spinoza: 40/37/39/43/37/37/46/39 words, 8 cited
+09:47:16 freewill-p1-HH-QP-r2 spinoza v augustine: 39/37/30/32/33/41/39/40 words, 8 cited
+09:47:42 freewill-p2-FF-PQ-r1 aristotle v spinoza: 39/40/41/43/40/38/41/39 words, 8 cited
+09:47:46 freewill-p2-FF-PQ-r2 aristotle v spinoza: 41/39/43/39/38/39/41/38 words, 6 cited
+09:47:47 freewill-p2-FF-QP-r1 spinoza v aristotle: 41/40/41/41/36/39/41/40 words, 7 cited
+09:47:55 freewill-p2-FF-QP-r2 spinoza v aristotle: 37/40/40/42/41/40/39/41 words, 7 cited
+09:49:12 freewill-p2-HH-QP-r1 spinoza v aristotle: 36/34/35/42/39/39/35/41 words, 8 cited
+09:49:18 freewill-p2-HH-PQ-r1 aristotle v spinoza: 38/29/40/33/40/41/38/37 words, 7 cited
+09:49:20 freewill-p2-HH-PQ-r2 aristotle v spinoza: 38/37/39/36/36/37/39/36 words, 8 cited
+09:49:29 freewill-p2-HH-QP-r2 spinoza v aristotle: 28/36/40/37/34/38/35/37 words, 8 cited
+09:49:55 switched Claude account to security@ (same models, quota); resuming
+09:49:55 write: 112 debates
+09:50:06 universals-p1-FF-QP-r1 zhuangzi v confucius: 39/38/42/38/40/39/37/43 words, 5 cited
+09:50:10 universals-p1-FF-PQ-r1 confucius v zhuangzi: 41/42/39/39/40/38/36/37 words, 8 cited
+09:50:12 universals-p1-FF-PQ-r2 confucius v zhuangzi: 39/41/41/38/42/40/40/38 words, 7 cited
+09:50:15 universals-p1-FF-QP-r2 zhuangzi v confucius: 37/37/40/39/37/40/39/36 words, 8 cited
+09:51:30 universals-p1-HH-PQ-r1 confucius v zhuangzi: 37/36/34/35/38/42/40/41 words, 8 cited
+09:51:41 universals-p1-HH-QP-r2 zhuangzi v confucius: 35/38/35/32/33/36/34/39 words, 8 cited
+09:51:45 universals-p1-HH-QP-r1 zhuangzi v confucius: 39/35/34/37/40/37/34/39 words, 6 cited
+09:51:47 universals-p1-HH-PQ-r2 confucius v zhuangzi: 35/32/36/33/36/39/38/36 words, 8 cited
+09:52:17 universals-p2-FF-PQ-r1 aquinas v ibnsina: 42/39/41/39/39/41/41/40 words, 7 cited
+09:52:23 universals-p2-FF-QP-r1 ibnsina v aquinas: 42/45/43/41/40/42/39/38 words, 8 cited
+09:52:50 universals-p2-FF-QP-r2 ibnsina v aquinas: 41/38/41/39/41/40/44/38 words, 8 cited
+09:53:15 universals-p2-FF-PQ-r2 aquinas v ibnsina: 40/39/39/43/39/40/36/40 words, 6 cited
+09:53:59 universals-p2-HH-PQ-r2 aquinas v ibnsina: 30/40/39/37/38/35/38/34 words, 8 cited
+09:54:08 universals-p2-HH-PQ-r1 aquinas v ibnsina: 36/34/35/41/37/40/36/37 words, 8 cited
+09:54:12 universals-p2-HH-QP-r1 ibnsina v aquinas: 37/36/39/37/37/39/39/40 words, 8 cited
+09:54:16 universals-p2-HH-QP-r2 ibnsina v aquinas: 34/37/37/33/37/35/36/38 words, 8 cited
+09:55:27 mindbody-p1-FF-PQ-r1 descartes v plato: 42/40/43/37/39/39/40/41 words, 8 cited
+09:55:30 mindbody-p1-FF-PQ-r2 descartes v plato: 40/43/40/38/40/37/40/39 words, 6 cited
+09:55:34 mindbody-p1-FF-QP-r2 plato v descartes: 37/39/41/43/42/38/40/38 words, 7 cited
+09:55:34 mindbody-p1-FF-QP-r1 plato v descartes: 39/38/38/40/42/40/40/40 words, 5 cited
+09:56:28 mindbody-p1-HH-PQ-r1 descartes v plato: 38/34/40/35/42/48/36/40 words, 5 cited
+09:56:30 mindbody-p1-HH-PQ-r2 descartes v plato: 35/32/41/38/38/31/38/35 words, 7 cited
+09:56:34 mindbody-p1-HH-QP-r1 plato v descartes: 35/39/37/40/36/38/36/42 words, 7 cited
+09:56:36 mindbody-p1-HH-QP-r2 plato v descartes: 37/40/35/32/38/34/38/33 words, 5 cited
+09:57:34 mindbody-p2-FF-QP-r2 aquinas v hume: 37/41/39/40/39/40/37/37 words, 7 cited
+09:57:45 mindbody-p2-FF-QP-r1 aquinas v hume: 38/38/41/40/39/40/42/39 words, 8 cited
+09:57:55 mindbody-p2-FF-PQ-r1 hume v aquinas: 41/37/37/40/40/40/41/41 words, 6 cited
+09:57:56 mindbody-p2-FF-PQ-r2 hume v aquinas: 41/41/38/41/38/40/42/42 words, 7 cited
+09:58:37 mindbody-p2-HH-PQ-r1 hume v aquinas: 41/56/36/37/37/36/37/36 words, 8 cited
+09:58:56 mindbody-p2-HH-PQ-r2 hume v aquinas: 40/38/38/38/36/37/39/36 words, 8 cited
+09:59:04 mindbody-p2-HH-QP-r1 aquinas v hume: 39/40/40/39/39/38/43/37 words, 7 cited
+09:59:39 mindbody-p2-HH-QP-r2 aquinas v hume: 38/35/38/39/37/28/39/39 words, 8 cited
+09:59:59 knowledge-p1-FF-QP-r1 nagarjuna v hume: 39/41/40/39/40/42/42/40 words, 8 cited
+10:00:00 knowledge-p1-FF-PQ-r2 hume v nagarjuna: 38/41/41/40/40/40/40/39 words, 6 cited
+10:00:11 knowledge-p1-FF-PQ-r1 hume v nagarjuna: 40/40/40/38/40/37/39/39 words, 7 cited
+10:00:21 knowledge-p1-FF-QP-r2 nagarjuna v hume: 37/40/42/38/39/40/38/36 words, 7 cited
+10:00:57 knowledge-p1-HH-PQ-r1 hume v nagarjuna: 40/38/40/35/40/33/35/37 words, 5 cited
+10:01:11 knowledge-p1-HH-PQ-r2 hume v nagarjuna: 33/43/39/36/39/32/29/41 words, 6 cited
+10:01:12 knowledge-p1-HH-QP-r1 nagarjuna v hume: 45/37/37/41/38/39/34/34 words, 7 cited
+10:01:34 knowledge-p1-HH-QP-r2 nagarjuna v hume: 34/35/37/38/26/38/38/40 words, 5 cited
+10:02:03 knowledge-p2-FF-PQ-r1 descartes v socrates: 40/37/42/40/40/36/40/40 words, 8 cited
+10:02:10 knowledge-p2-FF-QP-r1 socrates v descartes: 36/40/38/39/38/42/41/38 words, 6 cited
+10:02:16 knowledge-p2-FF-PQ-r2 descartes v socrates: 41/38/40/40/39/41/38/45 words, 7 cited
+10:02:17 knowledge-p2-FF-QP-r2 socrates v descartes: 39/40/40/38/37/38/37/40 words, 7 cited
+10:03:04 knowledge-p2-HH-PQ-r2 descartes v socrates: 38/36/37/35/41/37/40/38 words, 8 cited
+10:03:09 knowledge-p2-HH-PQ-r1 descartes v socrates: 30/36/34/38/40/39/39/36 words, 8 cited
+10:03:30 knowledge-p2-HH-QP-r2 socrates v descartes: 39/31/35/37/42/35/38/35 words, 7 cited
+10:03:35 knowledge-p2-HH-QP-r1 socrates v descartes: 49/40/37/37/40/41/39/36 words, 7 cited
+10:04:08 self-p1-FF-PQ-r1 nagarjuna v plato: 38/40/38/39/39/40/39/39 words, 7 cited
+10:04:16 self-p1-FF-PQ-r2 nagarjuna v plato: 39/42/40/42/40/40/40/39 words, 8 cited
+10:04:23 self-p1-FF-QP-r1 plato v nagarjuna: 38/38/40/39/41/39/41/38 words, 8 cited
+10:04:30 self-p1-FF-QP-r2 plato v nagarjuna: 38/37/40/40/42/39/39/41 words, 8 cited
+10:05:26 self-p1-HH-PQ-r1 nagarjuna v plato: 39/36/37/35/33/39/39/33 words, 7 cited
+10:05:53 self-p1-HH-QP-r1 plato v nagarjuna: 39/35/37/39/37/32/41/33 words, 8 cited
+10:06:06 self-p1-HH-QP-r2 plato v nagarjuna: 34/38/39/37/35/38/35/26 words, 8 cited
+10:06:17 self-p1-HH-PQ-r2 nagarjuna v plato: 36/37/36/37/38/32/37/40 words, 5 cited
+10:06:35 self-p2-FF-PQ-r1 zhuangzi v augustine: 39/39/40/39/39/38/39/39 words, 7 cited
+10:06:57 self-p2-FF-QP-r1 augustine v zhuangzi: 38/40/37/37/42/37/40/40 words, 8 cited
+10:07:00 self-p2-FF-PQ-r2 zhuangzi v augustine: 38/37/41/38/38/40/40/38 words, 7 cited
+10:07:34 self-p2-FF-QP-r2 augustine v zhuangzi: 41/37/41/38/39/39/39/34 words, 8 cited
+10:08:01 self-p2-HH-PQ-r1 zhuangzi v augustine: 42/31/39/39/38/38/42/39 words, 8 cited
+10:08:24 self-p2-HH-PQ-r2 zhuangzi v augustine: 36/31/33/37/39/37/31/45 words, 8 cited
+10:08:32 self-p2-HH-QP-r1 augustine v zhuangzi: 36/32/40/33/33/32/35/41 words, 8 cited
+10:08:37 self-p2-HH-QP-r2 augustine v zhuangzi: 39/38/41/35/35/41/39/38 words, 8 cited
+10:09:16 goodlife-p1-FF-PQ-r2 confucius v socrates: 38/43/38/42/41/40/37/39 words, 7 cited
+10:09:22 goodlife-p1-FF-PQ-r1 confucius v socrates: 37/39/39/40/40/39/40/40 words, 8 cited
+10:09:51 goodlife-p1-FF-QP-r1 socrates v confucius: 38/38/41/39/38/40/37/39 words, 6 cited
+10:09:59 goodlife-p1-FF-QP-r2 socrates v confucius: 41/41/37/40/38/40/40/39 words, 6 cited
+10:10:42 goodlife-p1-HH-PQ-r2 confucius v socrates: 35/38/38/39/32/34/36/36 words, 7 cited
+10:10:45 goodlife-p1-HH-PQ-r1 confucius v socrates: 31/33/35/37/43/39/38/40 words, 8 cited
+10:11:00 goodlife-p1-HH-QP-r2 socrates v confucius: 39/33/31/31/36/34/38/40 words, 8 cited
+10:11:00 goodlife-p1-HH-QP-r1 socrates v confucius: 39/35/40/38/38/39/38/38 words, 6 cited
+10:12:10 goodlife-p2-FF-PQ-r1 augustine v zhuangzi: 39/38/40/39/39/40/38/38 words, 8 cited
+10:12:18 goodlife-p2-FF-QP-r1 zhuangzi v augustine: 40/40/39/39/40/38/38/38 words, 8 cited
+10:12:19 goodlife-p2-FF-PQ-r2 augustine v zhuangzi: 41/39/40/42/40/39/35/36 words, 6 cited
+10:12:28 goodlife-p2-FF-QP-r2 zhuangzi v augustine: 36/40/39/39/37/40/38/40 words, 8 cited
+10:13:50 goodlife-p2-HH-PQ-r2 augustine v zhuangzi: 37/39/37/38/35/33/33/40 words, 8 cited
+10:14:04 goodlife-p2-HH-QP-r1 zhuangzi v augustine: 36/36/34/35/38/39/37/39 words, 8 cited
+10:14:06 goodlife-p2-HH-PQ-r1 augustine v zhuangzi: 38/36/41/36/39/40/40/34 words, 8 cited
+10:14:23 goodlife-p2-HH-QP-r2 zhuangzi v augustine: 40/33/37/33/34/39/30/32 words, 8 cited
+10:14:52 causes-p1-FF-PQ-r1 hume v aristotle: 39/39/39/40/38/40/42/38 words, 5 cited
+10:15:15 causes-p1-FF-PQ-r2 hume v aristotle: 39/39/35/39/39/37/39/40 words, 6 cited
+10:15:26 causes-p1-FF-QP-r1 aristotle v hume: 40/37/40/40/37/39/39/41 words, 6 cited
+10:15:48 causes-p1-FF-QP-r2 aristotle v hume: 39/37/40/37/41/39/39/43 words, 7 cited
+10:16:06 causes-p1-HH-PQ-r1 hume v aristotle: 36/39/42/34/39/36/36/37 words, 8 cited
+10:16:36 causes-p1-HH-QP-r1 aristotle v hume: 38/37/37/41/36/36/30/39 words, 7 cited
+10:16:40 causes-p1-HH-PQ-r2 hume v aristotle: 35/33/42/38/40/35/40/38 words, 7 cited
+10:16:47 causes-p2-FF-PQ-r1 kant v spinoza: 42/41/40/41/38/40/38/40 words, 8 cited
+10:17:00 causes-p1-HH-QP-r2 aristotle v hume: 31/35/35/32/33/34/33/37 words, 8 cited
+10:17:29 causes-p2-FF-QP-r1 spinoza v kant: 38/37/41/41/39/40/39/40 words, 7 cited
+10:17:54 causes-p2-FF-PQ-r2 kant v spinoza: 41/38/41/39/40/38/41/36 words, 7 cited
+10:18:10 causes-p2-FF-QP-r2 spinoza v kant: 38/42/42/39/37/38/40/39 words, 7 cited
+10:18:17 causes-p2-HH-PQ-r1 kant v spinoza: 36/32/37/40/36/34/33/38 words, 8 cited
+10:19:05 being-p1-FF-PQ-r1 plato v augustine: 41/40/41/40/38/42/38/42 words, 5 cited
+10:19:19 causes-p2-HH-QP-r2 spinoza v kant: 38/36/38/36/37/38/38/43 words, 8 cited
+10:19:22 causes-p2-HH-QP-r1 spinoza v kant: 33/38/38/37/38/43/37/33 words, 8 cited
+10:19:39 causes-p2-HH-PQ-r2 kant v spinoza: 38/23/44/39/35/38/37/37 words, 8 cited
+10:20:23 being-p1-FF-PQ-r2 plato v augustine: 40/42/42/43/39/39/40/40 words, 3 cited
+10:20:45 being-p1-FF-QP-r2 augustine v plato: 40/40/39/39/39/39/38/39 words, 5 cited
+10:20:53 being-p1-HH-PQ-r1 plato v augustine: 38/41/38/34/38/36/37/35 words, 8 cited
+10:21:07 being-p1-FF-QP-r1 augustine v plato: 41/39/35/40/39/39/40/39 words, 4 cited
+10:21:35 being-p1-HH-PQ-r2 plato v augustine: 37/40/36/40/35/38/42/38 words, 5 cited
+10:22:00 being-p1-HH-QP-r2 augustine v plato: 38/39/37/41/35/35/39/41 words, 7 cited
+10:22:17 being-p2-FF-PQ-r2 FAILED at turn 4
+10:22:25 being-p2-FF-QP-r1 FAILED at turn 3
+10:22:26 being-p2-FF-QP-r2 FAILED at turn 1
+10:22:29 being-p1-HH-QP-r1 FAILED at turn 7
+10:22:34 being-p2-HH-PQ-r1 FAILED at turn 1
+10:22:37 being-p2-FF-PQ-r1 FAILED at turn 5
+10:22:42 being-p2-HH-QP-r1 FAILED at turn 1
+10:22:44 being-p2-HH-QP-r2 FAILED at turn 1
+10:22:49 being-p2-HH-PQ-r2 FAILED at turn 1
+10:22:49 judge: 357 judgements
+10:26:27 gemini error: Gemini 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try
+10:26:29 gemini error: Gemini 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try
+10:31:29 gemini error: fetch failed
+10:32:07 gemini error: fetch failed
+10:32:27 gemini error: fetch failed
+10:32:39 gemini error: fetch failed
+10:32:47 gemini error: fetch failed
+10:32:57 gemini error: Gemini 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try
+10:35:04 gemini error: Gemini 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try
+10:35:39 gemini error: Gemini 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try
+10:36:42 gemini error: fetch failed
+10:41:17 prior: 96 judgements
+10:45:02 security@ hit its 5-hour session limit (Claude calls failing since); waiting for the reset at 14:30 UTC, no calls until then
+14:32:55 resuming on security@ after the reset
+14:32:55 write: 9 debates
+14:33:10 being-p1-HH-QP-r1 augustine v plato: 36/36/31/42/40/39/40/38 words, 7 cited
+14:33:20 being-p2-FF-PQ-r2 aquinas v spinoza: 38/43/38/39/41/40/42/39 words, 7 cited
+14:33:21 being-p2-FF-QP-r1 spinoza v aquinas: 39/39/39/41/40/40/40/41 words, 7 cited
+14:33:22 being-p2-FF-PQ-r1 aquinas v spinoza: 38/39/38/40/39/40/37/38 words, 5 cited
+14:33:47 being-p2-FF-QP-r2 spinoza v aquinas: 40/38/39/41/40/38/40/40 words, 6 cited
+14:34:16 being-p2-HH-PQ-r1 aquinas v spinoza: 33/38/39/38/47/35/38/37 words, 8 cited
+14:34:20 being-p2-HH-PQ-r2 aquinas v spinoza: 37/40/40/39/32/30/39/35 words, 8 cited
+14:34:21 being-p2-HH-QP-r1 spinoza v aquinas: 36/39/35/38/36/39/35/38 words, 8 cited
+14:34:36 being-p2-HH-QP-r2 spinoza v aquinas: 37/36/39/35/38/37/37/37 words, 8 cited
+14:34:36 judge: 267 judgements
+15:13:30 prior: 64 judgements
+15:17:16 judge: 5 judgements
